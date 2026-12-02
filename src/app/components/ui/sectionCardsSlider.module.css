@@ -1,0 +1,128 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+  margin-top: 35px;
+}
+
+.head {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+}
+
+.navBtn {
+  position: relative;
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: var(--color-white);
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.navBtn::after {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 10px;
+  height: 18px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  background-image: url('/svg/rightArrow.svg');
+  filter: brightness(0);
+}
+
+.navBtnPrev::after {
+  transform: translate(-50%, -50%) scaleX(-1);
+}
+
+.navBtnNext::after {
+  transform: translate(-50%, -50%);
+}
+
+.navBtnDisabled {
+  opacity: 0.35;
+  pointer-events: none;
+  cursor: default;
+}
+
+.swiper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slide {
+  height: auto;
+  box-sizing: border-box;
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: var(--border-radius-second);
+  padding: 32px 28px;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+.cardTitle {
+  margin: 0;
+  font-family: var(--font-family-main);
+  font-size: 28px;
+  font-weight: var(--font-weight-main);
+  line-height: 1.2;
+  color: var(--color-black) !important;
+}
+
+.cardBody {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardBody :global(.text) {
+  color: var(--color-black) !important;
+}
+
+.cardBody :global(ul),
+.cardBody :global(ol) {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cardBody :global(ul li) {
+  list-style-type: disc;
+}
+
+.cardBody :global(ol li) {
+  list-style-type: decimal;
+}
+
+.desktopOnly {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.mobileOnly {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .desktopOnly {
+    display: none;
+  }
+
+  .mobileOnly {
+    display: block;
+  }
+}

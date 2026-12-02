@@ -1,0 +1,1653 @@
+{
+  "LanguageSelect": {
+    "french": "FR",
+    "english": "EN"
+  },
+  "footer": {
+    "title": "Casino sans vérification",
+    "about": "About",
+    "faq": "FAQ",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  },
+  "header_section": {
+    "playNow": "Play Now"
+  },
+  "notFoundPage": {
+    "title": "The page you were looking for does not exist.",
+    "description": "You may have mistyped the address or the page may have moved.",
+    "home": "Home Page"
+  },
+  "metaData": {
+    "title": "ID Checks Explained: Casino Sans Vérification in France",
+    "description": "Casino sans vérification in France: how delayed ID checks, crypto cashiers and withdrawal limits work, and what ANJ rules mean. 18+. Not the operator."
+  },
+  "homePage": {
+    "title": "Casino sans vérification: how delayed identity checks work in France",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Many gambling sites marketed to players in France promise a quick signup with few forms. The label casino sans vérification usually describes that promise. This page explains the main verification models, payment routes, withdrawal rules and the French legal frame. In most cases, identity checks are delayed, not removed. Four tables compare typical patterns, not named brands."
+      },
+      {
+        "type": "paragraph",
+        "text": "This page is for adults aged 18 and over. This site is an information site, not the operator. It does not run games, hold funds or check anyone's identity. Terms, limits and fees change, so confirm them with the operator before you deposit."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "What the label means on a casino site",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "In advertising, \"sans vérification\" rarely means that no one will ever check who you are. It usually means the operator asks for fewer details at the start. Documents come later, often when you ask to withdraw."
+          },
+          {
+            "type": "paragraph",
+            "text": "The label describes timing. It does not describe a legal status. It is not a promise of privacy either. Read any such claim in the terms, not in the banner."
+          },
+          {
+            "type": "paragraph",
+            "text": "The label usually means:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "A fast signup with an email address or a crypto wallet.",
+              "Fewer form fields before the first deposit.",
+              "Identity documents requested later, not at the start."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The label does not mean:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "That no identity document will ever be requested.",
+              "That withdrawals stay anonymous or escape review.",
+              "That the site is licensed or legal in France."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Compare verification models before you sign up",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "When people search for meilleurs casino sans vérification, the honest answer is a set of criteria, not a rank. A better choice depends on the licence, the written terms and the withdrawal rules. It also depends on how much data you agree to share, and when."
+          },
+          {
+            "type": "paragraph",
+            "text": "The table below compares six verification models. It does not rate or rank any operator. Read each row as a typical pattern."
+          },
+          {
+            "type": "paragraph",
+            "text": "Table 1. Typical patterns only — every operator sets its own rules. Confirm in the operator terms and cashier."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Model",
+              "Activities usually offered",
+              "Payment routes",
+              "Minimum deposit note",
+              "Documents",
+              "Validation timing",
+              "Withdrawal timing",
+              "Main advantage",
+              "Main limit"
+            ],
+            "rows": [
+              [
+                "Delayed-check account",
+                "Slots, live tables, sometimes sports betting",
+                "Cards, e-wallets, crypto, bank transfer",
+                "Set by the operator — confirm in the cashier",
+                "ID, proof of address, proof of payment",
+                "Often at first withdrawal or above a threshold",
+                "Depends on checks, method and operator queue",
+                "Quick start with a standard account",
+                "Withdrawal can pause until documents are approved"
+              ],
+              [
+                "Email-only signup",
+                "Slots and other casino games",
+                "Crypto, some e-wallets",
+                "Set by the operator — confirm in the cashier",
+                "Few at signup; full set possible later",
+                "Later, on a trigger or at withdrawal",
+                "Can slow down once a check starts",
+                "Minimal data at signup",
+                "A full check can still arrive at any stage"
+              ],
+              [
+                "Crypto-wallet login",
+                "Slots, crypto games, sometimes sports betting",
+                "Crypto only",
+                "Set by the operator, often stated in crypto — confirm in the cashier",
+                "None at login; documents possible later",
+                "At withdrawal or on risk triggers",
+                "Operator approval plus network confirmation",
+                "Wallet works as login and cashier",
+                "Public blockchain trail; complaint route often unclear"
+              ],
+              [
+                "No-account play",
+                "Casino games, sometimes betting",
+                "Bank-linked payment provider",
+                "Set by the operator — confirm in the cashier",
+                "Identity passed on by the bank or provider",
+                "At the first deposit, in the background",
+                "Usually to the same bank account",
+                "No separate signup form",
+                "Depends on the provider's availability and rules"
+              ],
+              [
+                "External identity provider",
+                "Varies by operator",
+                "Cards, bank transfer, e-wallets",
+                "Set by the operator — confirm in the cashier",
+                "Handled by an ID app or bank ID",
+                "At signup or first deposit, through the provider",
+                "Usually smoother once the result is accepted",
+                "Fewer uploads to the operator",
+                "Data is shared with a third party"
+              ],
+              [
+                "Web3 / on-chain platform",
+                "Smart-contract games, crypto betting",
+                "Wallet connection",
+                "Set by the platform — confirm before connecting",
+                "Often none at first; rules vary",
+                "Unclear; may change without notice",
+                "Depends on the contract and the network",
+                "Direct play from a wallet",
+                "Legal status and dispute route often unclear"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A note on ANJ-licensed sites. These operators must check each customer's identity and age. A full check is needed before winnings can be withdrawn. They are not \"sans vérification\" sites."
+          }
+        ]
+      },
+      {
+        "heading": "How the main models differ",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The table above is the detail. These notes add only what the rows cannot show. None of these models guarantees anonymity."
+          },
+          {
+            "type": "paragraph",
+            "text": "Delayed-check sites are ordinary casinos with a short signup. They simply request documents later. Email-only accounts start with an address and a password. A name, date of birth and country often follow soon."
+          },
+          {
+            "type": "paragraph",
+            "text": "A crypto-wallet login uses the wallet as the account. The operator can see the address and the linked transactions. Those records are public on the blockchain. Crypto-only cashiers accept digital assets only. Balances may be shown in crypto or converted for display. The value of a balance can move with the market."
+          },
+          {
+            "type": "paragraph",
+            "text": "Pay-and-play skips the signup form. A bank or payment provider passes verified identity in the background. That route is not anonymous. Your bank already knows who you are. Withdrawals usually return to the same bank account."
+          },
+          {
+            "type": "paragraph",
+            "text": "An external identity app or bank ID runs the check. The operator receives a result. Your data is shared with that third party. Web3 platforms connect a wallet instead of opening an account. Rules may sit in code as well as in terms. The dispute route is often unclear or missing."
+          }
+        ]
+      },
+      {
+        "heading": "Casino en ligne sans vérification: how signup and account checks work",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Online accounts usually pass through three stages. Each stage can add a new check. The amount of data asked for tends to grow as the money involved grows."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "At signup"
+          },
+          {
+            "type": "paragraph",
+            "text": "Signup is where the short form appears. The operator collects enough to open the account."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "An email address or a crypto wallet, plus a password.",
+              "A date of birth, or a statement that you are 18 or over."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "At the first deposit"
+          },
+          {
+            "type": "paragraph",
+            "text": "The first deposit links money to the account. This step can bring the first small check."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "The name on the payment method may need to match the account.",
+              "The payment provider may run its own checks and limits."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "At the first withdrawal and later"
+          },
+          {
+            "type": "paragraph",
+            "text": "The first withdrawal is the most common point for documents. An older account is not exempt."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "A request for identity and address documents, with the payout paused until approval.",
+              "New checks after a method change, and periodic reviews on long-standing accounts."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "An account that opens with few checks rarely stays that way."
+          }
+        ]
+      },
+      {
+        "heading": "Choice criteria to check first",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Six checks tell you more than any banner. Make them before you open an account."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Licence: a named regulator and a number on the public register, not only a logo.",
+              "France: the site states its position for players in France.",
+              "Identity policy: the KYC (know your customer) clause, its triggers, and the withdrawal link.",
+              "Trigger wording such as \"threshold\" or \"at our discretion\".",
+              "Cashier: minimums, ceilings, fees, and whether withdrawals must return to the deposit method.",
+              "Support: live chat or email, a stated response time, and a named complaint route."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Casino en ligne sans vérification d'identité: checks delayed, not removed",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "French and European anti-money-laundering rules require operators to know their customers. In France, these rules are known as LCB-FT. Licensed operators must identify customers and watch for unusual activity. Many operators licensed abroad apply similar rules under their own licences."
+          },
+          {
+            "type": "paragraph",
+            "text": "The check usually lands before a withdrawal. That is the moment when money leaves the operator. It is also a key point for stopping fraud and money laundering. For this reason, a short signup rarely means a short withdrawal."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "What usually triggers a document request"
+          },
+          {
+            "type": "paragraph",
+            "text": "Operators set their own triggers. The same few events appear in most terms."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Your first withdrawal request.",
+              "A deposit or withdrawal above the operator's threshold.",
+              "A change of payment method, or an unusual pattern of play.",
+              "Doubt about your age or identity."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Documents commonly requested"
+          },
+          {
+            "type": "paragraph",
+            "text": "The list varies by operator. Larger amounts usually bring more questions."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "A valid photo ID, such as a passport or national identity card.",
+              "Proof of address, such as a recent utility bill.",
+              "Proof of the payment method, such as a bank statement.",
+              "Proof of the source of funds, for larger amounts."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Send documents only through the official account area."
+          }
+        ]
+      },
+      {
+        "heading": "What delayed checks can offer",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Delayed checks suit cautious first steps, not large sums. They can help you judge an operator before you share documents with it."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "A quick start without uploading documents at once.",
+              "A chance to test a small deposit and the support team.",
+              "Fewer forms before you see the games and the cashier.",
+              "A crypto option for players who already hold crypto."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "These points are about convenience. They do not change your legal position or your right to complain."
+          }
+        ]
+      },
+      {
+        "heading": "Casino crypto sans vérification: how the crypto cashier works",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "A crypto cashier works differently from a card payment. The operator shows a wallet address and a list of supported networks. You send funds from your own wallet to that address. The deposit appears after the network confirms it."
+          },
+          {
+            "type": "paragraph",
+            "text": "The operator sets how many confirmations it needs. Network load affects how long they take. Exchange rates can also move between sending and crediting."
+          },
+          {
+            "type": "paragraph",
+            "text": "Crypto is not anonymous by default. Blockchain records are public. Anyone can follow transactions between addresses. The exchange that sold you the crypto may also hold your identity details."
+          },
+          {
+            "type": "paragraph",
+            "text": "Table 2. Qualitative guide — confirm in the cashier, figures change."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Asset",
+              "Typical deposit delay",
+              "Main fee driver",
+              "Withdrawal note",
+              "How often identity checks appear"
+            ],
+            "rows": [
+              [
+                "Bitcoin",
+                "Can be slower; depends on network load and the confirmations required",
+                "Miner fee, which varies with demand",
+                "Operator processing plus network time; address must be correct",
+                "Medium — often at withdrawal or above a threshold"
+              ],
+              [
+                "Ethereum",
+                "Often quicker than Bitcoin; depends on the confirmations required",
+                "Gas fee, which rises when the network is busy",
+                "Operator processing plus network time; token and network must match",
+                "Medium — often at withdrawal or above a threshold"
+              ],
+              [
+                "Litecoin",
+                "Often quick; blocks are produced more frequently",
+                "Usually a lighter network fee",
+                "Operator processing plus network time; confirm support in the cashier",
+                "Medium — often at withdrawal or above a threshold"
+              ],
+              [
+                "USDT / USDC",
+                "Depends on the network chosen",
+                "The network chosen for the token",
+                "Network must match on both sides; a mismatch can lose funds",
+                "Medium — same triggers; the issuer can also freeze tokens"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you use a crypto cashier, keep these cautions in mind:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Check that the network matches on both sides.",
+              "Send a small test amount first.",
+              "Expect the value to move before and after the transfer.",
+              "Remember that wallet records are public and permanent."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This page does not give investment advice. Holding crypto carries its own risk, separate from gambling."
+          }
+        ]
+      },
+      {
+        "heading": "Card, e-wallet and bank payments",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Many sites that use the label also offer standard payment methods. These methods carry their own checks. The payment provider often knows your identity before the operator does."
+          },
+          {
+            "type": "paragraph",
+            "text": "Table 3. Typical patterns — fees and availability vary by operator and provider."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Method",
+              "Deposit speed",
+              "Usual fees",
+              "Withdrawal possible",
+              "How likely an identity check is"
+            ],
+            "rows": [
+              [
+                "Debit/credit card",
+                "Fast",
+                "Set by provider — confirm",
+                "Often",
+                "High — name on card must match account"
+              ],
+              [
+                "Prepaid voucher",
+                "Fast",
+                "Set by provider — confirm",
+                "Usually not — withdrawals go to another method",
+                "Medium — checks move to the withdrawal method"
+              ],
+              [
+                "E-wallet",
+                "Usually fast",
+                "Set by provider — confirm",
+                "Yes",
+                "Medium — the e-wallet runs its own checks"
+              ],
+              [
+                "Mobile pay",
+                "Fast",
+                "Set by provider — confirm",
+                "Rarely",
+                "Medium — linked to a card and a phone account"
+              ],
+              [
+                "Bank transfer",
+                "Slower",
+                "Set by the bank — confirm",
+                "Yes",
+                "High — account name must match"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Cards need a matching name, and payouts to a card may be refused. Your bank may apply its own gambling rules. Prepaid vouchers and mobile pay are typically for deposits only. Withdrawals then go to another method, which brings its own checks. E-wallets run their own identity checks, and the name must match. Bank transfer is slower, and the IBAN name must match."
+          }
+        ]
+      },
+      {
+        "heading": "Withdrawals, ceilings and the document request",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Withdrawals are where the label is tested. Before a check, many operators cap what you can take out. After a check, limits usually rise. Reviews do not stop, however. Look for ceilings in the payment terms before your first deposit."
+          },
+          {
+            "type": "paragraph",
+            "text": "Table 4. General pattern — limits and triggers are set by each operator."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Stage",
+              "Before identity check",
+              "After identity check"
+            ],
+            "rows": [
+              [
+                "Signup",
+                "Minimal data, such as an email or a wallet",
+                "Full profile verified"
+              ],
+              [
+                "Withdrawal ceiling",
+                "Often low or capped",
+                "Higher limits, set by the operator"
+              ],
+              [
+                "Large withdrawal",
+                "Usually triggers a document request",
+                "May still bring source-of-funds questions"
+              ],
+              [
+                "When documents are asked",
+                "Before the first withdrawal or on a trigger",
+                "On a change of method, large amounts or periodic review"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A withdrawal may also stop for reasons other than identity. Bonus rules and payment rules can apply at the same time."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "A large win above the operator's threshold.",
+              "A withdrawal that reaches the account ceiling.",
+              "A request to withdraw to a new method.",
+              "An active bonus with unfinished wagering."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Keep a record of every request and every reply. Dates and reference numbers help if a dispute follows."
+          }
+        ]
+      },
+      {
+        "heading": "Limits and risks to weigh",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Delayed checks carry clear risks. Most of them appear at withdrawal, when money is at stake."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Legal status and complaints"
+          },
+          {
+            "type": "paragraph",
+            "text": "No site holds an ANJ licence for online casino games. Your options are limited if something goes wrong. A complaint to a foreign regulator can be slow, and it may not be handled in French."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Such sites hold no ANJ licence for casino games.",
+              "French consumer and player protections may not apply.",
+              "The terms are usually governed by foreign law."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Account freezes and lost winnings"
+          },
+          {
+            "type": "paragraph",
+            "text": "A late check can freeze an account at the worst moment. The terms often give the operator wide powers."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Documents can be refused as unclear or out of date.",
+              "Winnings can be voided under the terms.",
+              "Support can be slow while the account is frozen."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Gambling harm"
+          },
+          {
+            "type": "paragraph",
+            "text": "Fast deposits make it easy to lose track of money and time. Gamble responsibly. Set your limits before you start."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Crypto and one-step deposits can make spending very fast.",
+              "Some sites set no default deposit limits.",
+              "Chasing losses becomes easier when there are no pauses."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If gambling is causing you harm, contact Joueurs Info Service on 09 74 75 13 13 (France, non-premium rate)."
+          }
+        ]
+      },
+      {
+        "heading": "A careful seven-step path before you deposit",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "These steps reduce risk. They do not remove it. They are a caution path, not a way around any check."
+          },
+          {
+            "type": "list-number",
+            "items": [
+              "Read the licence and check it on the regulator's public register.",
+              "Read the identity and withdrawal policy in the terms.",
+              "Set deposit, loss and time limits before you play.",
+              "Make a small first deposit that you can afford to lose.",
+              "Read the bonus rules before you accept any offer.",
+              "Test a small withdrawal before you play with larger amounts.",
+              "If a document request arrives, answer it through the official account area only."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Be wary of messages that ask for documents through an unknown link. Check any request inside your account before you reply."
+          }
+        ]
+      },
+      {
+        "heading": "Bonuses and the conditions behind them",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Bonuses often appear next to the label in advertising. The conditions matter more than the headline amount. A bonus can also delay a withdrawal or trigger a check."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Wagering: how many times you must stake the bonus, or the bonus plus the deposit.",
+              "Maximum cash-out: the cap on winnings from bonus funds.",
+              "Excluded games: titles that do not count towards wagering.",
+              "Time limit: the period before the bonus expires."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If the rules are unclear, decline the bonus. Identity checks often come before bonus winnings are paid."
+          }
+        ]
+      },
+      {
+        "heading": "The legal frame in France",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "In France, the Autorité nationale des jeux (ANJ) regulates online gambling. It licenses a defined online catalogue. Online casino games are not part of it."
+          },
+          {
+            "type": "paragraph",
+            "text": "French anti-money-laundering rules apply to licensed operators. They must identify customers. They must also report suspicious activity."
+          },
+          {
+            "type": "paragraph",
+            "text": "This page does not give legal advice. Do not rely on older articles or adverts for the current position."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "ANJ licenses online sports betting, horse-race betting and poker.",
+              "Online slots, roulette and similar casino games are outside that catalogue.",
+              "Licensed operators must identify customers under LCB-FT rules.",
+              "Offshore sites offer no ANJ complaint route."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "There is a voluntary gambling ban (interdiction volontaire de jeux)."
+          }
+        ]
+      },
+      {
+        "heading": "How to choose, in short",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The right choice depends on your stakes and your patience with paperwork."
+          },
+          {
+            "type": "paragraph",
+            "text": "This model may fit if:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "You play small stakes you can afford to lose.",
+              "You read the terms before you deposit.",
+              "You accept that documents will be requested later."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This model is unlikely to fit if:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "You expect to stay anonymous at withdrawal.",
+              "You need a French complaint route.",
+              "You plan to deposit or withdraw large sums."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If you are unsure, wait. There is no need to deposit on the day you sign up."
+          }
+        ]
+      },
+      {
+        "heading": "How this site compares models",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site compares verification models, not named operators. Tables show typical patterns only. Some links may be affiliate links, paid by the operator or a network, not by you."
+          }
+        ]
+      },
+      {
+        "heading": "Quick answers",
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Does this site run a casino or hold player money?"
+          },
+          {
+            "type": "paragraph",
+            "text": "No. This site publishes information only and does not run games, hold funds or check identity. Questions about a balance or a document request must go to the operator."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Can an ANJ-licensed site offer online slots in France?"
+          },
+          {
+            "type": "paragraph",
+            "text": "No. The ANJ licenses online sports betting, horse-race betting and poker. Online slots, roulette and similar casino games are outside that authorised catalogue."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Is a crypto withdrawal always faster than a bank transfer?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Not always. The operator must approve the withdrawal first, and any identity check comes before payment. A verified bank transfer can sometimes arrive sooner than crypto held for review."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Should I deposit a large amount before my account is checked?"
+          },
+          {
+            "type": "paragraph",
+            "text": "No. Start with a small amount you can afford to lose. Large deposits and low unchecked ceilings make a document request more likely."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "How often is this page reviewed?"
+          },
+          {
+            "type": "paragraph",
+            "text": "This page was last reviewed on 6 November 2026. Pages are reviewed after changes to ANJ rules or French law. Always confirm limits and fees with the operator before you deposit."
+          }
+        ]
+      },
+      {
+        "heading": "A short final word",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "A casino sans vérification usually delays identity checks rather than removing them. Read the terms, start small, and set your limits before you deposit."
+          }
+        ]
+      }
+    ]
+  },
+  "aboutUsMeta": {
+    "title": "About Us and Our Method | Casino Sans Vérification",
+    "description": "Who publishes this site, how verification models and payment routes are compared, what we will not publish, and how affiliate links work. 18+."
+  },
+  "aboutUs": {
+    "title": "About this site and how we compare verification models",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "This page explains who publishes this site and how we build the comparison tables. This site is an information site, not the operator. It is for adults aged 18 and over in France."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Who runs this site",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site publishes comparison tables for adults in France. The tables cover verification models and payment routes. This site is an information hub. It is not a gambling operator. It does not take bets. It does not hold player funds. It does not check anyone's identity. Staff names are not listed."
+          }
+        ]
+      },
+      {
+        "heading": "What this site is and is not",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site explains how identity checks work at online gambling sites. It does not take part in any bet or game."
+          },
+          {
+            "type": "paragraph",
+            "text": "What we do:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Explain the main verification models and when checks usually happen.",
+              "Compare payment routes, including cards, e-wallets and crypto.",
+              "Describe the French legal frame in plain language."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "What we do not do:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Run games or take bets.",
+              "Hold player funds.",
+              "Verify anyone's identity.",
+              "Give legal or financial advice."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "How we check a licence",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "A licence claim is only useful if you can check it yourself. These are the steps we use, and you can repeat them yourself."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Find the regulator named in the footer of the operator site.",
+              "Note the licence number shown there.",
+              "Look up that number on the regulator's own public register.",
+              "Check the ANJ list of licensed operators for France."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "An ANJ licence covers sports betting, horse-race betting and poker only. Online casino games such as slots and roulette are not part of the authorised online offer in France."
+          }
+        ]
+      },
+      {
+        "heading": "How we read an identity policy",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Most operators explain identity checks in their terms. The wording is often long. We look for four points."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Find the know-your-customer (KYC) or anti-money-laundering (AML) clause in the terms.",
+              "Note the triggers, such as a first withdrawal or a large amount.",
+              "Note any conditions placed on withdrawals before checks are complete.",
+              "Note the documents listed, such as ID, proof of address or proof of payment."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Identity checks are usually delayed, not removed."
+          }
+        ]
+      },
+      {
+        "heading": "How the comparison tables are defined",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The comparison uses four tables. This section explains what each one shows. The cells describe typical patterns. Each operator sets its own rules."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Verification-model table"
+          },
+          {
+            "type": "paragraph",
+            "text": "This table compares six verification models, not brands. Its nine columns fall into five groups."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Model and activities: the model name and the activities usually offered.",
+              "Payments: the usual deposit and withdrawal routes, and a minimum deposit note.",
+              "Documents and timing: what is usually asked, and when checks usually happen.",
+              "Withdrawal timing: what payout speed usually depends on — checks, the payment method and the operator.",
+              "Main advantage and main limit: one short phrase each."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The cells are qualitative. We do not publish euro amounts or fixed timings. These figures differ between operators and change often."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Crypto and payment tables"
+          },
+          {
+            "type": "paragraph",
+            "text": "These two tables include a column on how likely an identity check is. We use a three-point scale."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Low: checks are uncommon for this route at the usual amounts.",
+              "Medium: checks often appear at withdrawal, above a threshold or through a payment provider.",
+              "High: checks are very likely, for example when a name must match the account."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "No route in the comparison tables is currently rated Low. The scale shows a typical pattern, not a promise. Fees, delays and limits change. Always confirm them in the cashier."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Before and after identity check table"
+          },
+          {
+            "type": "paragraph",
+            "text": "This table shows how an account usually changes once checks are complete. It covers signup, withdrawal ceilings, large withdrawals and when documents are requested. The cells describe general patterns. Limits and triggers are set by each operator."
+          }
+        ]
+      },
+      {
+        "heading": "What we will publish and what we will not",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "We publish definitions, patterns and the legal frame. We will not publish the following."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Rankings or star ratings of operators.",
+              "Claims that a cash-out can be fully anonymous.",
+              "Advice on how to avoid identity checks, geo-blocks or AML rules.",
+              "Invented figures for fees, minimums or timings.",
+              "Any ANJ-licensed brand described as having no identity checks."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If we ever name an operator, each cell will carry the note \"confirm on operator / ANJ register\". Each named row will also be backed by a dated check."
+          }
+        ]
+      },
+      {
+        "heading": "How this site earns money",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site may earn a commission when a reader follows an affiliate link. The commission is paid by the operator or an affiliate network, not by the reader. The commission does not change how the tables are defined. It does not change what we will or will not publish."
+          }
+        ]
+      },
+      {
+        "heading": "How and when we update",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Rules on identity checks and gambling in France can change. We follow four update rules."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Each review is dated.",
+              "We review pages after changes to ANJ rules or French law, and we correct confirmed errors.",
+              "We correct pages when a reader reports an error we can confirm.",
+              "We do not change published facts without noting the change."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "The tables contain no euro figures at present. If figures are added later, each change will be dated."
+          }
+        ]
+      },
+      {
+        "heading": "Corrections",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "If you find an error, note the page title and the sentence you think is wrong. This site corrects confirmed errors on the next review. This page was last reviewed on 6 November 2026."
+          }
+        ]
+      },
+      {
+        "heading": "Responsible gambling",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Gambling is for adults aged 18 and over. Set a budget before you play. Stop if gambling no longer feels like a choice."
+          }
+        ]
+      }
+    ]
+  },
+  "faqPageMeta": {
+    "title": "FAQ on ID Checks and Payouts | Casino Sans Vérification",
+    "description": "Answers for adults in France on delayed ID checks, crypto wallets, withdrawal ceilings, bonus wagering, ANJ and offshore disputes. 18+. Not the operator."
+  },
+  "faqPage": {
+    "title": "Questions about identity checks, payments and withdrawals",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "This page gives adults in France (18+) short answers on identity checks, crypto, withdrawals, bonuses, the law and help. This site is not the operator."
+      }
+    ],
+    "sections": [],
+    "faq": [
+      {
+        "title": "Why does a site that advertises no checks ask for documents later?",
+        "text": "Because the check is usually delayed, not removed. Many sites let you sign up and deposit with only a few details. The operator still needs to know who you are before money leaves the account. Its licence (where it holds one), its payment partners and anti-money-laundering rules all require this. So the request often arrives at the first withdrawal. It can also arrive when an amount passes a threshold in the terms. This is normal practice, not a sign that something has gone wrong. Read the identity clause in the terms before your first deposit. Then the request will not come as a surprise."
+      },
+      {
+        "title": "When is a document request most likely?",
+        "text": "Most requests follow a trigger set out in the operator's terms. The four most common triggers are:\n\n• your first withdrawal request;\n• a withdrawal or total deposits above a threshold set by the operator;\n• a new payment method, or one whose name does not match the account;\n• account activity that the operator's risk checks flag as unusual.\n\nA request can also come if your age or address is in doubt. Thresholds differ between operators and change over time. The terms or the cashier page should state them. If they do not, ask support in writing before you deposit."
+      },
+      {
+        "title": "Which documents are usually requested, and how should I send them?",
+        "text": "Most operators ask for a valid photo ID, such as a passport or national identity card. Many also ask for proof of address, such as a recent utility bill or bank statement. You may need to show that the payment method is yours. The operator will explain how, for example a card photo with some digits covered. For large sums, it can also ask where the money came from. Send documents only through the upload page in your official account area. Never send them by chat, email or social media to someone who contacts you first. Fraudsters copy support teams to collect identity documents."
+      },
+      {
+        "title": "Can I sign in with a crypto wallet and never give my name?",
+        "text": "You may be able to start without a name, but that is not guaranteed for the life of the account. A wallet login replaces the usual email and password. It does not replace the operator's duty to check customers where its rules require it. A name and documents can still be requested at withdrawal or after a risk flag. A wallet is also not private by default. Every transfer is recorded on a public blockchain. The exchange that sold you the crypto may also hold your identity details. Treat a wallet login as a faster start, not as anonymity."
+      },
+      {
+        "title": "What happens if I send stablecoins on the wrong network?",
+        "text": "The funds may be lost. In some cases only the operator can recover them, and recovery is not guaranteed. Stablecoins such as USDT and USDC exist on several networks. An address on one network does not always accept tokens sent on another. Any recovery depends on the operator's support team and its terms. It can take time and may carry a fee. Before you send, check three things:\n\n• the network named in the cashier matches the network chosen in your wallet;\n• the full deposit address matches, character by character;\n• the cashier's minimum deposit for that asset and network.\n\nIf something goes wrong, contact operator support with the transaction ID. Do not send a second transfer to test a fix."
+      },
+      {
+        "title": "Do crypto withdrawals skip identity checks?",
+        "text": "No, there is no such guarantee. The cashier method does not change the operator's rules on identity. Many operators check before the first crypto withdrawal, just as they would for a bank transfer. Others check only above a threshold or after a risk flag. Some terms also let the operator ask for documents at any time. A crypto payout may move quickly once it is approved. The approval itself can still wait for a check. Read the withdrawal section of the terms for the exact rule that applies to your account."
+      },
+      {
+        "title": "What is a withdrawal ceiling before verification?",
+        "text": "It is the maximum amount the operator lets you withdraw before your identity has been checked. Some operators apply it per transaction. Others apply it per day, per month or over the life of the account. Once you pass the check, higher limits usually apply, but the operator still sets them. Ceilings are not standard, and this site does not publish figures because they change. Look for them in the cashier or the withdrawal terms. After a check, limits are often higher, and a large withdrawal is less likely to pause for documents."
+      },
+      {
+        "title": "Why was my withdrawal paused after a large win?",
+        "text": "A large win is one of the most common reasons for a review. The operator may want to confirm your identity and your payment method. It may also ask about the source of the funds you deposited. It may check that the bonus rules and game rules were followed. A pause is not proof of wrongdoing on either side. Reply through your official account area and keep copies of what you send. Ask support in writing for an expected timeframe. Do not open a second account while you wait. Most terms forbid this, and it can lead to a closed account."
+      },
+      {
+        "title": "Can I withdraw to a different method from the one I used to deposit?",
+        "text": "Often not, at least not straight away. Many operators apply a same-method rule. Money goes back first to the method you used to deposit, up to the amount deposited. Any balance above that may then go to another method in your name, such as a bank transfer. Some methods cannot receive payouts at all. Prepaid vouchers and some mobile payments are usually deposit-only. Adding a new withdrawal method commonly triggers an identity check. The name on the method must match the name on the account. Check these cashier rules before you deposit, not when you want to withdraw."
+      },
+      {
+        "title": "How does bonus wagering affect a withdrawal?",
+        "text": "Wagering means you must stake a set multiple of the bonus before you can withdraw. Some terms apply the multiple to the bonus and the deposit together. Until you meet it, bonus funds and their winnings are usually locked. Withdrawing early can cancel the bonus. Before you accept an offer, find four conditions in the bonus terms:\n\n• the wagering requirement and what it applies to;\n• any maximum cash-out from bonus winnings;\n• games that are excluded or count less towards wagering;\n• the time limit to complete the wagering.\n\nA bonus does not replace the identity check. You may finish the wagering and still need documents before payment. You can usually decline a bonus at the cashier."
+      },
+      {
+        "title": "What is an inactivity fee, and how do I avoid surprises?",
+        "text": "It is a charge some operators take from a balance after a long period without activity. The terms set the period and the amount, so this site does not quote figures. Over time, a small balance can shrink to zero. To avoid surprises, read the dormant-account clause before you deposit. Withdraw any balance you do not plan to use soon. If you want to stop, close the account in writing and keep the confirmation. Check also whether the operator charges for withdrawals or currency conversion. These charges usually appear in the cashier or in the fees section of the terms."
+      },
+      {
+        "title": "Can a bonus be removed if my documents are refused?",
+        "text": "Yes, in many cases. Terms often say that a bonus, and any winnings from it, can be removed if the account cannot be verified. Some terms go further and allow other winnings to be voided too. Whether your own deposit is returned depends on the terms and on the reason for refusal. A refusal is often about a blurred image, an expired document or a name mismatch. Ask support which document failed and why. Then send a clear, valid copy through the account area. Keep the whole exchange in writing in case you need to complain later."
+      },
+      {
+        "title": "What is the ANJ license for online play in France?",
+        "text": "For online play, the ANJ (Autorité nationale des jeux) authorises three types of offer: sports betting, horse-race betting and poker. Online casino games, such as slots and roulette, are outside that authorised catalogue. Lottery and scratch games are run by FDJ under a separate exclusive-rights regime, which the ANJ also oversees. A licensed operator must check each player's identity and age. It must also offer tools to limit play. The ANJ keeps a public list of licensed operators. A licence claim is only useful if it matches that list. Rules can change."
+      },
+      {
+        "title": "Is a casino en ligne sans vérification d'identité legal for players in France?",
+        "text": "A site that offers online slots or roulette to players in France is not an ANJ-authorised offer. Sites marketed with delayed checks often fall into this group. They usually hold a licence from another country, or none at all. French player protections may not apply. The games mediator (médiateur des jeux) cannot handle disputes with sites that hold no ANJ licence. The voluntary gambling ban does not bind them either. Your account would be governed by the operator's foreign terms. Licensed operators in France must verify identity, so the label does not fit them. This site cannot give legal advice on your personal position."
+      },
+      {
+        "title": "What can I do if I have a dispute with an offshore site compared with an ANJ-licensed one?",
+        "text": "With an ANJ-licensed operator, you complain to the operator first. If that fails, or there is no reply within 20 days, you can refer the dispute to the games mediator (médiateur des jeux) linked to the ANJ. With an offshore site, that French route does not apply. You must follow the complaint steps in the operator's terms. These may name a foreign regulator or an alternative dispute resolution (ADR) body. Such bodies can be slow, and some have little power to act. Language, distance and foreign law add further barriers. No route guarantees that money will be recovered. Keep emails, screenshots and transaction IDs from the start."
+      },
+      {
+        "title": "Why do licensed operators have to identify customers?",
+        "text": "French anti-money-laundering and counter-terrorist-financing rules, known as LCB-FT, apply to gambling operators. Operators must know who their customers are and check identity documents. They must watch for unusual transactions. They must report suspicions to Tracfin, the French financial intelligence unit. Identity checks also keep minors out and help enforce self-exclusion. They reduce fraud, such as stolen cards or accounts opened in another person's name. For players, a checked account usually means fewer surprises at withdrawal. The check takes time, but it is part of a regulated service."
+      },
+      {
+        "title": "Where can I get help in France?",
+        "text": "If gambling worries you, or worries someone close to you, contact Joueurs Info Service. It is a national helpline run by Santé publique France. It offers anonymous, confidential help to players and their families. Calls are not charged at a premium rate. Call 09 74 75 13 13. You do not need to be in debt or in crisis to ask for help. A doctor can also refer you to specialist addiction services. Help in France is open to you even if you played on an offshore site."
+      },
+      {
+        "title": "Which tools can help me control my play?",
+        "text": "Most tools work best when you set them before you play. Look for these four:\n\n• deposit limits per day, week or month, set in the account area;\n• time-outs, which block the account for a short period you choose;\n• self-exclusion with the operator for a longer period;\n• the voluntary gambling ban with the ANJ (interdiction volontaire de jeux), which lasts at least three years.\n\nThe ban covers French casinos and gaming clubs, ANJ-licensed sites, and FDJ and PMU games played through a player account. Offshore sites are not bound by it. Lowering a limit usually takes effect at once. Raising one often involves a waiting period."
+      }
+    ]
+  },
+  "termsAndConditionsMeta": {
+    "title": "Terms of Use and Disclosure | Casino Sans Vérification",
+    "description": "Terms for using this information site: 18+ only, not a gambling operator, affiliate disclosure, limits of liability and governing law."
+  },
+  "termsAndConditions": {
+    "title": "Terms of use and affiliate disclosure",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Effective date: 6 November 2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "These terms explain the rules for using this site. They also explain how the site is funded. Please read them before you use any page or link."
+      },
+      {
+        "type": "paragraph",
+        "text": "By using this site, you accept these terms. If you do not accept them, please do not use the site."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "1. Who we are",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "In these terms, \"we\", \"us\" and \"the publisher\" mean the publisher of this site. \"This site\" means the Casino Sans Vérification site and all of its pages."
+          }
+        ]
+      },
+      {
+        "heading": "2. What this site does and does not do",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site is an information site, not a gambling operator. It explains how online gambling accounts, identity checks and payments usually work. It also sets out the legal frame for adults in France."
+          },
+          {
+            "type": "paragraph",
+            "text": "This site does:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "publish general information about online gambling for adult readers",
+              "compare verification models and payment routes in general terms",
+              "link to third-party sites, including operator sites and public bodies"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This site does not:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "operate games or run any gambling service",
+              "accept bets or wagers of any kind",
+              "hold, transfer or manage player funds",
+              "verify anyone's identity or check any documents",
+              "give legal, tax or financial advice"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If you need advice on your own situation, please speak to a qualified professional."
+          }
+        ]
+      },
+      {
+        "heading": "3. Age and responsible use",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site is for adults aged 18 and over only. If you are under 18, please leave the site now."
+          },
+          {
+            "type": "paragraph",
+            "text": "Gambling can cause harm. Set limits on time and money before you play. Never gamble to win back losses."
+          },
+          {
+            "type": "paragraph",
+            "text": "If gambling is causing problems for you or someone close to you, help is available. In France, contact Joueurs Info Service on 09 74 75 13 13."
+          },
+          {
+            "type": "paragraph",
+            "text": "The voluntary gambling ban (interdiction volontaire de jeux) is a form of self-exclusion."
+          }
+        ]
+      },
+      {
+        "heading": "4. Local law and your responsibility",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "You must follow the law where you live. It is your duty to check that any gambling service you use is legal for you."
+          },
+          {
+            "type": "paragraph",
+            "text": "In France, the ANJ (Autorité nationale des jeux) licenses online sports betting, horse-race betting and poker. Online casino games, such as slots and roulette, are outside the authorised online offer."
+          },
+          {
+            "type": "paragraph",
+            "text": "This site gives no help to bypass identity checks, geo-restrictions or anti-money-laundering rules. Please do not ask us for this kind of help."
+          }
+        ]
+      },
+      {
+        "heading": "5. Accuracy and updates",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The content on this site is general information only. These terms took effect on 6 November 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "Operators change their terms, limits, fees and identity policies often. Licence status can also change. For this reason, we cannot promise that every detail is current when you read it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Before you act on any information, confirm offers, limits and fees in the operator's cashier and terms. Check licence status before you sign up."
+          },
+          {
+            "type": "paragraph",
+            "text": "This site aims to update pages when it finds a change. We may also remove pages without notice."
+          }
+        ]
+      },
+      {
+        "heading": "6. Affiliate disclosure",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Some links on this site may be affiliate links. This site may earn a commission when a reader follows a link and then registers or deposits with an operator. This commission is paid by the operator or an affiliate network, not by you."
+          },
+          {
+            "type": "paragraph",
+            "text": "Commission does not change how our tables or criteria are defined. The same definitions apply whether or not a link earns money."
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not sell rankings or positions. No operator can pay to appear higher on this site."
+          },
+          {
+            "type": "paragraph",
+            "text": "Affiliate links are marked as sponsored where the law or the network requires it."
+          },
+          {
+            "type": "paragraph",
+            "text": "Offers shown or described on this site can change at any time. Always confirm an offer on the operator's own site before you sign up or deposit."
+          }
+        ]
+      },
+      {
+        "heading": "7. Third-party sites",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site links to sites run by other people. These include operators, payment providers and public bodies."
+          },
+          {
+            "type": "paragraph",
+            "text": "We do not control these sites. We are not responsible for their content, their terms or their decisions. We are also not responsible for how they handle your personal data."
+          },
+          {
+            "type": "paragraph",
+            "text": "When you leave this site, the other site's terms and privacy notice apply. Please read them before you share any information."
+          }
+        ]
+      },
+      {
+        "heading": "8. Acceptable use",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "You may use this site for your own personal, non-commercial reading. You must not:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "copy or scrape content for resale or republication",
+              "use this site for any unlawful purpose",
+              "try to disrupt, damage or gain unauthorised access to this site",
+              "pretend to be the publisher or claim to act for us"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "We may block access for anyone who breaks these rules."
+          }
+        ]
+      },
+      {
+        "heading": "9. Intellectual property",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The text, tables and layout of this site belong to the publisher of this site, unless stated otherwise."
+          },
+          {
+            "type": "paragraph",
+            "text": "You may quote short extracts if you name this site as the source and link back to the page. Any other use needs our written permission."
+          },
+          {
+            "type": "paragraph",
+            "text": "Trade marks and names of third parties belong to their owners. Their use on this site does not suggest any partnership or endorsement."
+          }
+        ]
+      },
+      {
+        "heading": "10. Limitation of liability",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site provides general information free of charge. You use it at your own risk."
+          },
+          {
+            "type": "paragraph",
+            "text": "To the extent allowed by law, we are not liable for any loss from gambling. This includes lost deposits, lost bets and bonuses forfeited under an operator's terms."
+          },
+          {
+            "type": "paragraph",
+            "text": "We are also not liable for decisions made by an operator, such as a closed account or a delayed withdrawal. The same applies to loss caused by relying on information that has since changed."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nothing in these terms limits any liability that cannot be limited under applicable law."
+          }
+        ]
+      },
+      {
+        "heading": "11. Changes to these terms",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "We may update these terms from time to time. The effective date at the top of this page shows when they last changed."
+          },
+          {
+            "type": "paragraph",
+            "text": "If you keep using this site after a change, you accept the updated terms."
+          }
+        ]
+      },
+      {
+        "heading": "12. Governing law",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "These terms are governed by the laws of France. The courts of France have jurisdiction, to the extent the law allows."
+          },
+          {
+            "type": "paragraph",
+            "text": "Questions about the content of these terms are not a substitute for legal advice."
+          }
+        ]
+      }
+    ]
+  },
+  "privacyPolicyMeta": {
+    "title": "Privacy Notice and Cookies | Casino Sans Vérification",
+    "description": "How this information site handles server logs, cookies and affiliate clicks for readers in France and the EU, and your GDPR rights. 18+."
+  },
+  "privacyPolicy": {
+    "title": "Privacy notice and cookies",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Effective date: 6 November 2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "This notice explains what personal data this site may process when you visit it. It covers this site only. It applies to readers in France and the wider European Union."
+      },
+      {
+        "type": "paragraph",
+        "text": "This site is an information site. It is not the operator of any gambling service. When you leave this site for an operator site, that operator's own privacy notice applies. Please read it before you sign up or share any data there."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Who is responsible for your data",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The publisher of this site is the data controller. It decides why and how personal data is processed on this site."
+          }
+        ]
+      },
+      {
+        "heading": "What this site does not collect",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site does not run games, open accounts or handle payments. For this reason, it does not ask for or store the following data:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "identity documents, such as a passport, identity card or proof of address",
+              "payment card details or bank account details",
+              "gambling account data, such as balances, bets or transaction history",
+              "crypto wallet addresses or private keys"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "If an operator asks you for any of this data, the request comes from the operator. It is covered by the operator's privacy notice, not this one."
+          }
+        ]
+      },
+      {
+        "heading": "What data may be processed",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "The table below lists the categories of data this site may process. It also shows where the data comes from, why it is used, and the legal basis under the GDPR."
+          },
+          {
+            "type": "paragraph",
+            "text": "Only categories in use are described."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Data category",
+              "Source",
+              "Purpose",
+              "Legal basis (GDPR)",
+              "Retention"
+            ],
+            "rows": [
+              [
+                "Server logs (IP address, browser type, pages viewed, time of visit)",
+                "the hosting provider",
+                "Keep the site secure and fix technical faults",
+                "Legitimate interest in running a safe, working site",
+                "kept for a short period, then deleted"
+              ],
+              [
+                "Analytics data (if used)",
+                "an analytics tool, if one is used",
+                "Understand which pages readers use",
+                "Your consent, unless the tool uses a configuration exempt under CNIL guidance",
+                "kept only while needed to see which pages are read"
+              ],
+              [
+                "Affiliate click identifier",
+                "Your click on a link to an operator site",
+                "Record that a visit came from this site",
+                "Legitimate interest or consent",
+                "kept only as long as needed to record the click"
+              ],
+              [
+                "Contact messages (if a contact route is offered)",
+                "messages a reader sends to this site, if a contact route is offered",
+                "Reply to the message",
+                "Legitimate interest in answering readers",
+                "kept only as long as needed to reply"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cookies and similar technologies",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "A cookie is a small file that a site stores on your device. Similar technologies include pixels and local storage. This site separates them into two groups."
+          },
+          {
+            "type": "paragraph",
+            "text": "Strictly necessary cookies may be used for the site to work. They may also store your cookie choices. These cookies do not need your consent."
+          },
+          {
+            "type": "paragraph",
+            "text": "Non-essential cookies include analytics or tracking cookies that are not exempt. Under CNIL rules, they are used only after you give consent. You can refuse them. The site still works if you refuse. You can also delete cookies in your browser."
+          },
+          {
+            "type": "paragraph",
+            "text": "CNIL guidance limits how long cookies and consent choices may be kept."
+          }
+        ]
+      },
+      {
+        "heading": "Affiliate links and what they pass",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Some links on this site lead to operator sites. When you click such a link, a click identifier may be passed to the operator or to an affiliate network. The identifier shows that your visit came from this site."
+          },
+          {
+            "type": "paragraph",
+            "text": "This site does not pass your name, email address or payment data through these links. The operator or affiliate network may report back that a click led to a sign-up. These reports do not include your name or contact details."
+          },
+          {
+            "type": "paragraph",
+            "text": "Once you reach the operator site, the operator decides what data to collect. That processing is covered by the operator's privacy notice. The operator or an affiliate network may pay this site a commission for those clicks. You do not pay that commission."
+          }
+        ]
+      },
+      {
+        "heading": "Who receives data",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Personal data processed by this site may be shared with the following recipients, and only for the purposes in the table above:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "the hosting provider",
+              "an analytics provider, if one is used",
+              "affiliate networks, for click identifiers",
+              "public authorities, where the law requires disclosure"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "This site does not sell personal data. It does not share data with other parties for their own marketing."
+          }
+        ]
+      },
+      {
+        "heading": "Transfers outside the EU",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Some providers may store or access data outside the European Economic Area (EEA), which includes the EU. Where this happens, a legal safeguard is used. Examples are an adequacy decision by the European Commission or standard contractual clauses."
+          }
+        ]
+      },
+      {
+        "heading": "How long data is kept",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Data is kept only as long as needed for its purpose. The retention period for each category is shown in the table above."
+          },
+          {
+            "type": "paragraph",
+            "text": "When a period ends, the data is deleted or anonymised."
+          }
+        ]
+      },
+      {
+        "heading": "Your rights",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Under the GDPR and French data protection law, you have the following rights, in some cases:"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "access to your data",
+              "rectification of inaccurate data",
+              "erasure of your data",
+              "restriction of processing",
+              "objection to processing based on legitimate interest",
+              "portability of data you have provided, where processing is based on consent or a contract",
+              "withdrawal of consent at any time",
+              "setting instructions for your data after your death (French law)"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "A request can be made in writing to the publisher of this site. This site may ask for information to confirm your request. It will ask for an identity document only if there is reasonable doubt about who is making the request. A reply is due within one month. In complex cases, this period can be extended by up to two months. You will be told if this happens."
+          },
+          {
+            "type": "paragraph",
+            "text": "Withdrawing consent does not affect processing that took place before you withdrew it."
+          }
+        ]
+      },
+      {
+        "heading": "Complaints",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "If you believe your data has been handled wrongly, you can complain to the CNIL. The CNIL is the French data protection authority."
+          }
+        ]
+      },
+      {
+        "heading": "Age",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site is for adults aged 18 and over. It does not knowingly process data of minors. If you believe a minor has sent data to this site, make a request in writing to the publisher of this site. The data will be deleted."
+          }
+        ]
+      },
+      {
+        "heading": "Security",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This site uses HTTPS to protect data in transit between your device and the server. Access to server logs is limited at the hosting provider. No system is fully secure, but this site takes reasonable steps to protect the data it holds."
+          }
+        ]
+      },
+      {
+        "heading": "Changes to this notice",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "This notice may change when the site's tools or the law change. The effective date at the top of the page shows the latest version. Please check this page from time to time."
+          }
+        ]
+      }
+    ]
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "faq": "FAQ",
+    "terms": "Terms",
+    "privacy": "Privacy"
+  }
+}

@@ -1,0 +1,132 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+}
+
+.list {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  border-bottom: 1px solid rgba(35, 31, 32, 0.12);
+}
+
+.trigger {
+  background: none;
+  border: none;
+  padding: 52px 24px 20px;
+  cursor: pointer;
+  font-family: var(--font-family-main);
+  font-size: 34px;
+  font-weight: var(--font-weight-main);
+  color: var(--color-black);
+  border-bottom: 3px solid var(--color-black);
+  margin-bottom: -1px;
+  flex: 1;
+  text-align: center;
+  text-transform: capitalize;
+  /* line-height: 1.2; */
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.trigger:hover {
+  color: var(--color-purple);
+}
+
+.trigger[data-state='active'] {
+  color: var(--color-purple);
+  border-bottom-color: var(--color-purple);
+}
+
+.onDark .list {
+  border-bottom-color: rgba(255, 255, 255, 0.18);
+}
+
+.onDark .trigger {
+  color: var(--color-white);
+  border-bottom-color: rgba(255, 255, 255, 0.55);
+}
+
+.onDark .trigger:hover,
+.onDark .trigger[data-state='active'] {
+  color: var(--color-purple);
+  border-bottom-color: var(--color-purple);
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  outline: none;
+}
+
+.panel:focus-visible {
+  outline: 2px solid var(--color-purple);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1024px) {
+  .trigger {
+    font-size: 22px;
+    padding: 14px 12px 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .root {
+    gap: 18px;
+  }
+  .list {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 12px;
+    border-bottom: none;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .list::-webkit-scrollbar {
+    display: none;
+  }
+
+  .trigger {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    border: none;
+    margin-bottom: 0;
+    background: var(--color-white);
+    color: var(--color-black);
+    border-radius: 999px;
+    padding: 18px 36px;
+    font-size: 18px;
+    text-transform: none;
+  }
+
+  .trigger:hover {
+    color: var(--color-black);
+  }
+
+  .trigger[data-state='active'] {
+    background: var(--color-purple);
+    color: var(--color-black);
+    border-bottom-color: transparent;
+  }
+
+  .onDark .trigger {
+    background: var(--color-white);
+    color: var(--color-black);
+    border-bottom-color: transparent;
+  }
+
+  .onDark .trigger[data-state='active'] {
+    background: var(--color-purple);
+    color: var(--color-black);
+  }
+}

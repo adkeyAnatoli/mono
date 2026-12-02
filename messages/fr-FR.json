@@ -1,0 +1,1657 @@
+{
+  "LanguageSelect": {
+    "french": "FR",
+    "english": "EN"
+  },
+  "footer": {
+    "title": "Casino sans vérification",
+    "about": "À propos",
+    "faq": "FAQ",
+    "terms": "Conditions",
+    "privacy": "Confidentialité"
+  },
+  "header_section": {
+    "playNow": "Jouer"
+  },
+  "notFoundPage": {
+    "title": "La page que vous cherchiez n'existe pas.",
+    "description": "L'adresse a peut-être été mal saisie, ou la page a été déplacée.",
+    "home": "Page d'accueil"
+  },
+  "metaData": {
+    "title": "Contrôles d'identité : casino sans vérification en France",
+    "description": "Casino sans vérification en France : contrôles différés, caisse crypto, plafonds de retrait et cadre ANJ. 18 ans et plus. Ce site n'est pas l'opérateur."
+  },
+  "homePage": {
+    "title": "Casino sans vérification : les contrôles d'identité différés en France",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "De nombreux sites de jeux destinés aux joueurs en France promettent une inscription rapide, avec peu de formulaires. L'expression casino sans vérification désigne le plus souvent cette promesse. Cette page explique les principaux modèles de vérification, les voies de paiement, les règles de retrait et le cadre juridique français. Dans la plupart des cas, les contrôles d'identité sont différés, non supprimés. Quatre tableaux comparent des schémas types, sans nommer de marque."
+      },
+      {
+        "type": "paragraph",
+        "text": "Cette page s'adresse aux adultes de 18 ans et plus. Ce site est un site d'information. Ce site n'est pas l'opérateur. Il n'exploite pas de jeux, ne conserve pas de fonds et ne vérifie l'identité de personne. Les conditions, les plafonds et les frais évoluent. Confirmez-les auprès de l'opérateur avant tout dépôt."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Ce que la mention signifie sur un site de casino",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Dans la publicité, «sans vérification» signifie rarement que personne ne contrôlera jamais qui vous êtes. Cela signifie le plus souvent que l'opérateur demande moins d'informations au départ. Les documents arrivent plus tard. Ils sont souvent exigés lorsque vous demandez un retrait."
+          },
+          {
+            "type": "paragraph",
+            "text": "La mention décrit un calendrier. Elle ne décrit pas un statut juridique. Elle n'est pas non plus une promesse de confidentialité. Lisez toute affirmation de ce type dans les conditions générales, pas dans la bannière."
+          },
+          {
+            "type": "paragraph",
+            "text": "La mention signifie en général :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Une inscription rapide avec une adresse e-mail ou un portefeuille crypto.",
+              "Moins de champs de formulaire avant le premier dépôt.",
+              "Des documents d'identité demandés plus tard, pas au départ."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "La mention ne signifie pas :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Qu'aucun document d'identité ne sera jamais demandé.",
+              "Que les retraits restent anonymes ou échappent à tout examen.",
+              "Que le site est agréé ou légal en France."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Comparez les modèles de vérification avant de vous inscrire",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Lorsque l'on cherche les meilleurs casino sans vérification, la réponse honnête est un ensemble de critères, pas un classement. Le choix le plus adapté dépend de la licence, des conditions écrites et des règles de retrait. Il dépend aussi de la quantité de données que vous acceptez de partager, et du moment où vous les partagez."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le tableau ci-dessous compare six modèles de vérification. Il ne note ni ne classe aucun opérateur. Lisez chaque ligne comme un schéma type."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tableau 1. Schémas types uniquement — chaque opérateur fixe ses propres règles. Confirmez dans les conditions générales de l'opérateur et dans la caisse."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Modèle",
+              "Activités généralement proposées",
+              "Voies de paiement",
+              "Note sur le dépôt minimum",
+              "Documents",
+              "Moment de la validation",
+              "Délai de retrait",
+              "Avantage principal",
+              "Limite principale"
+            ],
+            "rows": [
+              [
+                "Compte à contrôles différés",
+                "Machines à sous, tables en direct, parfois paris sportifs",
+                "Cartes, portefeuilles électroniques, crypto, virement bancaire",
+                "Fixé par l'opérateur — confirmez dans la caisse",
+                "Pièce d'identité, justificatif de domicile, justificatif de paiement",
+                "Souvent au premier retrait ou au-delà d'un seuil",
+                "Dépend des contrôles, du moyen et de la file d'attente de l'opérateur",
+                "Démarrage rapide avec un compte classique",
+                "Le retrait peut être suspendu jusqu'à l'approbation des documents"
+              ],
+              [
+                "Inscription par e-mail uniquement",
+                "Machines à sous et autres jeux de casino",
+                "Crypto, certains portefeuilles électroniques",
+                "Fixé par l'opérateur — confirmez dans la caisse",
+                "Peu à l'inscription ; dossier complet possible plus tard",
+                "Plus tard, sur un déclencheur ou au retrait",
+                "Peut ralentir dès qu'un contrôle commence",
+                "Données minimales à l'inscription",
+                "Un contrôle complet peut encore arriver à tout moment"
+              ],
+              [
+                "Connexion par portefeuille crypto",
+                "Machines à sous, jeux crypto, parfois paris sportifs",
+                "Crypto uniquement",
+                "Fixé par l'opérateur, souvent indiqué en crypto — confirmez dans la caisse",
+                "Aucun à la connexion ; documents possibles plus tard",
+                "Au retrait ou sur des alertes de risque",
+                "Validation de l'opérateur plus confirmation du réseau",
+                "Le portefeuille sert à la connexion et à la caisse",
+                "Trace publique sur la blockchain ; voie de réclamation souvent floue"
+              ],
+              [
+                "Jeu sans compte",
+                "Jeux de casino, parfois paris",
+                "Prestataire de paiement lié à la banque",
+                "Fixé par l'opérateur — confirmez dans la caisse",
+                "Identité transmise par la banque ou le prestataire",
+                "Dès le premier dépôt, en arrière-plan",
+                "En général vers le même compte bancaire",
+                "Pas de formulaire d'inscription distinct",
+                "Dépend de la disponibilité et des règles du prestataire"
+              ],
+              [
+                "Prestataire d'identité externe",
+                "Variable selon l'opérateur",
+                "Cartes, virement bancaire, portefeuilles électroniques",
+                "Fixé par l'opérateur — confirmez dans la caisse",
+                "Traités par une application d'identité ou une identité bancaire",
+                "À l'inscription ou au premier dépôt, via le prestataire",
+                "En général plus fluide une fois le résultat accepté",
+                "Moins de documents à envoyer à l'opérateur",
+                "Les données sont partagées avec un tiers"
+              ],
+              [
+                "Plateforme Web3 / on-chain",
+                "Jeux sur contrats intelligents, paris en crypto",
+                "Connexion du portefeuille",
+                "Fixé par la plateforme — confirmez avant de connecter",
+                "Souvent aucun au départ ; les règles varient",
+                "Flou ; peut changer sans préavis",
+                "Dépend du contrat et du réseau",
+                "Jeu direct depuis un portefeuille",
+                "Statut juridique et voie de litige souvent flous"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Une note sur les sites agréés par l'ANJ. Ces opérateurs doivent vérifier l'identité et l'âge de chaque client. Un contrôle complet est exigé avant tout retrait de gains. Ce ne sont pas des sites « sans vérification »."
+          }
+        ]
+      },
+      {
+        "heading": "Ce qui distingue les principaux modèles",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Le tableau ci-dessus donne le détail. Ces notes n'ajoutent que ce que les lignes ne peuvent pas montrer. Aucun de ces modèles ne garantit l'anonymat."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les sites à contrôles différés sont des casinos ordinaires. L'inscription y est courte. Les documents sont simplement demandés plus tard. Les comptes ouverts par e-mail uniquement commencent par une adresse et un mot de passe. Un nom, une date de naissance et un pays suivent souvent peu après."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avec une connexion par portefeuille crypto, le portefeuille tient lieu de compte. L'opérateur voit l'adresse. Il voit aussi les transactions qui y sont liées. Ces registres sont publics sur la blockchain. Les caisses exclusivement crypto n'acceptent que des actifs numériques. Les soldes peuvent s'afficher en crypto. Ils peuvent aussi être convertis pour l'affichage. La valeur d'un solde peut bouger avec le marché."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le jeu sans compte se passe du formulaire d'inscription. Une banque ou un prestataire de paiement transmet une identité déjà vérifiée, en arrière-plan. Cette voie n'est pas anonyme. Votre banque sait déjà qui vous êtes. Les retraits reviennent en général vers le même compte bancaire."
+          },
+          {
+            "type": "paragraph",
+            "text": "Une application d'identité externe, ou une identité bancaire, mène le contrôle. L'opérateur reçoit un résultat. Vos données sont partagées avec ce tiers. Les plateformes Web3 connectent un portefeuille au lieu d'ouvrir un compte. Les règles peuvent figurer dans le code autant que dans les conditions générales. La voie de litige est souvent floue. Elle peut même manquer."
+          }
+        ]
+      },
+      {
+        "heading": "Casino en ligne sans vérification : inscription et contrôles du compte",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les comptes en ligne passent en général par trois étapes. Chaque étape peut ajouter un nouveau contrôle. La quantité de données demandées tend à croître avec les sommes en jeu."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "À l'inscription"
+          },
+          {
+            "type": "paragraph",
+            "text": "C'est à l'inscription que le formulaire réduit apparaît. L'opérateur collecte le nécessaire pour ouvrir le compte."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Une adresse e-mail ou un portefeuille crypto, plus un mot de passe.",
+              "Une date de naissance, ou une déclaration selon laquelle vous avez 18 ans ou plus."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Au premier dépôt"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le premier dépôt rattache des fonds au compte. Cette étape peut amener le premier petit contrôle."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Le nom figurant sur le moyen de paiement peut devoir correspondre au compte.",
+              "Le prestataire de paiement peut mener ses propres contrôles et limites."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Au premier retrait et ensuite"
+          },
+          {
+            "type": "paragraph",
+            "text": "Le premier retrait est le moment le plus courant pour les documents. Un compte ancien n'y échappe pas."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Une demande de documents d'identité et de domicile, avec le retrait suspendu jusqu'à l'approbation.",
+              "De nouveaux contrôles après un changement de moyen, et des contrôles périodiques sur les comptes de longue date."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Un compte qui s'ouvre avec peu de contrôles reste rarement ainsi."
+          }
+        ]
+      },
+      {
+        "heading": "Critères de choix à vérifier en premier",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Six vérifications vous en apprennent plus que n'importe quelle bannière. Faites-les avant d'ouvrir un compte."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Licence : un régulateur nommé et un numéro sur le registre public, pas seulement un logo.",
+              "France : le site indique sa position pour les joueurs en France.",
+              "Politique d'identité : la clause KYC (connaissance du client), ses déclencheurs et le lien avec le retrait.",
+              "Libellés déclencheurs tels que « seuil » ou « à notre discrétion ».",
+              "Caisse : minimums, plafonds, frais et obligation éventuelle de renvoyer les retraits vers le moyen de dépôt.",
+              "Service client : chat en direct ou e-mail, un délai de réponse annoncé et une voie de réclamation nommée."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Casino en ligne sans vérification d'identité : contrôles différés, non supprimés",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les règles françaises et européennes de lutte contre le blanchiment et le financement du terrorisme exigent que les opérateurs connaissent leurs clients. En France, ces règles portent le nom de LCB-FT. Les opérateurs agréés doivent identifier les clients et surveiller les activités inhabituelles. Beaucoup d'opérateurs titulaires d'une licence à l'étranger appliquent des règles similaires au titre de leur propre licence."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le contrôle intervient en général avant un retrait. C'est le moment où l'argent quitte l'opérateur. C'est aussi un point clé pour empêcher la fraude et le blanchiment. Pour cette raison, une inscription courte signifie rarement un retrait court."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Ce qui déclenche en général une demande de documents"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les opérateurs fixent leurs propres déclencheurs. Toujours les mêmes événements apparaissent dans la plupart des conditions générales."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Votre première demande de retrait.",
+              "Un dépôt ou un retrait au-delà du seuil de l'opérateur.",
+              "Un changement de moyen de paiement, ou un schéma de jeu inhabituel.",
+              "Un doute sur votre âge ou votre identité."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Documents couramment demandés"
+          },
+          {
+            "type": "paragraph",
+            "text": "La liste varie selon l'opérateur. Les montants plus élevés amènent en général plus de questions."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Une pièce d'identité avec photo en cours de validité, telle qu'un passeport ou une carte nationale d'identité.",
+              "Un justificatif de domicile, tel qu'une facture récente.",
+              "Un justificatif du moyen de paiement, tel qu'un relevé bancaire.",
+              "Un justificatif de l'origine des fonds, pour les montants plus élevés."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "N'envoyez des documents que via l'espace officiel du compte."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que les contrôles différés peuvent apporter",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les contrôles différés conviennent à des premiers pas prudents, pas à des sommes importantes. Ils peuvent vous aider à juger un opérateur avant de lui transmettre des documents."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Un démarrage rapide, sans envoyer de documents tout de suite.",
+              "Une occasion de tester un petit dépôt et le service client.",
+              "Moins de formulaires avant de voir les jeux et la caisse.",
+              "Une option crypto pour les joueurs qui détiennent déjà de la crypto."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces points concernent le confort d'usage. Ils ne changent ni votre situation juridique, ni votre droit de réclamation."
+          }
+        ]
+      },
+      {
+        "heading": "Casino crypto sans vérification : fonctionnement de la caisse crypto",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Une caisse crypto ne fonctionne pas comme un paiement par carte. L'opérateur affiche une adresse de portefeuille et une liste de réseaux pris en charge. Vous envoyez des fonds depuis votre propre portefeuille vers cette adresse. Le dépôt apparaît après confirmation du réseau."
+          },
+          {
+            "type": "paragraph",
+            "text": "L'opérateur fixe le nombre de confirmations exigées. La charge du réseau influe sur leur durée. Les taux de change peuvent aussi bouger entre l'envoi et le crédit."
+          },
+          {
+            "type": "paragraph",
+            "text": "La crypto n'est pas anonyme par défaut. Les registres de la blockchain sont publics. N'importe qui peut suivre les transactions entre adresses. La plateforme d'échange qui vous a vendu la crypto peut aussi détenir vos informations d'identité."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tableau 2. Guide qualitatif — confirmez dans la caisse, les chiffres changent."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Actif",
+              "Délai de dépôt type",
+              "Principal facteur de frais",
+              "Note sur le retrait",
+              "Fréquence des contrôles d'identité"
+            ],
+            "rows": [
+              [
+                "Bitcoin",
+                "Peut être plus lent ; dépend de la charge du réseau et des confirmations exigées",
+                "Frais de minage, variables selon la demande",
+                "Traitement de l'opérateur plus délai réseau ; l'adresse doit être exacte",
+                "Moyenne — souvent au retrait ou au-delà d'un seuil"
+              ],
+              [
+                "Ethereum",
+                "Souvent plus rapide que le Bitcoin ; dépend des confirmations exigées",
+                "Frais de gas, qui montent quand le réseau est chargé",
+                "Traitement de l'opérateur plus délai réseau ; le jeton et le réseau doivent correspondre",
+                "Moyenne — souvent au retrait ou au-delà d'un seuil"
+              ],
+              [
+                "Litecoin",
+                "Souvent rapide ; les blocs sont produits plus souvent",
+                "En général des frais de réseau plus faibles",
+                "Traitement de l'opérateur plus délai réseau ; confirmez la prise en charge dans la caisse",
+                "Moyenne — souvent au retrait ou au-delà d'un seuil"
+              ],
+              [
+                "USDT / USDC",
+                "Dépend du réseau choisi",
+                "Le réseau choisi pour le jeton",
+                "Le réseau doit correspondre des deux côtés ; une erreur peut faire perdre les fonds",
+                "Moyenne — mêmes déclencheurs ; l'émetteur peut aussi geler les jetons"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Avant d'utiliser une caisse crypto, gardez ces précautions à l'esprit :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Vérifiez que le réseau correspond des deux côtés.",
+              "Envoyez d'abord un petit montant d'essai.",
+              "Attendez-vous à ce que la valeur bouge avant et après le transfert.",
+              "Souvenez-vous que les registres de portefeuille sont publics et permanents."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette page ne constitue pas un conseil en investissement. Détenir de la crypto comporte un risque propre, distinct du jeu."
+          }
+        ]
+      },
+      {
+        "heading": "Paiements par carte, portefeuille électronique et banque",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Beaucoup de sites qui utilisent la mention proposent aussi des moyens de paiement classiques. Ces moyens s'accompagnent de leurs propres contrôles. Le prestataire de paiement connaît souvent votre identité avant l'opérateur."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tableau 3. Schémas types — les frais et la disponibilité varient selon l'opérateur et le prestataire."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Moyen",
+              "Vitesse de dépôt",
+              "Frais habituels",
+              "Retrait possible",
+              "Probabilité d'un contrôle d'identité"
+            ],
+            "rows": [
+              [
+                "Carte de débit / crédit",
+                "Rapide",
+                "Fixés par le prestataire — confirmez",
+                "Souvent",
+                "Élevée — le nom sur la carte doit correspondre au compte"
+              ],
+              [
+                "Coupon prépayé",
+                "Rapide",
+                "Fixés par le prestataire — confirmez",
+                "En général non — les retraits passent par un autre moyen",
+                "Moyenne — les contrôles se déplacent vers le moyen de retrait"
+              ],
+              [
+                "Portefeuille électronique",
+                "En général rapide",
+                "Fixés par le prestataire — confirmez",
+                "Oui",
+                "Moyenne — le portefeuille électronique mène ses propres contrôles"
+              ],
+              [
+                "Paiement mobile",
+                "Rapide",
+                "Fixés par le prestataire — confirmez",
+                "Rarement",
+                "Moyenne — lié à une carte et à un compte téléphonique"
+              ],
+              [
+                "Virement bancaire",
+                "Plus lent",
+                "Fixés par la banque — confirmez",
+                "Oui",
+                "Élevée — le nom du compte doit correspondre"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Le nom sur la carte doit correspondre au compte. Un retrait vers une carte peut être refusé. Votre banque peut aussi appliquer ses propres règles aux paiements de jeux. Les coupons prépayés et le paiement mobile servent en général aux dépôts uniquement. Le retrait passe alors par un autre moyen, avec ses propres contrôles. Les portefeuilles électroniques mènent leurs propres contrôles d'identité. Le nom doit y correspondre aussi. Le virement bancaire est plus lent. Le nom associé à l'IBAN doit correspondre."
+          }
+        ]
+      },
+      {
+        "heading": "Retraits, plafonds et demande de documents",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Le retrait est le moment où la mention est mise à l'épreuve. Avant un contrôle, beaucoup d'opérateurs plafonnent ce que vous pouvez retirer. Après un contrôle, les plafonds montent en général. Les contrôles ne s'arrêtent pourtant pas. Cherchez les plafonds dans les conditions de paiement avant votre premier dépôt."
+          },
+          {
+            "type": "paragraph",
+            "text": "Tableau 4. Schéma général — les plafonds et les déclencheurs sont fixés par chaque opérateur."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Étape",
+              "Avant le contrôle d'identité",
+              "Après le contrôle d'identité"
+            ],
+            "rows": [
+              [
+                "Inscription",
+                "Données minimales, par exemple un e-mail ou un portefeuille",
+                "Profil complet vérifié"
+              ],
+              [
+                "Plafond de retrait",
+                "Souvent bas ou plafonné",
+                "Plafonds plus élevés, fixés par l'opérateur"
+              ],
+              [
+                "Gros retrait",
+                "Déclenche en général une demande de documents",
+                "Peut encore entraîner des questions sur l'origine des fonds"
+              ],
+              [
+                "Quand les documents sont demandés",
+                "Avant le premier retrait ou sur un déclencheur",
+                "En cas de changement de moyen, de montants élevés ou de contrôle périodique"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Un retrait peut aussi s'arrêter pour d'autres raisons que l'identité. Les règles de bonus et les règles de paiement peuvent s'appliquer en même temps."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Un gros gain au-delà du seuil de l'opérateur.",
+              "Un retrait qui atteint le plafond du compte.",
+              "Une demande de retrait vers un nouveau moyen.",
+              "Un bonus actif avec des exigences de mise non remplies."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Gardez une trace de chaque demande et de chaque réponse. Les dates et les numéros de référence aident en cas de litige."
+          }
+        ]
+      },
+      {
+        "heading": "Limites et risques à peser",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les contrôles différés comportent des risques clairs. La plupart apparaissent au retrait, quand l'argent est en jeu."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Statut juridique et réclamations"
+          },
+          {
+            "type": "paragraph",
+            "text": "Aucun site ne détient d'agrément ANJ pour les jeux de casino en ligne. Vos recours sont limités si un problème survient. Une réclamation auprès d'un régulateur étranger peut être lente. Elle peut aussi ne pas être traitée en français."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Ces sites ne détiennent pas d'agrément ANJ pour les jeux de casino.",
+              "Les protections françaises du consommateur et du joueur peuvent ne pas s'appliquer.",
+              "Les conditions générales sont en général soumises à un droit étranger."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Gel du compte et gains perdus"
+          },
+          {
+            "type": "paragraph",
+            "text": "Un contrôle tardif peut geler un compte au pire moment. Les conditions générales donnent souvent de larges pouvoirs à l'opérateur."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Des documents peuvent être refusés s'ils sont peu clairs ou périmés.",
+              "Les gains peuvent être annulés en vertu des conditions générales.",
+              "Le support peut être lent tant que le compte est gelé."
+            ]
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Préjudice lié au jeu"
+          },
+          {
+            "type": "paragraph",
+            "text": "Les dépôts rapides font facilement perdre le fil de l'argent et du temps. Jouez de façon responsable. Fixez vos limites avant de commencer."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "La crypto et les dépôts en une étape peuvent rendre les dépenses très rapides.",
+              "Certains sites ne fixent aucune limite de dépôt par défaut.",
+              "Courir après les pertes devient plus facile quand il n'y a pas de pause."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Si le jeu vous cause du tort, contactez Joueurs Info Service au 09 74 75 13 13 (France, tarif non surtaxé)."
+          }
+        ]
+      },
+      {
+        "heading": "Un parcours prudent en sept étapes avant de déposer",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ces étapes réduisent le risque. Elles ne le suppriment pas. C'est un parcours de prudence, pas un moyen de contourner un contrôle."
+          },
+          {
+            "type": "list-number",
+            "items": [
+              "Lisez la licence et vérifiez-la sur le registre public du régulateur.",
+              "Lisez la politique d'identité et de retrait dans les conditions générales.",
+              "Fixez des limites de dépôt, de perte et de temps avant de jouer.",
+              "Faites un premier petit dépôt que vous pouvez vous permettre de perdre.",
+              "Lisez les règles du bonus avant d'accepter une offre.",
+              "Testez un petit retrait avant de jouer avec des montants plus élevés.",
+              "Si une demande de documents arrive, répondez-y uniquement via l'espace officiel du compte."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Méfiez-vous des messages qui demandent des documents via un lien inconnu. Vérifiez toute demande dans votre compte avant de répondre."
+          }
+        ]
+      },
+      {
+        "heading": "Bonus et conditions qui les encadrent",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les bonus apparaissent souvent à côté de la mention dans la publicité. Les conditions comptent plus que le montant annoncé. Un bonus peut aussi retarder un retrait ou déclencher un contrôle."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Exigences de mise : combien de fois vous devez miser le bonus, ou le bonus et le dépôt.",
+              "Gain maximum retirable : le plafond des gains issus des fonds bonus.",
+              "Jeux exclus : titres qui ne comptent pas pour les exigences de mise.",
+              "Délai : la période avant l'expiration du bonus."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Si les règles manquent de clarté, refusez le bonus. Les contrôles d'identité interviennent souvent avant le paiement des gains de bonus."
+          }
+        ]
+      },
+      {
+        "heading": "Le cadre juridique en France",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "En France, l'Autorité nationale des jeux (ANJ) régule les jeux d'argent en ligne. Elle agrée un catalogue en ligne défini. Les jeux de casino en ligne n'en font pas partie."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les règles françaises de lutte contre le blanchiment et le financement du terrorisme s'appliquent aux opérateurs agréés. Ils doivent identifier les clients. Ils doivent aussi signaler les activités suspectes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette page ne constitue pas un conseil juridique. Ne vous fiez pas à des articles anciens ou à des publicités pour connaître la situation actuelle."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "L'ANJ agrée les paris sportifs en ligne, les paris hippiques et le poker.",
+              "Les machines à sous en ligne, la roulette et les jeux de casino similaires sont hors de ce catalogue.",
+              "Les opérateurs agréés doivent identifier les clients selon les règles LCB-FT.",
+              "Les sites offshore n'offrent aucune voie de réclamation ANJ."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Il existe une interdiction volontaire de jeux."
+          }
+        ]
+      },
+      {
+        "heading": "Comment choisir, en bref",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Le bon choix dépend de vos mises et de votre patience face aux formalités."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce modèle peut convenir si :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Vous jouez de petites mises que vous pouvez vous permettre de perdre.",
+              "Vous lisez les conditions générales avant de déposer.",
+              "Vous acceptez que des documents soient demandés plus tard."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce modèle a peu de chances de convenir si :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Vous vous attendez à rester anonyme au retrait.",
+              "Vous avez besoin d'une voie de réclamation française.",
+              "Vous prévoyez de déposer ou de retirer des sommes importantes."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "En cas de doute, attendez. Rien n'oblige à déposer le jour de l'inscription."
+          }
+        ]
+      },
+      {
+        "heading": "Comment ce site compare les modèles",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site compare des modèles de vérification, pas des opérateurs nommés. Les tableaux montrent des schémas types uniquement. Certains liens peuvent être des liens d'affiliation, payés par l'opérateur ou par un réseau, pas par vous."
+          }
+        ]
+      },
+      {
+        "heading": "Réponses rapides",
+        "content": [
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Ce site exploite-t-il un casino ou conserve-t-il l'argent des joueurs ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Non. Ce site publie uniquement de l'information. Il n'exploite pas de jeux, ne conserve pas de fonds et ne vérifie pas l'identité. Les questions sur un solde ou une demande de documents doivent aller à l'opérateur."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Un site agréé par l'ANJ peut-il proposer des machines à sous en ligne en France ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Non. L'ANJ agrée les paris sportifs en ligne, les paris hippiques et le poker. Les machines à sous en ligne, la roulette et les jeux de casino similaires sont hors de ce catalogue autorisé."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Un retrait en crypto est-il toujours plus rapide qu'un virement bancaire ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Pas toujours. L'opérateur doit d'abord valider le retrait. Tout contrôle d'identité intervient aussi avant le paiement. Un virement bancaire depuis un compte vérifié peut parfois arriver plus tôt qu'un retrait crypto retenu pour contrôle."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Faut-il déposer une somme importante avant le contrôle du compte ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Non. Commencez par une petite somme que vous pouvez vous permettre de perdre. Les gros dépôts et les plafonds bas des comptes non contrôlés rendent une demande de documents plus probable."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "À quelle fréquence cette page est-elle révisée ?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Cette page a été révisée le 6 novembre 2026. Les pages sont révisées après une évolution des règles de l'ANJ ou du droit français. Confirmez toujours les plafonds et les frais auprès de l'opérateur avant de déposer."
+          }
+        ]
+      },
+      {
+        "heading": "Un mot de conclusion",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Un casino sans vérification diffère en général les contrôles d'identité. Il ne les supprime pas. Lisez les conditions générales, commencez modestement et fixez vos limites avant de déposer."
+          }
+        ]
+      }
+    ]
+  },
+  "aboutUsMeta": {
+    "title": "À propos et notre méthode | Casino Sans Vérification",
+    "description": "Qui publie ce site, comment les modèles de vérification et les paiements sont comparés, ce que nous ne publions pas et le rôle des liens d'affiliation. 18 ans et plus."
+  },
+  "aboutUs": {
+    "title": "À propos de ce site et de la comparaison des modèles de vérification",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Cette page présente qui publie ce site. Elle explique aussi comment les tableaux de comparaison sont établis. Ce site est un site d'information. Il n'est pas l'opérateur. Il s'adresse aux adultes de 18 ans et plus en France."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Qui publie ce site",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site publie des tableaux de comparaison destinés aux adultes en France. Les tableaux portent sur les modèles de vérification et sur les moyens de paiement. Ce site est un site d'information. Ce n'est pas un opérateur de jeux d'argent. Il n'accepte aucun pari. Il ne détient pas les fonds des joueurs. Il ne vérifie l'identité de personne. Aucun nom de collaborateur n'est publié."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ce site fait et ne fait pas",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site explique le fonctionnement des contrôles d'identité sur les sites de jeux en ligne. Il ne prend part à aucun pari ni à aucune partie."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce que nous faisons :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Expliquer les principaux modèles de vérification et le moment habituel des contrôles.",
+              "Comparer les moyens de paiement, y compris les cartes, les portefeuilles électroniques et les cryptomonnaies.",
+              "Décrire le cadre juridique français, en termes simples."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce que nous ne faisons pas :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Exploiter des jeux ou accepter des paris.",
+              "Détenir les fonds des joueurs.",
+              "Vérifier l'identité de quiconque.",
+              "Fournir des conseils juridiques ou financiers."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Comment nous contrôlons une licence",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Une mention de licence n'a de valeur que si vous pouvez la contrôler vous-même. Voici les étapes que nous suivons. Vous pouvez les effectuer vous-même."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Repérer le régulateur indiqué au pied de page du site de l'opérateur.",
+              "Noter le numéro de licence qui y figure.",
+              "Vérifier ce numéro dans le registre public tenu par le régulateur.",
+              "Consulter la liste des opérateurs agréés par l'ANJ pour la France."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Un agrément de l'ANJ couvre uniquement les paris sportifs, les paris hippiques et le poker. Les jeux de casino en ligne, comme les machines à sous et la roulette, ne font pas partie de l'offre en ligne autorisée en France."
+          }
+        ]
+      },
+      {
+        "heading": "Comment nous lisons les règles de vérification d'identité",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "La plupart des opérateurs décrivent les contrôles d'identité dans leurs conditions générales. Le texte est souvent long. Nous retenons quatre points."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Trouver la clause de connaissance du client (KYC) ou de lutte contre le blanchiment et le financement du terrorisme (LCB-FT) dans les conditions.",
+              "Noter les éléments déclencheurs, par exemple un premier retrait ou un montant élevé.",
+              "Noter les conditions posées aux retraits tant que les contrôles ne sont pas achevés.",
+              "Noter les documents cités, par exemple une pièce d'identité, un justificatif de domicile ou un justificatif de paiement."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Les contrôles d'identité sont en général différés, non supprimés."
+          }
+        ]
+      },
+      {
+        "heading": "Comment les tableaux de comparaison sont définis",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "La comparaison s'appuie sur quatre tableaux. Cette section précise le contenu de chacun. Les cases décrivent des schémas fréquents. Chaque opérateur fixe ses propres règles."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Tableau des modèles de vérification"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce tableau compare six modèles de vérification, et non des marques. Ses neuf colonnes se répartissent en cinq groupes."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Modèle et activités : le nom du modèle et les activités habituellement proposées.",
+              "Paiements : les moyens habituels de dépôt et de retrait, ainsi qu'une note sur le dépôt minimum.",
+              "Documents et moment des contrôles : ce qui est en général demandé, et le moment habituel des contrôles.",
+              "Délai de retrait : ce dont dépend en général la vitesse de paiement, à savoir les contrôles, le moyen de paiement et l'opérateur.",
+              "Avantage principal et limite principale : une courte formule pour chacun."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Les cases sont qualitatives. Nous ne publions ni montants en euros, ni délais fixes. Ces données varient selon les opérateurs. Elles changent souvent."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Tableaux crypto et moyens de paiement"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ces deux tableaux incluent une colonne sur la probabilité d'un contrôle d'identité. Nous utilisons une échelle à trois niveaux."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Faible : pour ce moyen, les contrôles sont rares aux montants habituels.",
+              "Moyen : les contrôles apparaissent souvent au retrait, au-delà d'un seuil ou par l'intermédiaire d'un prestataire de paiement.",
+              "Élevé : les contrôles sont très probables, par exemple lorsqu'un nom doit correspondre au compte."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Aucun moyen figurant dans les tableaux n'est aujourd'hui classé « Faible ». L'échelle décrit un schéma fréquent. Elle ne constitue pas une promesse. Les frais, les délais et les plafonds changent. Confirmez-les toujours dans la caisse."
+          },
+          {
+            "type": "heading",
+            "level": 3,
+            "text": "Tableau avant et après le contrôle d'identité"
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce tableau montre comment un compte évolue en général une fois les contrôles achevés. Il couvre l'inscription, les plafonds de retrait, les retraits importants et le moment où les documents sont demandés. Les cases décrivent des schémas généraux. Les plafonds et les déclencheurs sont fixés par chaque opérateur."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que nous publions et ce que nous ne publions pas",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Nous publions des définitions, des schémas et le cadre juridique. Nous ne publions pas les éléments ci-dessous."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Les classements ou les notes par étoiles d'opérateurs.",
+              "L'affirmation qu'un retrait peut être entièrement anonyme.",
+              "Des conseils pour contourner les contrôles d'identité, les restrictions géographiques ou les règles LCB-FT.",
+              "Des chiffres inventés pour les frais, les minimums ou les délais.",
+              "Toute marque agréée par l'ANJ présentée comme dépourvue de contrôle d'identité."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Si nous nommons un jour un opérateur, chaque case portera la mention « à confirmer auprès de l'opérateur / du registre de l'ANJ ». Chaque ligne nommée s'appuiera aussi sur une vérification datée."
+          }
+        ]
+      },
+      {
+        "heading": "Comment ce site se finance",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site peut percevoir une commission lorsqu'un lecteur suit un lien d'affiliation. La commission est versée par l'opérateur ou par un réseau d'affiliation, et non par le lecteur. La commission ne modifie pas la définition des tableaux. Elle ne change rien à ce que nous publions ou refusons de publier."
+          }
+        ]
+      },
+      {
+        "heading": "Comment et quand nous mettons à jour",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les règles sur les contrôles d'identité et sur les jeux d'argent en France peuvent changer. Nous appliquons quatre règles de mise à jour."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Chaque révision est datée.",
+              "Nous révisons les pages après une modification des règles de l'ANJ ou du droit français, et nous corrigeons les erreurs confirmées.",
+              "Nous corrigeons les pages lorsqu'un lecteur signale une erreur que nous pouvons confirmer.",
+              "Nous ne modifions pas un fait déjà publié sans le signaler."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Les tableaux ne contiennent aucun montant en euros à ce jour. Si des chiffres sont ajoutés plus tard, chaque modification sera datée."
+          }
+        ]
+      },
+      {
+        "heading": "Corrections",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Si vous relevez une erreur, notez le titre de la page et la phrase que vous jugez inexacte. Ce site corrige les erreurs confirmées lors de la révision suivante. Cette page a été révisée le 6 novembre 2026."
+          }
+        ]
+      },
+      {
+        "heading": "Jeu responsable",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les jeux d'argent sont réservés aux adultes de 18 ans et plus. Fixez un budget avant de jouer. Arrêtez si le jeu n'est plus un choix."
+          },
+          {
+            "type": "paragraph",
+            "text": "En France, Joueurs Info Service propose une aide au 09 74 75 13 13. L'ANJ (Autorité nationale des jeux) propose aussi une interdiction volontaire de jeux."
+          }
+        ]
+      }
+    ]
+  },
+  "faqPageMeta": {
+    "title": "FAQ sur les contrôles d'identité et les retraits | Casino Sans Vérification",
+    "description": "Réponses pour les adultes en France sur les contrôles différés, les portefeuilles crypto, les plafonds de retrait, les mises de bonus, l'ANJ et les litiges hors agrément. 18+. Pas l'opérateur."
+  },
+  "faqPage": {
+    "title": "Questions sur les contrôles d'identité, les paiements et les retraits",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Cette page donne aux adultes en France (18 ans et plus) des réponses courtes sur les contrôles d'identité, la crypto, les retraits, les bonus, le droit et l'aide. Ce site n'est pas l'opérateur."
+      }
+    ],
+    "sections": [],
+    "faq": [
+      {
+        "title": "Pourquoi un site qui promet l'absence de contrôle réclame-t-il des pièces ensuite ?",
+        "text": "Parce que le contrôle est en général différé, pas supprimé. Beaucoup de sites vous laissent vous inscrire et déposer avec peu d'informations. L'opérateur doit pourtant savoir qui vous êtes avant que l'argent quitte le compte. Sa licence (lorsqu'il en détient une), ses prestataires de paiement et les règles de lutte contre le blanchiment l'y obligent. La demande survient donc souvent lors du premier retrait. Elle peut aussi survenir lorsqu'un montant dépasse un seuil fixé dans les conditions. C'est une pratique habituelle, et non le signe d'un incident. Lisez la clause d'identité dans les conditions avant le premier dépôt. La demande ne vous surprendra pas."
+      },
+      {
+        "title": "À quel moment une demande de pièces est-elle la plus probable ?",
+        "text": "La plupart des demandes répondent à un motif prévu dans les conditions de l'opérateur. Les quatre motifs les plus fréquents sont :\n\n• votre première demande de retrait ;\n• un retrait ou un total de dépôts supérieur à un seuil fixé par l'opérateur ;\n• un nouveau moyen de paiement, ou un moyen dont le nom ne correspond pas au compte ;\n• des mouvements que le contrôle des risques de l'opérateur signale comme atypiques.\n\nUne demande peut aussi arriver si votre âge ou votre adresse prête à doute. Les seuils varient selon les opérateurs et évoluent. Les conditions ou la page de caisse devraient les indiquer. Sinon, posez la question par écrit au service client avant de déposer."
+      },
+      {
+        "title": "Quelles pièces sont le plus souvent demandées, et comment les envoyer ?",
+        "text": "La plupart des opérateurs demandent une pièce d'identité avec photo, en cours de validité, par exemple un passeport ou une carte nationale d'identité. Beaucoup demandent aussi un justificatif de domicile, comme une facture récente ou un relevé bancaire. Il peut vous être demandé de prouver que le moyen de paiement vous appartient. L'opérateur expliquera comment, par exemple une photo de carte dont certains chiffres sont masqués. Pour de fortes sommes, il peut aussi demander l'origine des fonds. Envoyez les pièces uniquement depuis le formulaire prévu dans votre espace officiel. Ne les transmettez jamais par messagerie, e-mail ou réseau social à une personne qui vous contacte la première. Des fraudeurs se font passer pour le service client afin de recueillir des pièces d'identité."
+      },
+      {
+        "title": "Puis-je me connecter avec un portefeuille crypto sans jamais donner mon nom ?",
+        "text": "Vous pourrez peut-être commencer sans donner de nom. Rien ne le garantit pour toute la durée du compte. La connexion par portefeuille remplace l'e-mail et le mot de passe habituels. Elle ne remplace pas l'obligation, pour l'opérateur, de contrôler ses clients lorsque ses règles l'exigent. Un nom et des pièces peuvent encore être demandés au retrait, ou après une alerte de risque. Un portefeuille n'est pas confidentiel par défaut. Chaque transfert est inscrit sur une chaîne de blocs publique. La plateforme d'échange qui vous a vendu la crypto peut aussi détenir vos données d'identité. Voyez-y un démarrage plus rapide, pas d'anonymat."
+      },
+      {
+        "title": "Que se passe-t-il si j'envoie des stablecoins sur le mauvais réseau ?",
+        "text": "Les fonds peuvent être perdus. Dans certains cas, seul l'opérateur peut les récupérer. Rien ne garantit cette récupération. Des stablecoins comme l'USDT et l'USDC existent sur plusieurs réseaux. Une adresse sur un réseau n'accepte pas toujours les jetons envoyés depuis un autre. Toute récupération dépend du service client de l'opérateur et de ses conditions. Elle peut prendre du temps et entraîner des frais. Avant d'envoyer, vérifiez trois points :\n\n• le réseau indiqué à la caisse correspond au réseau choisi dans votre portefeuille ;\n• l'adresse de dépôt complète correspond, caractère par caractère ;\n• le dépôt minimal de la caisse pour cet actif et ce réseau.\n\nEn cas d'erreur, contactez le service client de l'opérateur avec l'identifiant de la transaction. N'envoyez pas un second transfert pour tester une correction."
+      },
+      {
+        "title": "Les retraits en crypto dispensent-ils des contrôles d'identité ?",
+        "text": "Non. Aucune garantie de ce type n'existe. Le moyen choisi à la caisse ne change pas les règles d'identité de l'opérateur. Beaucoup d'opérateurs contrôlent avant le premier retrait en crypto, comme pour un virement bancaire. D'autres ne contrôlent qu'au-delà d'un seuil, ou après une alerte de risque. Certaines conditions autorisent aussi l'opérateur à demander des pièces à tout moment. Un paiement en crypto peut partir vite une fois approuvé. L'approbation, elle, peut encore attendre un contrôle. Lisez la section retraits des conditions pour la règle exacte applicable à votre compte."
+      },
+      {
+        "title": "Qu'est-ce qu'un plafond de retrait avant le contrôle d'identité ?",
+        "text": "C'est le montant maximal que l'opérateur vous autorise à retirer avant le contrôle de votre identité. Certains l'appliquent par opération. D'autres, par jour, par mois, ou sur toute la durée du compte. Après le contrôle, des plafonds plus élevés s'appliquent en général. C'est toujours l'opérateur qui les fixe. Ces plafonds ne sont pas uniformes. Ce site ne publie pas de montants, car ils évoluent. Cherchez-les à la caisse ou dans les conditions de retrait. Après un contrôle, les limites sont souvent plus hautes. Un gros retrait a alors moins de chances d'être mis en attente pour des pièces."
+      },
+      {
+        "title": "Pourquoi mon retrait a-t-il été suspendu après un gros gain ?",
+        "text": "Un gros gain est l'un des motifs de contrôle les plus fréquents. L'opérateur peut vouloir confirmer votre identité et votre moyen de paiement. Il peut aussi vous demander l'origine des fonds que vous avez déposés. Il peut vérifier le respect des règles du bonus et des jeux. Une mise en attente ne prouve aucune faute, ni de votre côté ni du sien. Répondez depuis votre espace officiel et conservez une copie de vos envois. Demandez par écrit un délai indicatif. N'ouvrez pas un second compte pendant l'attente. La plupart des conditions l'interdisent. Cela peut entraîner la clôture du compte."
+      },
+      {
+        "title": "Puis-je retirer vers un autre moyen que celui du dépôt ?",
+        "text": "Souvent non, du moins pas tout de suite. Beaucoup d'opérateurs appliquent une règle de même moyen. L'argent revient d'abord vers le moyen utilisé pour le dépôt, à hauteur du montant déposé. L'excédent peut ensuite partir vers un autre moyen à votre nom, par exemple un virement bancaire. Certains moyens ne peuvent pas recevoir de paiements. Les coupons prépayés et certains paiements mobiles ne servent en général qu'au dépôt. L'ajout d'un nouveau moyen de retrait déclenche souvent un contrôle d'identité. Le nom figurant sur le moyen doit correspondre à celui du compte. Vérifiez ces règles de caisse avant de déposer, et non au moment de retirer."
+      },
+      {
+        "title": "Comment les conditions de mise d'un bonus affectent-elles un retrait ?",
+        "text": "Les conditions de mise vous obligent à jouer un multiple fixé du bonus avant de pouvoir retirer. Certaines conditions appliquent ce multiple au bonus et au dépôt réunis. Tant qu'elles ne sont pas remplies, les fonds bonus et leurs gains restent en général bloqués. Un retrait anticipé peut annuler le bonus. Avant d'accepter une offre, relevez quatre points dans le règlement du bonus :\n\n• l'exigence de mise et ce à quoi elle s'applique ;\n• un plafond éventuel sur les gains issus du bonus ;\n• les jeux exclus ou qui comptent moins pour les mises ;\n• le délai pour achever les mises.\n\nUn bonus ne remplace pas le contrôle d'identité. Vous pouvez terminer les mises et devoir encore fournir des pièces avant le paiement. Vous pouvez en général refuser un bonus à la caisse."
+      },
+      {
+        "title": "Que sont les frais d'inactivité, et comment éviter les surprises ?",
+        "text": "Ce sont des frais que certains opérateurs prélèvent sur un solde après une longue période sans activité. Les conditions fixent la durée et le montant. Ce site ne cite donc pas de chiffres. Avec le temps, un petit solde peut tomber à zéro. Pour éviter les surprises, lisez la clause de compte inactif avant de déposer. Retirez le solde que vous ne comptez pas utiliser bientôt. Si vous voulez arrêter, clôturez le compte par écrit et conservez la confirmation. Vérifiez aussi si l'opérateur facture les retraits ou la conversion de devises. Ces frais figurent en général à la caisse ou dans la rubrique tarifs des conditions."
+      },
+      {
+        "title": "Un bonus peut-il être annulé si mes pièces sont refusées ?",
+        "text": "Oui, dans de nombreux cas. Les conditions prévoient souvent qu'un bonus, et les gains qui en découlent, peuvent être annulés si le compte ne peut pas être vérifié. Certaines vont plus loin et permettent d'annuler d'autres gains également. Le remboursement de votre dépôt dépend des conditions et du motif du refus. Un refus vient souvent d'une image floue, d'une pièce périmée ou d'une discordance de nom. Demandez au service client quelle pièce a été refusée, et pour quel motif. Envoyez ensuite une copie nette et valable via l'espace compte. Conservez tout l'échange par écrit, au cas où vous auriez à réclamer plus tard."
+      },
+      {
+        "title": "Quelles offres l'ANJ autorise-t-elle pour le jeu en ligne en France ?",
+        "text": "Pour le jeu en ligne, l'ANJ (Autorité nationale des jeux) autorise trois types d'offres : les paris sportifs, les paris hippiques et le poker. Les jeux de casino en ligne, comme les machines à sous et la roulette, restent hors de ce catalogue autorisé. Les loteries et les jeux de grattage sont exploités par la FDJ sous un régime distinct de droits exclusifs, que l'ANJ supervise également. Un opérateur agréé doit contrôler l'identité et l'âge de chaque joueur. Il doit aussi proposer des outils pour limiter le jeu. L'ANJ tient une liste publique des opérateurs agréés. Une mention de licence n'a de valeur que si elle correspond à cette liste. Les règles peuvent changer."
+      },
+      {
+        "title": "Un casino en ligne sans vérification d'identité est-il légal pour les joueurs en France ?",
+        "text": "Un site qui propose des machines à sous ou de la roulette en ligne aux joueurs en France n'est pas une offre autorisée par l'ANJ. Les sites présentés avec des contrôles différés relèvent souvent de ce groupe. Ils détiennent en général une licence d'un autre pays, ou aucune. Les protections françaises du joueur peuvent ne pas s'appliquer. Le médiateur des jeux ne peut pas traiter les litiges avec des sites dépourvus d'agrément ANJ. L'interdiction volontaire de jeux ne les lie pas non plus. Votre compte serait régi par les conditions étrangères de l'opérateur. Les opérateurs agréés en France doivent vérifier l'identité. L'appellation ne leur convient donc pas. Ce site ne peut pas vous donner de conseil juridique sur votre situation personnelle."
+      },
+      {
+        "title": "Que puis-je faire en cas de litige avec un site offshore, par rapport à un opérateur agréé par l'ANJ ?",
+        "text": "Auprès d'un opérateur agréé par l'ANJ, vous adressez d'abord votre réclamation à l'opérateur. Si cela échoue, ou si aucune réponse n'arrive sous 20 jours, vous pouvez saisir le médiateur des jeux, rattaché à l'ANJ. Auprès d'un site offshore, cette voie française ne s'applique pas. Vous devez suivre les étapes de réclamation prévues dans les conditions de l'opérateur. Celles-ci peuvent désigner un régulateur étranger ou un organisme de règlement extrajudiciaire des litiges. Ces organismes peuvent être lents. Certains ont peu de pouvoir d'agir. La langue, la distance et le droit étranger ajoutent d'autres obstacles. Aucune voie ne garantit la récupération des fonds. Conservez dès le départ les e-mails, les captures d'écran et les identifiants de transaction."
+      },
+      {
+        "title": "Pourquoi les opérateurs agréés doivent-ils identifier leurs clients ?",
+        "text": "Les règles françaises de lutte contre le blanchiment et le financement du terrorisme, dites LCB-FT, s'appliquent aux opérateurs de jeux. Les opérateurs doivent connaître leurs clients et contrôler les pièces d'identité. Ils doivent surveiller les opérations inhabituelles. Ils doivent signaler les soupçons à Tracfin, la cellule française de renseignement financier. Les contrôles d'identité écartent aussi les mineurs et aident à faire respecter l'auto-exclusion. Ils réduisent la fraude, par exemple les cartes volées ou les comptes ouverts au nom d'autrui. Pour le joueur, un compte contrôlé réserve en général moins de surprises au retrait. Le contrôle prend du temps. Il fait partie d'un service réglementé."
+      },
+      {
+        "title": "Où puis-je obtenir de l'aide en France ?",
+        "text": "Si le jeu vous inquiète, ou inquiète un proche, contactez Joueurs Info Service. C'est une ligne d'écoute nationale, portée par Santé publique France. Elle propose une aide anonyme et confidentielle aux joueurs et à leurs proches. Les appels ne sont pas surtaxés. Appelez le 09 74 75 13 13. Vous n'avez pas à attendre d'être endetté ou en crise pour demander de l'aide. Un médecin peut aussi vous orienter vers des soins spécialisés en addictologie. L'aide en France vous reste ouverte, même si vous avez joué sur un site offshore."
+      },
+      {
+        "title": "Quels outils peuvent m'aider à maîtriser mon jeu ?",
+        "text": "La plupart des outils agissent mieux si vous les réglez avant de jouer. Cherchez ces quatre dispositifs :\n\n• des plafonds de dépôt par jour, par semaine ou par mois, dans l'espace compte ;\n• des pauses de jeu, qui bloquent le compte pour une courte durée que vous choisissez ;\n• une auto-exclusion auprès de l'opérateur, pour une durée plus longue ;\n• l'interdiction volontaire de jeux auprès de l'ANJ, d'une durée d'au moins trois ans.\n\nL'interdiction couvre les casinos et clubs de jeux français, les sites agréés par l'ANJ, ainsi que les jeux FDJ et PMU joués via un compte joueur. Les sites offshore n'y sont pas tenus. Baisser un plafond prend en général effet immédiatement. Le relever entraîne souvent un délai d'attente."
+      }
+    ]
+  },
+  "termsAndConditionsMeta": {
+    "title": "Conditions d’utilisation et liens affiliés | Casino Sans Vérification",
+    "description": "Conditions d’utilisation de ce site d’information : 18 ans et plus, ce site n’est pas un opérateur de jeux, liens affiliés, responsabilité et droit français."
+  },
+  "termsAndConditions": {
+    "title": "Conditions d’utilisation et information sur les liens affiliés",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Date d’entrée en vigueur : 6 novembre 2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "Les présentes conditions d’utilisation fixent les règles d’usage de ce site. Elles indiquent aussi comment le site est financé. Lisez-les avant d’ouvrir une page ou de suivre un lien."
+      },
+      {
+        "type": "paragraph",
+        "text": "L’utilisation de ce site vaut acceptation des présentes conditions. Si vous ne les acceptez pas, n’utilisez pas ce site."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "1. Qui nous sommes",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Dans les présentes conditions, « nous » et « l’éditeur » désignent l’éditeur de ce site. «Ce site» désigne le site Casino Sans Vérification et l’ensemble de ses pages."
+          }
+        ]
+      },
+      {
+        "heading": "2. Ce que ce site fait et ne fait pas",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site est un site d’information. Ce site n’est pas un opérateur de jeux. Il décrit le fonctionnement habituel des comptes de jeux en ligne, des contrôles d’identité et des paiements. Il rappelle le cadre légal applicable aux adultes en France."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce site :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "publie des informations générales sur les jeux d’argent en ligne, destinées aux lecteurs majeurs",
+              "compare, de façon générale, les modèles de vérification et les moyens de paiement",
+              "renvoie vers des sites tiers, notamment des sites d’opérateurs et des sites d’autorités publiques"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce site n’exerce aucune des activités suivantes :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "l’exploitation de jeux ou la fourniture d’un service de jeux",
+              "l’acceptation de paris ou de mises",
+              "la détention, le transfert ou la gestion de fonds de joueurs",
+              "la vérification d’identité ou le contrôle de documents",
+              "la fourniture d’un conseil juridique, fiscal ou financier"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous avez besoin d’un avis sur votre situation, adressez-vous à un professionnel compétent."
+          }
+        ]
+      },
+      {
+        "heading": "3. Âge et usage responsable",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site s’adresse uniquement aux personnes de 18 ans et plus. Si vous avez moins de 18 ans, quittez ce site."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les jeux d’argent peuvent causer des dommages. Fixez des limites de temps et d’argent avant de jouer. Ne jouez jamais pour récupérer vos pertes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si le jeu pose un problème pour vous ou pour un proche, une aide existe. En France, contactez Joueurs Info Service au 09 74 75 13 13."
+          },
+          {
+            "type": "paragraph",
+            "text": "L’interdiction volontaire de jeux constitue une forme d’auto-exclusion."
+          }
+        ]
+      },
+      {
+        "heading": "4. Droit du lieu de résidence et vos obligations",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Vous devez respecter la loi du lieu où vous résidez. Il vous appartient de vérifier qu’un service de jeux est licite pour vous."
+          },
+          {
+            "type": "paragraph",
+            "text": "En France, l’ANJ (Autorité nationale des jeux) délivre un agrément pour l’offre en ligne de paris sportifs, de paris hippiques et de poker. Les jeux de casino en ligne, notamment les machines à sous et la roulette, ne font pas partie de l’offre en ligne autorisée."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce site n’apporte aucune aide pour contourner les contrôles d’identité, les restrictions géographiques ou les règles de lutte contre le blanchiment. Ne nous demandez pas ce type d’aide."
+          }
+        ]
+      },
+      {
+        "heading": "5. Exactitude et mises à jour",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Le contenu de ce site constitue une information générale. Les présentes conditions sont entrées en vigueur le 6 novembre 2026."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les opérateurs modifient souvent leurs conditions, plafonds, frais et règles d’identification. Le statut d’autorisation peut aussi changer. Nous ne garantissons donc pas que chaque détail soit à jour au moment de votre lecture."
+          },
+          {
+            "type": "paragraph",
+            "text": "Avant d’agir, confirmez les offres, les plafonds et les frais dans la caisse et dans les conditions de l’opérateur. Vérifiez l’autorisation de l’opérateur avant de vous inscrire."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce site s’efforce de mettre à jour les pages lorsqu’un changement est constaté. Nous pouvons aussi retirer des pages sans préavis."
+          }
+        ]
+      },
+      {
+        "heading": "6. Information sur les liens affiliés",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Certains liens présents sur ce site peuvent être des liens affiliés. Ce site peut percevoir une commission lorsqu’un lecteur suit un lien, puis s’inscrit ou effectue un dépôt auprès d’un opérateur. Cette commission est versée par l’opérateur ou par un réseau d’affiliation, et non par vous."
+          },
+          {
+            "type": "paragraph",
+            "text": "La commission n’a pas d’incidence sur la définition des tableaux ni des critères. Les mêmes définitions s’appliquent, qu’un lien génère ou non une rémunération."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nous ne vendons ni classement ni position. Aucun opérateur ne peut payer pour apparaître plus haut sur ce site."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les liens affiliés sont identifiés comme sponsorisés lorsque la loi ou le réseau l’exige."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les offres présentées ou décrites sur ce site peuvent changer à tout moment. Vérifiez toujours une offre sur le site de l’opérateur avant de vous inscrire ou d’effectuer un dépôt."
+          }
+        ]
+      },
+      {
+        "heading": "7. Sites tiers",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site contient des liens vers des sites gérés par des tiers. Il s’agit notamment d’opérateurs, de prestataires de paiement et d’autorités publiques."
+          },
+          {
+            "type": "paragraph",
+            "text": "Nous ne contrôlons pas ces sites. Nous ne sommes pas responsables de leur contenu, de leurs conditions ni de leurs décisions. Nous ne sommes pas non plus responsables du traitement de vos données personnelles sur ces sites."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dès que vous quittez ce site, les conditions et les mentions d’information du site visité s’appliquent. Lisez-les avant de transmettre des informations."
+          }
+        ]
+      },
+      {
+        "heading": "8. Usage autorisé",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Vous pouvez consulter ce site pour votre information personnelle, à des fins non commerciales. Il est interdit de :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "copier ou extraire de façon automatisée le contenu pour le revendre ou le republier",
+              "utiliser ce site à des fins illicites",
+              "tenter de perturber ce site, de l’endommager ou d’y accéder sans autorisation",
+              "vous faire passer pour l’éditeur ou de prétendre agir en son nom"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Nous pouvons interdire l’accès à quiconque enfreint ces règles."
+          }
+        ]
+      },
+      {
+        "heading": "9. Propriété intellectuelle",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les textes, les tableaux et la mise en page de ce site appartiennent à l’éditeur, sauf mention contraire."
+          },
+          {
+            "type": "paragraph",
+            "text": "Vous pouvez citer de courts extraits, à condition de nommer ce site comme source et de renvoyer vers la page citée. Toute autre utilisation requiert notre autorisation écrite."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les marques et les noms de tiers appartiennent à leurs titulaires. Leur mention sur ce site n’emporte ni partenariat ni recommandation."
+          }
+        ]
+      },
+      {
+        "heading": "10. Limitation de responsabilité",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site met à disposition une information générale, à titre gratuit. Vous en faites usage sous votre responsabilité."
+          },
+          {
+            "type": "paragraph",
+            "text": "Sous réserve des dispositions impératives de la loi, l’éditeur n’est pas responsable des pertes liées aux jeux d’argent. Cela comprend les dépôts perdus, les mises perdues et les bonus perdus en application des conditions d’un opérateur."
+          },
+          {
+            "type": "paragraph",
+            "text": "L’éditeur n’est pas non plus responsable des décisions d’un opérateur, par exemple la clôture d’un compte ou un retrait retardé. Il en va de même des pertes résultant de l’usage d’une information qui n’est plus à jour."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les présentes conditions ne limitent pas les responsabilités auxquelles la loi interdit de déroger."
+          }
+        ]
+      },
+      {
+        "heading": "11. Modification des présentes conditions",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Nous pouvons modifier les présentes conditions. La date d’entrée en vigueur indiquée en tête de cette page correspond à la dernière modification."
+          },
+          {
+            "type": "paragraph",
+            "text": "Si vous continuez à utiliser ce site après une modification, vous acceptez les conditions mises à jour."
+          }
+        ]
+      },
+      {
+        "heading": "12. Droit applicable",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les présentes conditions sont soumises au droit français. Les tribunaux français sont compétents, dans les limites prévues par la loi."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le contenu des présentes conditions ne tient pas lieu de conseil juridique."
+          }
+        ]
+      }
+    ]
+  },
+  "privacyPolicyMeta": {
+    "title": "Confidentialité et cookies | Casino Sans Vérification",
+    "description": "Ce site d'information explique le traitement des journaux serveur, des cookies et des clics d'affiliation, ainsi que vos droits RGPD, pour les lecteurs en France et dans l'UE. 18+."
+  },
+  "privacyPolicy": {
+    "title": "Confidentialité et cookies",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Date d'entrée en vigueur : 6 novembre 2026"
+      },
+      {
+        "type": "paragraph",
+        "text": "La présente politique décrit les données personnelles que ce site peut traiter lors de votre visite. Elle ne s'applique qu'à ce site. Elle s'adresse aux lecteurs situés en France et dans l'ensemble de l'Union européenne."
+      },
+      {
+        "type": "paragraph",
+        "text": "Il s'agit d'un site d'information. Il n'exploite aucun service de jeux d'argent. Lorsque vous quittez ce site pour rejoindre celui d'un opérateur, la politique de confidentialité de cet opérateur s'applique. Veuillez la consulter avant de vous inscrire ou de lui communiquer des données."
+      }
+    ],
+    "sections": [
+      {
+        "heading": "Qui est responsable de vos données",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "L'éditeur de ce site est le responsable du traitement. Il détermine les finalités et les moyens des traitements mis en œuvre sur ce site."
+          }
+        ]
+      },
+      {
+        "heading": "Ce que ce site ne collecte pas",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site n'exploite pas de jeux, n'ouvre pas de comptes et n'effectue pas de paiements. C'est pourquoi il ne demande ni ne conserve les données suivantes :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "pièces d'identité, telles qu'un passeport, une carte nationale d'identité ou un justificatif de domicile",
+              "données de carte de paiement ou coordonnées bancaires",
+              "données de compte de jeux d'argent, telles que soldes, mises ou historique des opérations",
+              "adresses de portefeuille de crypto-actifs ou clés privées"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Si un opérateur vous demande l'une de ces données, la demande émane de l'opérateur. Elle relève de sa politique de confidentialité, et non de la présente."
+          }
+        ]
+      },
+      {
+        "heading": "Quelles données peuvent être traitées",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Le tableau ci-dessous présente les catégories de données que ce site peut traiter. Il indique également leur source, leur finalité et la base juridique au titre du RGPD."
+          },
+          {
+            "type": "paragraph",
+            "text": "Seules les catégories effectivement utilisées sont décrites."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Catégorie de données",
+              "Source",
+              "Finalité",
+              "Base juridique (RGPD)",
+              "Conservation"
+            ],
+            "rows": [
+              [
+                "Journaux serveur (adresse IP, type de navigateur, pages consultées, heure de la visite)",
+                "l'hébergeur",
+                "Assurer la sécurité du site et corriger les incidents techniques",
+                "Intérêt légitime lié à l'exploitation d'un site sûr et opérationnel",
+                "conservés pour une courte durée, puis supprimés"
+              ],
+              [
+                "Données de mesure d'audience (le cas échéant)",
+                "un outil de mesure d'audience, s'il est utilisé",
+                "Connaître les pages consultées",
+                "Votre consentement, sauf configuration exemptée selon les recommandations de la CNIL",
+                "conservées uniquement le temps nécessaire pour connaître les pages consultées"
+              ],
+              [
+                "Identifiant de clic d'affiliation",
+                "Votre clic sur un lien vers le site d'un opérateur",
+                "Consigner que la visite provient de ce site",
+                "Intérêt légitime ou consentement",
+                "conservé uniquement le temps nécessaire pour consigner le clic"
+              ],
+              [
+                "Messages de contact (si un moyen de contact est proposé)",
+                "messages qu'un lecteur adresse à ce site, si un moyen de contact est proposé",
+                "Répondre au message",
+                "Intérêt légitime lié à la réponse aux lecteurs",
+                "conservés uniquement le temps nécessaire pour répondre"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Cookies et autres traceurs",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Un cookie est un petit fichier qu'un site dépose sur votre terminal. Les pixels et le stockage local relèvent des technologies assimilées. Ce site les répartit en deux groupes."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les cookies strictement nécessaires peuvent servir au fonctionnement du site. Ils peuvent aussi mémoriser vos choix en matière de cookies. Ils ne requièrent pas votre consentement."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les cookies non essentiels comprennent les cookies de mesure d'audience ou de suivi qui ne bénéficient pas d'une exemption. Selon les règles de la CNIL, ils ne sont déposés qu'après votre consentement. Vous pouvez les refuser. Le site reste accessible en cas de refus. Vous pouvez aussi supprimer les cookies dans les paramètres de votre navigateur."
+          },
+          {
+            "type": "paragraph",
+            "text": "Les recommandations de la CNIL encadrent la durée de conservation des cookies et des choix de consentement."
+          }
+        ]
+      },
+      {
+        "heading": "Liens d'affiliation et données transmises",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Certains liens de ce site renvoient vers des sites d'opérateurs. Lorsque vous cliquez sur un tel lien, un identifiant de clic peut être transmis à l'opérateur ou à un réseau d'affiliation. Cet identifiant atteste que votre visite provient de ce site."
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce site ne transmet, via ces liens, ni votre nom, ni votre adresse électronique, ni vos données de paiement. L'opérateur ou le réseau d'affiliation peut indiquer en retour qu'un clic a donné lieu à une inscription. Ces retours ne comportent ni votre nom ni vos coordonnées."
+          },
+          {
+            "type": "paragraph",
+            "text": "Une fois sur le site de l'opérateur, c'est lui qui décide des données à collecter. Ce traitement relève de sa politique de confidentialité. L'opérateur ou un réseau d'affiliation peut verser à ce site une commission au titre de ces clics. Cette commission n'est pas à votre charge."
+          }
+        ]
+      },
+      {
+        "heading": "Qui reçoit les données",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les données personnelles traitées par ce site peuvent être communiquées aux destinataires suivants, et uniquement pour les finalités indiquées dans le tableau ci-dessus :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "l'hébergeur",
+              "un prestataire de mesure d'audience, le cas échéant",
+              "les réseaux d'affiliation, pour les identifiants de clic",
+              "les autorités publiques, lorsque la loi impose la communication"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Ce site ne vend pas de données personnelles. Il ne les communique pas à des tiers pour leur propre prospection commerciale."
+          }
+        ]
+      },
+      {
+        "heading": "Transferts hors de l'Union européenne",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Certains prestataires peuvent stocker des données, ou y accéder, hors de l'Espace économique européen (EEE), lequel inclut l'Union européenne. Dans ce cas, une garantie appropriée est mise en œuvre. Il peut s'agir, par exemple, d'une décision d'adéquation de la Commission européenne ou de clauses contractuelles types."
+          }
+        ]
+      },
+      {
+        "heading": "Durée de conservation des données",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Les données ne sont conservées que le temps nécessaire à leur finalité. La durée de conservation de chaque catégorie figure dans le tableau ci-dessus."
+          },
+          {
+            "type": "paragraph",
+            "text": "À l'échéance, les données sont supprimées ou anonymisées."
+          }
+        ]
+      },
+      {
+        "heading": "Vos droits",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "En vertu du RGPD et de la loi Informatique et Libertés, vous disposez, dans certains cas, des droits suivants :"
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "accès à vos données",
+              "rectification des données inexactes",
+              "effacement de vos données",
+              "limitation du traitement",
+              "opposition au traitement fondé sur l'intérêt légitime",
+              "portabilité des données que vous avez fournies, lorsque le traitement repose sur le consentement ou sur un contrat",
+              "retrait du consentement à tout moment",
+              "directives anticipées après décès (droit français)"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Vous pouvez adresser une demande écrite à l'éditeur de ce site. Ce site peut demander des éléments permettant de vérifier votre demande. Il n'exigera une pièce d'identité qu'en cas de doute raisonnable sur l'identité du demandeur. Une réponse est due dans un délai d'un mois. En cas de demande complexe, ce délai peut être prolongé de deux mois au plus. Vous en serez informé."
+          },
+          {
+            "type": "paragraph",
+            "text": "Le retrait du consentement n'affecte pas la licéité du traitement effectué avant ce retrait."
+          }
+        ]
+      },
+      {
+        "heading": "Réclamations",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Si vous estimez que vos données ont été traitées de manière non conforme, vous pouvez introduire une réclamation auprès de la CNIL. La CNIL est l'autorité française de contrôle en matière de protection des données."
+          }
+        ]
+      },
+      {
+        "heading": "Âge",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site est réservé aux personnes âgées de 18 ans et plus. Il ne traite pas sciemment de données concernant des mineurs. Si vous pensez qu'un mineur a transmis des données à ce site, veuillez adresser une demande écrite à l'éditeur de ce site. Les données seront supprimées."
+          }
+        ]
+      },
+      {
+        "heading": "Sécurité",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Ce site recourt au protocole HTTPS pour protéger les données en transit entre votre terminal et le serveur. L'accès aux journaux serveur est limité chez l'hébergeur. Aucun système n'est entièrement sûr. Ce site prend toutefois des mesures raisonnables pour protéger les données qu'il détient."
+          }
+        ]
+      },
+      {
+        "heading": "Modifications de la présente politique",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "La présente politique peut être modifiée en cas d'évolution des outils du site ou du droit applicable. La date d'entrée en vigueur, indiquée en tête de page, correspond à la version en cours. Veuillez consulter cette page périodiquement."
+          }
+        ]
+      }
+    ]
+  },
+  "nav": {
+    "home": "Accueil",
+    "about": "À propos",
+    "faq": "FAQ",
+    "terms": "Conditions",
+    "privacy": "Confidentialité"
+  }
+}

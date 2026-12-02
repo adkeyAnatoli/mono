@@ -1,0 +1,198 @@
+.someSection {
+  background: var(--main-bg);
+  padding: 0;
+}
+
+.bonusSection {
+  position: relative;
+  max-width: 1440px;
+  margin: 0 auto;
+  min-height: 561px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+}
+
+.heroArtDesktop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.heroArtDesktopImg {
+  object-fit: cover;
+  object-position: center;
+}
+
+.mobile {
+  display: none;
+}
+
+.h1Block {
+  color: var(--welcome-bonus-color);
+  font-family: var(--font-family-main);
+  font-size: 16px;
+  font-style: normal;
+  font-weight: var(--font-weight-main);
+  /* line-height: 1.3; */
+  /* letter-spacing: 0; */
+  max-width: 640px;
+  text-align: center;
+}
+
+.bonusSection_wrapper {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  padding-top: 48px;
+  padding-bottom: 48px;
+  min-height: 561px;
+}
+
+.bonusSection_left {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  max-width: 500px;
+  align-items: center;
+  text-align: center;
+}
+
+.bonusSection_left a {
+  text-decoration: none;
+}
+
+/* .cta {
+  min-width: 200px;
+  width: 200px;
+  height: 52px;
+  transition:
+    filter 0.2s ease,
+    transform 0.2s ease;
+}
+
+.cta:hover {
+  filter: brightness(0.97);
+  transform: translateY(-1px);
+} */
+
+.bonusSection_left p {
+  color: var(--bonus-section-text);
+  font-family: var(--font-family-main);
+  font-size: 30px;
+  font-style: normal;
+  font-weight: var(--font-weight-main);
+  /* line-height: 1.25; */
+  min-height: 69px;
+  text-align: center;
+}
+
+.bonusSection_left span {
+  font-weight: 700;
+  color: var(--welcome-bonus-color);
+}
+
+.bonusSection_right {
+  display: none;
+}
+
+.heroArtMobile {
+  display: none;
+}
+
+@media (max-width: 1024px) {
+  .bonusSection_left p {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 768px) {
+  .bonusSection {
+    min-height: 0;
+  }
+
+  .heroArtDesktop {
+    display: none;
+  }
+
+  .bonusSection_wrapper {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 11px;
+    min-height: 0;
+    padding-top: 12px;
+    padding-bottom: 0px;
+  }
+
+  .bonusSection_left {
+    width: 100%;
+    max-width: 576px;
+    align-self: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .cta {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .desktop {
+    display: none;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .h1Block {
+    font-size: 14px;
+    max-width: none;
+    text-align: center;
+  }
+
+  .bonusSection_left p {
+    font-size: 24px;
+    text-align: center;
+    min-height: 55px;
+  }
+
+  .bonusSection_right {
+    display: block;
+    width: calc(100% + 40px);
+    margin-left: -20px;
+    margin-right: -20px;
+    background: var(--color-white);
+    border-radius: 0;
+    overflow: hidden;
+    height: 318px;
+  }
+
+  .heroArtMobile {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    max-width: 420px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 475px) {
+  .bonusSection_right {
+    height: 250px;
+  }
+  .bonusSection_left {
+    gap: 10px;
+  }
+}
+@media (max-width: 375px) {
+  .bonusSection_right {
+    height: 200px;
+  }
+}

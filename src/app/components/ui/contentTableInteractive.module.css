@@ -1,0 +1,162 @@
+.carouselWrap {
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  container-type: inline-size;
+  --content-slide-peek-offset: 80px;
+}
+
+.swiper {
+  width: 100%;
+  /* padding-bottom: 4px; */
+  overflow: hidden;
+}
+
+.carouselWrap :global(.swiper-slide).slide,
+.carouselWrap :global(.swiper-slide) {
+  display: flex;
+  justify-content: stretch;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: min(496px, calc(100cqw - var(--content-slide-peek-offset)));
+  height: auto;
+}
+
+.slideCard {
+  width: 100%;
+  background: var(--table-body);
+  border-radius: var(--border-radius-second);
+  overflow: hidden;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 8px 20px rgba(35, 31, 32, 0.06);
+}
+
+.slideTab {
+  display: inline-block;
+  margin: 0;
+  padding: 10px 16px;
+  background: var(--bg-section-second);
+  color: var(--color-white);
+  font-family: var(--font-family-second);
+  font-size: 14px;
+  font-weight: var(--font-weight-500);
+  border-radius: 0 0 var(--border-radius) 0;
+  max-width: 100%;
+  width: fit-content;
+}
+
+.slideBody {
+  padding: 14px 16px 16px;
+  font-family: var(--font-family-second);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--color-black);
+  font-weight: var(--font-weight-500);
+}
+
+.slideStack {
+  display: flex;
+  flex-direction: column;
+  /* background: var(--main-bg); */
+}
+
+.slideStackRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid rgba(35, 31, 32, 0.08);
+}
+
+.slideStackRow:last-child {
+  /* border-bottom: none; */
+}
+
+.slideLabel {
+  font-size: 13px;
+  font-weight: var(--font-weight-500);
+  color: #00000080;
+  text-align: left;
+  flex: 0 1 42%;
+}
+
+.slideValue {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--color-black);
+  line-height: 1.45;
+  text-align: right;
+  flex: 1;
+}
+
+.toggleBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin: 24px auto 0;
+  padding: 16px 32px;
+  font-family: var(--font-family-second);
+  font-size: 20px;
+  font-weight: var(--font-weight-second);
+  color: var(--color-black);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.toggleBtn::after {
+  content: '';
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  background-image: url('/svg/rightArrow.svg');
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: contain;
+  transform: rotate(90deg);
+  transition: transform 0.3s ease;
+  filter: brightness(0);
+}
+
+.toggleBtnExpanded::after {
+  transform: rotate(-90deg);
+}
+
+.toggleBtn:hover {
+  color: var(--color-black);
+}
+
+@media (max-width: 1024px) {
+  .slideTab {
+    font-size: 18px;
+    padding: 19px 36px;
+    border-radius: 0 0 var(--border-radius-second) 0;
+  }
+
+  .slideBody {
+    padding: 16px 18px;
+    font-size: 15px;
+  }
+
+  .slideCard {
+    border-radius: var(--border-radius-second);
+  }
+
+  .slideStackRow {
+    padding: 14px 18px;
+  }
+
+  .slideLabel,
+  .slideValue {
+    font-size: 16px;
+  }
+
+  .toggleBtn {
+    width: 100%;
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,290 @@
+.section {
+  margin: 140px 0;
+}
+
+.sectionDark {
+  background: var(--bg-section-second);
+  color: var(--color-white);
+  padding: 64px 0;
+  margin: 0;
+}
+
+.sectionDark :global(.title-black),
+.sectionDark :global(.title-white),
+.sectionDark h2,
+.sectionDark h3 {
+  color: var(--color-white);
+}
+
+.sectionDark :global(.text),
+.sectionDark p,
+.sectionDark li {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.brandTitle {
+  margin: 0 0 45px;
+  /* max-width: 920px; */
+}
+
+.sectionDark .brandTitle {
+  margin: 0 0 16px;
+}
+
+.sectionDark .sideArt {
+  max-width: 420px;
+}
+
+.sectionHeading {
+  margin: 0;
+}
+
+.card {
+  background: var(--color-white);
+  border-radius: var(--border-radius-second);
+  padding: 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+  box-shadow: 0 10px 28px rgba(35, 31, 32, 0.06);
+}
+
+.leadRow {
+  display: flex;
+  flex-direction: row;
+  gap: 28px 74px;
+  align-items: center;
+}
+
+.sideArt {
+  width: 100%;
+  max-width: 240px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* padding-top: 41px; */
+}
+
+.sideArtImg {
+  width: 100%;
+  /* max-width: 250px; */
+  height: auto;
+  object-fit: contain;
+  touch-action: none;
+  user-select: none;
+  pointer-events: none;
+  /* mix-blend-mode: lighten;
+  filter: drop-shadow(0 10px 18px rgba(35, 31, 32, 0.12)); */
+}
+
+.innerBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.darkBody {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  width: 100%;
+  min-width: 0;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  min-width: 0;
+}
+
+.content :global(ul),
+.content :global(ol),
+.innerBlock :global(ul),
+.innerBlock :global(ol),
+.darkBody :global(ul),
+.darkBody :global(ol),
+.card :global(ul),
+.card :global(ol) {
+  margin-left: 20px;
+  display: flex;
+  flex-direction: column;
+  /* gap: 10px; */
+}
+
+.content :global(ul li),
+.innerBlock :global(ul li),
+.darkBody :global(ul li),
+.card :global(ul li) {
+  list-style-type: disc;
+}
+
+.content :global(ol li),
+.innerBlock :global(ol li),
+.darkBody :global(ol li),
+.card :global(ol li) {
+  list-style-type: decimal;
+}
+
+.sectionDark :global(ul li),
+.sectionDark :global(ol li) {
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.sectionDark :global(table),
+.sectionDark :global(th),
+.sectionDark :global(td) {
+  color: var(--color-black);
+}
+
+.sectionDark :global(.toggleBtn) {
+  color: var(--color-white);
+}
+
+.sectionDark :global(.toggleBtn::after) {
+  filter: brightness(0) invert(1);
+}
+
+.splitLists {
+  display: grid;
+  /* grid-template-columns: repeat(2, minmax(0, 1fr)); */
+  gap: 15px;
+}
+
+.splitLists > div {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.faqRow {
+  display: flex;
+  gap: 79px;
+  align-items: start;
+}
+
+.faqRow .sideArt {
+  max-width: 392px;
+}
+
+.faqCol {
+  width: 100%;
+  min-width: 0;
+}
+
+.finalBand {
+  background: var(--bg-section-second);
+  color: var(--color-white);
+  padding: 64px 0;
+  margin: 0;
+}
+
+.finalText {
+  margin: 0;
+  font-family: var(--font-family-main);
+  font-size: 24px;
+  font-weight: var(--font-weight-main);
+  /* line-height: 1.45; */
+  /* letter-spacing: 0.02em; */
+  text-transform: uppercase;
+  color: var(--color-white);
+  max-width: 920px;
+}
+
+.visuallyHidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+@media (max-width: 1024px) {
+  .sectionDark .sideArt {
+    display: none;
+  }
+  .faqRow {
+    gap: 40px;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .leadRow {
+    gap: 40px;
+  }
+}
+
+@media (max-width: 900px) {
+  .leadRow,
+  .faqRow {
+    grid-template-columns: 1fr;
+  }
+  /* 
+  .sideArt {
+    order: -1;
+    justify-content: center;
+  } */
+
+  /* .faqRow .sideArt {
+    order: 1;
+  } */
+
+  .sideArtImg {
+    max-width: 225px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    margin: 64px 0;
+  }
+  .sideArt {
+    width: auto;
+  }
+  .sectionDark,
+  .finalBand {
+    padding: 20px 0;
+  }
+  .sectionDark .brandTitle {
+    margin: 0 0 0px;
+  }
+  .brandTitle {
+    margin-bottom: 24px;
+  }
+  .faqRow {
+    margin-top: 64px;
+  }
+  .card {
+    padding: 20px;
+    gap: 28px;
+  }
+
+  .splitLists {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .content,
+  .innerBlock,
+  .darkBody {
+    gap: 18px;
+  }
+  .innerBlock h2 {
+    font-size: 24px;
+  }
+
+  .finalText {
+    font-size: 18px;
+  }
+}
+@media (max-width: 525px) {
+  .leadRow .sideArt {
+    display: none;
+  }
+}
