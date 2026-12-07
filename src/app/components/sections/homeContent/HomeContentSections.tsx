@@ -27,6 +27,8 @@ const TAB_SECTION_INDEXES = new Set([3, 5]);
 
 const CARD_SLIDER_INDEX = 10;
 
+  const siteName = process.env.NEXT_PUBLIC_SITE_NAME;
+
 const SECTION_IMAGES: Record<number, string> = {
   2: '/sectionImg/slot4.webp',
 };
@@ -207,7 +209,8 @@ function SideArt({ src, onDark = false }: { src: string; onDark?: boolean }) {
       <Image
         className={`${style.sideArtImg}${onDark ? ` ${style.sideArtImgOnDark}` : ''}`}
         src={src}
-        alt=""
+        alt={`Casino in ${siteName}`}
+        title={`Casino in ${siteName}`}
         width={280}
         height={280}
       />

@@ -160,3 +160,14 @@
     font-size: 16px;
   }
 }
+
+@media (max-width: 525px) {
+  .slideTab {
+    font-size: 16px;
+    padding: 14px 24px;
+  }
+  .slideLabel,
+  .slideValue {
+    font-size: 14px;
+  }
+}

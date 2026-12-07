@@ -1,8 +1,3 @@
-export function goToBLock(id: string) {
-  const element = document.querySelector(`#${id}`);
-  if (element) {
-    element.scrollIntoView({ behavior: 'smooth' });
-  } else {
-    window.scrollTo(0, 0);
-  }
+export function goToBLock() {
+  window.scrollTo(0, 0);
 }

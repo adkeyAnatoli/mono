@@ -13,7 +13,7 @@ interface ILinkProps {
 
 const LinkToElement: React.FC<ILinkProps> = ({ data, children }) => {
   return (
-    <p style={{ cursor: 'pointer' }} onClick={() => goToBLock(data.href)}>
+    <p style={{ cursor: 'pointer' }} onClick={() => goToBLock()}>
       {children || data.title}
     </p>
   );

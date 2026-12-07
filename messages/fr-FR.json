@@ -117,7 +117,7 @@
                 "Machines à sous et autres jeux de casino",
                 "Crypto, certains portefeuilles électroniques",
                 "Fixé par l'opérateur — confirmez dans la caisse",
-                "Peu à l'inscription ; dossier complet possible plus tard",
+                "Peu à l'inscription; dossier complet possible plus tard",
                 "Plus tard, sur un déclencheur ou au retrait",
                 "Peut ralentir dès qu'un contrôle commence",
                 "Données minimales à l'inscription",
@@ -128,11 +128,11 @@
                 "Machines à sous, jeux crypto, parfois paris sportifs",
                 "Crypto uniquement",
                 "Fixé par l'opérateur, souvent indiqué en crypto — confirmez dans la caisse",
-                "Aucun à la connexion ; documents possibles plus tard",
+                "Aucun à la connexion; documents possibles plus tard",
                 "Au retrait ou sur des alertes de risque",
                 "Validation de l'opérateur plus confirmation du réseau",
                 "Le portefeuille sert à la connexion et à la caisse",
-                "Trace publique sur la blockchain ; voie de réclamation souvent floue"
+                "Trace publique sur la blockchain; voie de réclamation souvent floue"
               ],
               [
                 "Jeu sans compte",
@@ -161,8 +161,8 @@
                 "Jeux sur contrats intelligents, paris en crypto",
                 "Connexion du portefeuille",
                 "Fixé par la plateforme — confirmez avant de connecter",
-                "Souvent aucun au départ ; les règles varient",
-                "Flou ; peut changer sans préavis",
+                "Souvent aucun au départ; les règles varient",
+                "Flou; peut changer sans préavis",
                 "Dépend du contrat et du réseau",
                 "Jeu direct depuis un portefeuille",
                 "Statut juridique et voie de litige souvent flous"
@@ -387,31 +387,31 @@
             "rows": [
               [
                 "Bitcoin",
-                "Peut être plus lent ; dépend de la charge du réseau et des confirmations exigées",
+                "Peut être plus lent; dépend de la charge du réseau et des confirmations exigées",
                 "Frais de minage, variables selon la demande",
-                "Traitement de l'opérateur plus délai réseau ; l'adresse doit être exacte",
+                "Traitement de l'opérateur plus délai réseau; l'adresse doit être exacte",
                 "Moyenne — souvent au retrait ou au-delà d'un seuil"
               ],
               [
                 "Ethereum",
-                "Souvent plus rapide que le Bitcoin ; dépend des confirmations exigées",
+                "Souvent plus rapide que le Bitcoin; dépend des confirmations exigées",
                 "Frais de gas, qui montent quand le réseau est chargé",
-                "Traitement de l'opérateur plus délai réseau ; le jeton et le réseau doivent correspondre",
+                "Traitement de l'opérateur plus délai réseau; le jeton et le réseau doivent correspondre",
                 "Moyenne — souvent au retrait ou au-delà d'un seuil"
               ],
               [
                 "Litecoin",
-                "Souvent rapide ; les blocs sont produits plus souvent",
+                "Souvent rapide; les blocs sont produits plus souvent",
                 "En général des frais de réseau plus faibles",
-                "Traitement de l'opérateur plus délai réseau ; confirmez la prise en charge dans la caisse",
+                "Traitement de l'opérateur plus délai réseau; confirmez la prise en charge dans la caisse",
                 "Moyenne — souvent au retrait ou au-delà d'un seuil"
               ],
               [
                 "USDT / USDC",
                 "Dépend du réseau choisi",
                 "Le réseau choisi pour le jeton",
-                "Le réseau doit correspondre des deux côtés ; une erreur peut faire perdre les fonds",
-                "Moyenne — mêmes déclencheurs ; l'émetteur peut aussi geler les jetons"
+                "Le réseau doit correspondre des deux côtés; une erreur peut faire perdre les fonds",
+                "Moyenne — mêmes déclencheurs; l'émetteur peut aussi geler les jetons"
               ]
             ]
           },
@@ -1066,7 +1066,7 @@
       },
       {
         "title": "À quel moment une demande de pièces est-elle la plus probable ?",
-        "text": "La plupart des demandes répondent à un motif prévu dans les conditions de l'opérateur. Les quatre motifs les plus fréquents sont :\n\n• votre première demande de retrait ;\n• un retrait ou un total de dépôts supérieur à un seuil fixé par l'opérateur ;\n• un nouveau moyen de paiement, ou un moyen dont le nom ne correspond pas au compte ;\n• des mouvements que le contrôle des risques de l'opérateur signale comme atypiques.\n\nUne demande peut aussi arriver si votre âge ou votre adresse prête à doute. Les seuils varient selon les opérateurs et évoluent. Les conditions ou la page de caisse devraient les indiquer. Sinon, posez la question par écrit au service client avant de déposer."
+        "text": "La plupart des demandes répondent à un motif prévu dans les conditions de l'opérateur. Les quatre motifs les plus fréquents sont :\n\n• votre première demande de retrait;\n• un retrait ou un total de dépôts supérieur à un seuil fixé par l'opérateur;\n• un nouveau moyen de paiement, ou un moyen dont le nom ne correspond pas au compte;\n• des mouvements que le contrôle des risques de l'opérateur signale comme atypiques.\n\nUne demande peut aussi arriver si votre âge ou votre adresse prête à doute. Les seuils varient selon les opérateurs et évoluent. Les conditions ou la page de caisse devraient les indiquer. Sinon, posez la question par écrit au service client avant de déposer."
       },
       {
         "title": "Quelles pièces sont le plus souvent demandées, et comment les envoyer ?",
@@ -1078,7 +1078,7 @@
       },
       {
         "title": "Que se passe-t-il si j'envoie des stablecoins sur le mauvais réseau ?",
-        "text": "Les fonds peuvent être perdus. Dans certains cas, seul l'opérateur peut les récupérer. Rien ne garantit cette récupération. Des stablecoins comme l'USDT et l'USDC existent sur plusieurs réseaux. Une adresse sur un réseau n'accepte pas toujours les jetons envoyés depuis un autre. Toute récupération dépend du service client de l'opérateur et de ses conditions. Elle peut prendre du temps et entraîner des frais. Avant d'envoyer, vérifiez trois points :\n\n• le réseau indiqué à la caisse correspond au réseau choisi dans votre portefeuille ;\n• l'adresse de dépôt complète correspond, caractère par caractère ;\n• le dépôt minimal de la caisse pour cet actif et ce réseau.\n\nEn cas d'erreur, contactez le service client de l'opérateur avec l'identifiant de la transaction. N'envoyez pas un second transfert pour tester une correction."
+        "text": "Les fonds peuvent être perdus. Dans certains cas, seul l'opérateur peut les récupérer. Rien ne garantit cette récupération. Des stablecoins comme l'USDT et l'USDC existent sur plusieurs réseaux. Une adresse sur un réseau n'accepte pas toujours les jetons envoyés depuis un autre. Toute récupération dépend du service client de l'opérateur et de ses conditions. Elle peut prendre du temps et entraîner des frais. Avant d'envoyer, vérifiez trois points :\n\n• le réseau indiqué à la caisse correspond au réseau choisi dans votre portefeuille;\n• l'adresse de dépôt complète correspond, caractère par caractère;\n• le dépôt minimal de la caisse pour cet actif et ce réseau.\n\nEn cas d'erreur, contactez le service client de l'opérateur avec l'identifiant de la transaction. N'envoyez pas un second transfert pour tester une correction."
       },
       {
         "title": "Les retraits en crypto dispensent-ils des contrôles d'identité ?",
@@ -1098,7 +1098,7 @@
       },
       {
         "title": "Comment les conditions de mise d'un bonus affectent-elles un retrait ?",
-        "text": "Les conditions de mise vous obligent à jouer un multiple fixé du bonus avant de pouvoir retirer. Certaines conditions appliquent ce multiple au bonus et au dépôt réunis. Tant qu'elles ne sont pas remplies, les fonds bonus et leurs gains restent en général bloqués. Un retrait anticipé peut annuler le bonus. Avant d'accepter une offre, relevez quatre points dans le règlement du bonus :\n\n• l'exigence de mise et ce à quoi elle s'applique ;\n• un plafond éventuel sur les gains issus du bonus ;\n• les jeux exclus ou qui comptent moins pour les mises ;\n• le délai pour achever les mises.\n\nUn bonus ne remplace pas le contrôle d'identité. Vous pouvez terminer les mises et devoir encore fournir des pièces avant le paiement. Vous pouvez en général refuser un bonus à la caisse."
+        "text": "Les conditions de mise vous obligent à jouer un multiple fixé du bonus avant de pouvoir retirer. Certaines conditions appliquent ce multiple au bonus et au dépôt réunis. Tant qu'elles ne sont pas remplies, les fonds bonus et leurs gains restent en général bloqués. Un retrait anticipé peut annuler le bonus. Avant d'accepter une offre, relevez quatre points dans le règlement du bonus :\n\n• l'exigence de mise et ce à quoi elle s'applique;\n• un plafond éventuel sur les gains issus du bonus;\n• les jeux exclus ou qui comptent moins pour les mises;\n• le délai pour achever les mises.\n\nUn bonus ne remplace pas le contrôle d'identité. Vous pouvez terminer les mises et devoir encore fournir des pièces avant le paiement. Vous pouvez en général refuser un bonus à la caisse."
       },
       {
         "title": "Que sont les frais d'inactivité, et comment éviter les surprises ?",
@@ -1130,7 +1130,7 @@
       },
       {
         "title": "Quels outils peuvent m'aider à maîtriser mon jeu ?",
-        "text": "La plupart des outils agissent mieux si vous les réglez avant de jouer. Cherchez ces quatre dispositifs :\n\n• des plafonds de dépôt par jour, par semaine ou par mois, dans l'espace compte ;\n• des pauses de jeu, qui bloquent le compte pour une courte durée que vous choisissez ;\n• une auto-exclusion auprès de l'opérateur, pour une durée plus longue ;\n• l'interdiction volontaire de jeux auprès de l'ANJ, d'une durée d'au moins trois ans.\n\nL'interdiction couvre les casinos et clubs de jeux français, les sites agréés par l'ANJ, ainsi que les jeux FDJ et PMU joués via un compte joueur. Les sites offshore n'y sont pas tenus. Baisser un plafond prend en général effet immédiatement. Le relever entraîne souvent un délai d'attente."
+        "text": "La plupart des outils agissent mieux si vous les réglez avant de jouer. Cherchez ces quatre dispositifs :\n\n• des plafonds de dépôt par jour, par semaine ou par mois, dans l'espace compte;\n• des pauses de jeu, qui bloquent le compte pour une courte durée que vous choisissez;\n• une auto-exclusion auprès de l'opérateur, pour une durée plus longue;\n• l'interdiction volontaire de jeux auprès de l'ANJ, d'une durée d'au moins trois ans.\n\nL'interdiction couvre les casinos et clubs de jeux français, les sites agréés par l'ANJ, ainsi que les jeux FDJ et PMU joués via un compte joueur. Les sites offshore n'y sont pas tenus. Baisser un plafond prend en général effet immédiatement. Le relever entraîne souvent un délai d'attente."
       }
     ]
   },
