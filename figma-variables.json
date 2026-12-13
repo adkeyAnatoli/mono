@@ -1,0 +1,20 @@
+{
+  "Monobrand/Button/Black 20%": "#00000033",
+  "Monobrand/Button/Large": "#47DA9C",
+  "Monobrand/Button/Small": "#806CEF",
+  "Monobrand/White/100%": "#FFFFFF",
+  "Monobrand/accent/accent": "#806CEF",
+  "Monobrand/main color/BG": "#181819",
+  "Monobrand/main color/blocks": "#3B3946",
+  "Monobrand/main color/footer second color": "#202020",
+  "Monobrand/main color/text": "#FFFFFF",
+  "Stroke/White 20%": "#FFFFFF33",
+  "Desktop/B1-20": "Font(family: \"Roboto\", style: Medium, size: 20, weight: 500, lineHeight: 40px, letterSpacing: 0%, paragraphSpacing: 16)",
+  "Desktop/B2-24": "Font(family: \"Roboto\", style: Medium, size: 24, weight: 500, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Card Block": "Font(family: \"Roboto\", style: Medium, size: 24, weight: 500, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/H1": "Font(family: \"Montserrat\", style: Bold, size: 48, weight: 700, lineHeight: auto, letterSpacing: 0%, textCase: TITLE)",
+  "Desktop/H2": "Font(family: \"Montserrat\", style: Bold, size: 40, weight: 700, lineHeight: auto, letterSpacing: 0%, textCase: TITLE)",
+  "Desktop/H3": "Font(family: \"Montserrat\", style: Bold, size: 24, weight: 700, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Slogan": "Font(family: \"Montserrat\", style: Bold, size: 16, weight: 700, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Welcome": "Font(family: \"Montserrat\", style: Bold, size: 32, weight: 700, lineHeight: auto, letterSpacing: 0%)"
+}

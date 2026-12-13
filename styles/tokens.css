@@ -1,0 +1,75 @@
+:root {
+  --main-bg: #181819;
+  --color-white: #FFFFFF;
+  --color-black: #FFFFFF;
+  --bg-red-gradient: #3B3946;
+  --bg-section-second: #3B3946;
+  --bg-header: #181819;
+  --bg-footer: #3B3946;
+  --bg-footer-inside: #202020;
+  --color-purple: #806CEF;
+  --shadow: drop-shadow(1px 1px 2px rgba(0, 0, 0, 0.75));
+  --copyright: rgba(255, 255, 255, 0.342);
+  --border-yellow: #FFFFFF33;
+  --font-family-main: var(--font-montserrat), 'Montserrat', sans-serif;
+  --font-family-second: var(--font-roboto), 'Roboto', sans-serif;
+  --border-radius: 15px;
+  --border-radius-button: 12px;
+  --border-radius-second: 15px;
+  --font-weight-main: 400;
+  --font-weight-second: 700;
+  --font-weight-third: 700;
+  --font-weight-500: 500;
+  --after-element: #FFFFFF33;
+  --after-element-second: #00000033;
+  --button-primary-bg: #47DA9C;
+  --button-primary-color: #181819;
+  --button-font-size-primary: 24px;
+  --button-primary-width: 303px;
+  --button-primary-height: 77px;
+  --button-secondary-bg: #806CEF;
+  --button-secondary-color: #FFFFFF;
+  --button-secondary-width: 233px;
+  --button-secondary-height: 64px;
+  --button-primary-mobile-width: 280px;
+  --button-font-size-mobile-primary: 18px;
+  --button-secondary-mobile-width: 141px;
+  --button-font-size-mobile-secondary: 14px;
+  --header-buttons-desktop-height: 52px;
+  /* --header-first-desktop-button-width: 110px; */
+  --header-second-desktop-button-width: 175px;
+  --button-font-size-desktop-header: 16px;
+  --button-radius-desktop: 12px;
+  --header-buttons-color-text: #FFFFFF;
+  --header-buttons-mobile-height: 39px;
+  /* --header-first-mobile-button-width: 70px; */
+  --header-second-mobile-button-width: 115px;
+  --button-font-size-mobile-header: 12px;
+  --button-radius-mobile: 8px;
+  /* --button-accordion-mobile-width: 200px; */
+  /* --svg--info-width: 26px; */
+  --table-head: #3B3946;
+  --table-head-color: #FFFFFF;
+  --table-body: #3B3946;
+  --table-body-color: #FFFFFF;
+  --welcome-bonus-color: #FFFFFF;
+  --bonus-section-text: #FFFFFF;
+  --bonus-section-bg: #3B3946;
+  --h1-section-bg: #3B3946;
+  --h1-section-text: #FFFFFF;
+  --top-casino-text-color: #FFFFFF;
+  --top-games-text-color: #FFFFFF;
+  /* --payments-table-head: #e1f4ff; */
+  /* --payments-table-body: #ffffff; */
+  --payments-text-left: #FFFFFF80;
+  /* --software-provider-card-bg: #e1f4ff; */
+  --faq-question-color: #FFFFFF;
+  --faq-text-color: #FFFFFF;
+  --support-text-color: #FFFFFF;
+  --last-text-color: #FFFFFF;
+  --font-size-h1: 48px;
+  --font-size-h2: 40px;
+  --font-size-h3: 24px;
+  --font-size-welcome: 32px;
+  --font-size-slogan: 16px;
+}

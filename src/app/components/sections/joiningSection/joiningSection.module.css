@@ -1,0 +1,39 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    gap: 24px;
+  }
+
+  .tableCard :global([class*='mobileWideRow']) {
+    margin-bottom: 18px;
+  }
+
+  .tableCard :global([class*='mobileWideBody']) {
+    background: var(--main-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    padding: 18px;
+    gap: 8px;
+  }
+
+  .tableCard :global([class*='mobileWideItem']) {
+    background-color: transparent;
+    padding: 10px 0;
+    border-radius: 0;
+  }
+
+  .tableCard :global([class*='mobileWideItem']:not(:last-child)) {
+    border-bottom: 1px solid #FFFFFF80;
+  }
+
+  .tableCard
+    :global([class*='mobileWideItem'] + [class*='mobileWideItem']::before) {
+    left: 18px;
+    right: 18px;
+  }
+}

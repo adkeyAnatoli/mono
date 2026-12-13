@@ -1,0 +1,40 @@
+.section li {
+  list-style: disc outside;
+}
+.section ul {
+  margin-left: 16px;
+}
+.section {
+  padding-top: 140px;
+}
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.textBlock p,
+.textBlock li {
+  color: var(--support-text-color);
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    gap: 24px;
+  }
+
+  .section div[class*='mobileWideMethod'] {
+    padding: 14px 18px;
+  }
+
+  .section {
+    padding-top: 64px;
+  }
+}
