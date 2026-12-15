@@ -1,0 +1,239 @@
+.bonusSection {
+  background: url('/sectionImg/slot1.webp') 94% 50% / auto 94% no-repeat;
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.mobile {
+  display: none;
+}
+
+.someSection {
+  /* background: var(--bonus-section-bg); */
+  background: url('/sectionImg/bg.webp') center/cover no-repeat;
+  /* background-size: cover; */
+}
+
+.title {
+  color: var(--welcome-bonus-color);
+  font-family: var(--font-family-main);
+  font-size: 64px;
+  font-style: normal;
+  font-weight: var(--font-weight-main);
+  line-height: normal;
+  letter-spacing: 0;
+}
+
+.h1Block {
+  color: var(--welcome-bonus-color);
+  font-family: var(--font-family-main);
+  font-size: var(--font-size-slogan);
+  font-style: normal;
+  font-weight: var(--font-weight-main);
+  line-height: normal;
+}
+
+.bonusSection_wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bonusSection_left {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 470px;
+  align-items: start;
+}
+
+.bonusSection_left a {
+  text-decoration: none;
+}
+
+.bonusSection_left :global(.button-primary) {
+  /* width: 303px; */
+  /* min-width: 303px; */
+  transition:
+    background-color 0.3s ease,
+    transform 0.3s ease;
+  cursor: pointer;
+  margin-top: 24px;
+}
+
+.bonusSection_left :global(.button-primary:hover) {
+  transform: scale(1.03);
+}
+
+.bonusSection_left p {
+  color: var(--bonus-section-text);
+  font-family: var(--font-family-main);
+  font-size: var(--font-size-welcome);
+  font-style: normal;
+  font-weight: var(--font-weight-main);
+  line-height: normal;
+  min-height: 64px;
+}
+
+.bonusSection_right {
+  height: 540px;
+}
+
+@media (max-width: 1200px) {
+  .bonusSection {
+    background: url('/sectionImg/slot1.webp') no-repeat top 40% left 93% / auto
+      70%;
+  }
+}
+
+@media (max-width: 1085px) {
+  .bonusSection {
+    background: url('/sectionImg/slot1.webp') no-repeat top 40% left 95% / auto
+      65%;
+  }
+}
+
+@media (max-width: 1000px) {
+  .bonusSection {
+    background: url('/sectionImg/slot1.webp') no-repeat top 40% left 90% / auto
+      50%;
+  }
+}
+
+@media (max-width: 875px) {
+  .bonusSection_wrapper {
+    flex-direction: column-reverse;
+    gap: 16px;
+  }
+
+  .someSection {
+    background: url('/sectionImg/bg-mobile.webp');
+
+    background-size: 100% 400px;
+    background-repeat: no-repeat;
+    background-position: center top;
+  }
+
+  .bonusSection {
+    background: url('/sectionImg/slot1.webp') no-repeat top 5% center / auto 60%;
+    /* margin-bottom: 69px; */
+    padding-bottom: 20px;
+  }
+
+  .bonusSection_right {
+    height: 400px;
+  }
+
+  .title {
+    display: none;
+  }
+
+  .bonusSection_left {
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    gap: 24px;
+    margin-top: 0;
+  }
+
+  .mobile {
+    display: block;
+  }
+
+  .bonusSection_left p {
+    font-size: var(--font-size-welcome-mobile);
+    font-family: var(--font-family-main);
+    font-weight: var(--font-weight-main);
+    color: var(--bonus-section-text);
+    min-height: 24px;
+    line-height: normal;
+  }
+
+  .bonusSection_left :global(.button-primary) {
+    width: 100%;
+    min-width: 0;
+    margin-top: 0px;
+  }
+
+  .desktop {
+    display: none;
+  }
+
+  .h1Block {
+    color: var(--welcome-bonus-color);
+  }
+}
+
+/* @media (max-width: 768px) {
+  .bonusSection {
+    background-position: top 13% center;
+  }
+} */
+
+@media (max-width: 594px) {
+  .bonusSection {
+    background-position: 50% 0%;
+    background-size: 81%;
+  }
+  .someSection {
+    background-size: 100% 315px;
+  }
+  .bonusSection_right {
+    height: 327px;
+  }
+
+  .h1Block {
+    font-size: var(--font-size-slogan-mobile);
+    line-height: normal;
+  }
+}
+
+@media (max-width: 545px) {
+  .bonusSection {
+    background-position: top 16% center;
+  }
+}
+
+@media (max-width: 465px) {
+  .bonusSection_left p {
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 420px) {
+  .bonusSection {
+    background-size: auto 44%;
+    background-position: top 12% center;
+  }
+
+  .bonusSection_right {
+    height: 220px;
+  }
+  .someSection {
+    background-size: 100% 220px;
+  }
+
+  .bonusSection_left p {
+    min-height: 48px;
+  }
+}
+
+@media (max-width: 394px) {
+  .bonusSection {
+    background-size: auto 41%;
+  }
+}
+
+@media (max-width: 350px) {
+  .bonusSection {
+    background-size: auto 34%;
+    background-position: top 13% center;
+  }
+
+  .bonusSection_right {
+    height: 180px;
+  }
+  .someSection {
+    background-size: 100% 180px;
+  }
+}

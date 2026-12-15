@@ -1,0 +1,160 @@
+.card {
+  background: var(--bg-section-second);
+  border-radius: var(--border-radius-second);
+  padding: 64px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.textBlock p,
+.textBlock li {
+  color: var(--last-text-color);
+}
+
+.flow {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tableBlocks {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  margin-top: 0;
+  width: 100%;
+}
+
+.tableBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.listBlock {
+  display: flex;
+  gap: 50px;
+}
+
+.section ol,
+.section ul {
+  margin-left: 20px;
+}
+
+.section ul li {
+  list-style-type: disc;
+}
+
+.section ol li {
+  list-style-type: decimal;
+}
+
+@media (max-width: 768px) {
+  .tableMobFullWidth span[class*='mobileWideLabel'] {
+    display: none;
+  }
+
+  .tableMobFullWidth [class*='mobileWideItem'] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    border-radius: var(--border-radius);
+  }
+
+  .tableMobFullWidth [class*='mobileWideValue'] {
+    justify-self: stretch;
+    text-align: left;
+    width: 100%;
+  }
+  .section div[class*='mobileWideMethod'] {
+    padding: 14px 18px;
+  }
+
+  .section .tableMobFullWidth :global([class*='mobileWideBody']) {
+    background: var(--main-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    padding: 14px 18px;
+    gap: 8px;
+  }
+
+  .section .tableMobFullWidth :global([class*='mobileWideItem']) {
+    background-color: transparent;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  .section .tableMobFullWidth :global([class*='mobileWideItem']:not(:last-child)) {
+    border-bottom: 1px solid #ffffff80;
+  }
+}
+
+.listBlock > div {
+  display: flex;
+  width: 26%;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 40px;
+}
+
+.listBlock h4 {
+  font-size: 24px;
+}
+
+.listBlock ul {
+  margin-left: 16px;
+}
+
+.listBlock li {
+  list-style: disc inside;
+}
+
+@media (max-width: 1100px) {
+  .listBlock > div {
+    width: 50%;
+  }
+}
+
+@media (max-width: 768px) {
+  .card {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .section > div {
+    gap: 24px;
+  }
+
+  .flow,
+  .tableBlocks {
+    gap: 24px;
+  }
+
+  .listBlock > div {
+    gap: 24px;
+  }
+
+  .listBlock h4 {
+    font-size: 18px;
+  }
+}
+
+@media (max-width: 550px) {
+  .listBlock {
+    flex-direction: column;
+  }
+
+  .listBlock > div {
+    width: auto;
+  }
+}

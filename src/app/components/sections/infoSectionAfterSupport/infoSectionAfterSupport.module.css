@@ -1,0 +1,105 @@
+.section {
+  padding: 48px 0 0 0;
+  background: var(--main-bg);
+}
+
+.sectionHeading {
+  text-align: center;
+  width: 100%;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.section
+  .wrapper
+  :global([class*='tableWideZebra'])
+  tbody
+  tr:nth-child(even)
+  :global(td[class*='tableCell']) {
+  background-color: var(--bg-section-second);
+  color: var(--table-head-color);
+}
+
+.card {
+  background: var(--bg-accent);
+  border-radius: var(--border-radius-second);
+  padding: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card :global(.text),
+.card :global(li) {
+  color: var(--color-black);
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section ol,
+.section ul {
+  margin-left: 20px;
+}
+
+.section ul li {
+  list-style-type: disc;
+}
+
+.section ol li {
+  list-style-type: decimal;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 40px 0 0;
+  }
+  .sectionHeading {
+    text-align: left;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  /* .card:last-child {
+    margin-top: 48px;
+  } */
+
+  .wrapper {
+    gap: 40px;
+  }
+
+  .tableCard :global([class*='mobileWideBody']) {
+    background: var(--bg-section-second);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    padding: 18px;
+    gap: 8px;
+  }
+
+  .tableCard :global([class*='mobileWideItem']) {
+    background-color: transparent;
+    padding: 10px 0;
+    border-radius: 0;
+  }
+
+  .tableCard :global([class*='mobileWideItem']:not(:last-child)) {
+    border-bottom: 1px solid #ffffff80;
+  }
+
+  .tableCard
+    :global([class*='mobileWideItem'] + [class*='mobileWideItem']::before) {
+    left: 18px;
+    right: 18px;
+  }
+}

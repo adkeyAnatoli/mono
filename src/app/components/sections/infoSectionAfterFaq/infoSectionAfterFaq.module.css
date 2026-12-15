@@ -1,0 +1,127 @@
+.section {
+  padding: 140px 0;
+  background: var(--main-bg);
+}
+
+.sectionHeading {
+  text-align: center;
+  width: 100%;
+}
+
+.surface {
+  background: var(--bg-section-second);
+  border-radius: var(--border-radius-second);
+  padding: 64px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.surface :global(.text),
+.surface :global(li) {
+  color: var(--color-black);
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.section ol,
+.section ul {
+  margin-left: 20px;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section ul li {
+  list-style-type: disc;
+}
+
+.section ol li {
+  list-style-type: decimal;
+}
+
+.subsections {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+}
+.subsections .surface {
+  gap: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 64px;
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 64px 0;
+  }
+  .sectionHeading {
+    text-align: left;
+  }
+  .surface {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .wrapper {
+    gap: 24px;
+  }
+
+  .subsections {
+    gap: 24px;
+    background: var(--bg-section-second);
+    border-radius: var(--border-radius-second);
+    padding: 20px;
+    box-sizing: border-box;
+  }
+
+  .subsections .surface {
+    background: none;
+    padding: 0;
+    border-radius: 0;
+    gap: 24px;
+  }
+
+  .grid {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .tableCard :global([class*='mobileWideRow']) {
+    margin-bottom: 18px;
+  }
+
+  .tableCard :global([class*='mobileWideBody']) {
+    background: var(--main-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    padding: 18px;
+    gap: 8px;
+  }
+
+  .tableCard :global([class*='mobileWideItem']) {
+    background-color: transparent;
+    padding: 10px 0;
+    border-radius: 0;
+  }
+
+  .tableCard :global([class*='mobileWideItem']:not(:last-child)) {
+    border-bottom: 1px solid #ffffff80;
+  }
+}

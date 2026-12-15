@@ -1,0 +1,129 @@
+.section {
+  padding: 140px 0;
+  background: var(--main-bg);
+}
+
+.sectionHeading {
+  text-align: center;
+  width: 100%;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.card {
+  background: var(--bg-section-second);
+  border-radius: var(--border-radius-second);
+  padding: 64px;
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.card :global(.text),
+.card :global(li) {
+  color: var(--color-black);
+}
+
+.lead,
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.section ol,
+.section ul {
+  margin-left: 20px;
+}
+
+.section ul li {
+  list-style-type: disc;
+}
+
+.section ol li {
+  list-style-type: decimal;
+}
+
+.quotes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.quote {
+  background: var(--bg-accent);
+  border-radius: 16px;
+  padding: 48px 48px 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.quoteBlock {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  min-height: 200px;
+}
+
+.quoteText {
+  font-family: var(--font-family-second);
+  font-size: var(--font-size-b1);
+  font-weight: var(--font-weight-500);
+  line-height: var(--line-height-b1);
+  color: var(--color-text-50);
+}
+
+.author {
+  margin-top: auto;
+  font-family: var(--font-family-second);
+  font-size: var(--font-size-b1);
+  font-weight: var(--font-weight-500);
+  line-height: var(--line-height-b1);
+  color: var(--color-white);
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .sectionHeading {
+    text-align: left;
+  }
+
+  .wrapper,
+  .card {
+    gap: 24px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .quotes {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .quote {
+    padding: 40px 20px;
+    gap: 32px;
+  }
+.quoteBlock {
+  min-height: auto;
+  gap: 32px;
+}
+  .quoteText,
+  .author {
+    font-size: var(--font-size-b1-mobile);
+    line-height: var(--line-height-b1-mobile);
+  }
+}
