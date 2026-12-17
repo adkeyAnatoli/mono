@@ -20,7 +20,7 @@ export async function getGames(type: string): Promise<IGame[]> {
     const origin = getUpstreamApiOrigin();
     const res = await fetch(
       `${origin}/api/website/get-games/${type}?view=vertical`,
-      { headers: getUpstreamHeaders(), cache: 'no-store' }
+      { headers: getUpstreamHeaders(), next: { revalidate: 3600 } }
     );
 
     if (!res.ok) {

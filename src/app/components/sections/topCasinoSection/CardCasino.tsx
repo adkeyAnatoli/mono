@@ -15,7 +15,7 @@ type Props = {
 const CardCasino: React.FC<Props> = ({ data }) => {
   const siteName = process.env.NEXT_PUBLIC_SITE_NAME;
   const handleRedirect = useCasinoRedirect();
-
+  console.log(data);
   return (
     <div
       className={style.cardCasino}

@@ -7,7 +7,7 @@ export function apiGameImageUrl(
 }
 
 export function apiOfferLogoUrl(
-  offer: Pick<IOffer, 'logo_bucket' | 'logo'>
+  offer: Pick<IOffer, 'logo_light_bucket' | 'logo'>
 ): string {
-  return offer.logo_bucket ?? '';
+  return offer.logo_light_bucket ?? '';
 }
