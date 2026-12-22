@@ -1,0 +1,106 @@
+.root {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  width: 100%;
+}
+
+.listUnderline {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  border-bottom: none;
+}
+
+.triggerUnderline {
+  background: none;
+  border: none;
+  padding: 24px 26px;
+  cursor: pointer;
+  font-family: var(--font-family-main);
+  font-size: 32px;
+  font-weight: var(--font-weight-main);
+  color: var(--color-black);
+  text-transform: capitalize;
+  border-bottom: 3px solid var(--color-black);
+  margin-bottom: 0;
+  flex: 1;
+  text-align: center;
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.triggerUnderline:hover {
+  color: var(--color-purple);
+}
+
+.triggerUnderline[data-state='active'] {
+  color: var(--color-purple);
+  border-bottom-color: var(--color-purple);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  outline: none;
+}
+
+.content:focus-visible {
+  outline: 2px solid var(--border-yellow);
+  outline-offset: 4px;
+}
+
+@media (max-width: 1024px) {
+  .triggerUnderline {
+    padding: 32px 16px;
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .listUnderline {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    gap: 12px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    border-bottom: none;
+  }
+
+  .listUnderline::-webkit-scrollbar {
+    display: none;
+  }
+
+  .triggerUnderline {
+    flex: 0 0 auto;
+    flex-shrink: 0;
+    white-space: nowrap;
+    border: none;
+    margin-bottom: 0;
+    background: var(--color-white);
+    color: var(--color-black);
+    border-radius: var(--border-radius-second);
+    padding: 17.5px 36px;
+    font-size: 18px;
+    font-weight: var(--font-weight-main);
+    text-transform: none;
+  }
+
+  .triggerUnderline:hover {
+    background: var(--color-white);
+    -webkit-background-clip: unset;
+    background-clip: unset;
+    color: var(--color-black);
+  }
+
+  .triggerUnderline[data-state='active'] {
+    background: var(--color-purple);
+    color: var(--color-white);
+    border: none;
+  }
+}

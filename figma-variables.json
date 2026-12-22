@@ -1,0 +1,21 @@
+{
+  "50%": "#00000080",
+  "Monobrand/Button/Black 20%": "#00000033",
+  "Monobrand/Button/Large": "#EF4141",
+  "Monobrand/Button/Small": "#1863DC",
+  "Monobrand/White/100%": "#FFFFFF",
+  "Monobrand/accent/100%": "#EF4141",
+  "Monobrand/main color/BG": "#EBEBEB",
+  "Monobrand/main color/first color": "#3C3C3C",
+  "Monobrand/main color/footer color": "#FCFCFC",
+  "Monobrand/main color/second color": "#F9FAFB",
+  "Monobrand/main color/text": "#2A2A2A",
+  "White/100%": "#FFFFFF",
+  "Desktop/B1-20": "Font(family: \"Roboto\", style: Medium, size: 20, weight: 500, lineHeight: 40px, letterSpacing: 0%, paragraphSpacing: 16)",
+  "Desktop/Card Block": "Font(family: \"Roboto\", style: Medium, size: 20, weight: 500, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/H1": "Font(family: \"Gill Sans\", style: Bold, size: 44, weight: 700, lineHeight: auto, letterSpacing: 0%, textCase: TITLE)",
+  "Desktop/H3": "Font(family: \"Gill Sans\", style: Bold, size: 32, weight: 700, lineHeight: auto, letterSpacing: 0%, textCase: TITLE)",
+  "Desktop/H4": "Font(family: \"Gill Sans\", style: Bold, size: 24, weight: 700, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Slogan": "Font(family: \"Gill Sans\", style: Bold, size: 16, weight: 700, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Welcome": "Font(family: \"Gill Sans\", style: Bold, size: 30, weight: 700, lineHeight: auto, letterSpacing: 0%)"
+}

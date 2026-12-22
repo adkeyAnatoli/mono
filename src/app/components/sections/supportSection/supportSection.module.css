@@ -1,0 +1,26 @@
+.section {
+  margin: 140px 0;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+@media (max-width: 768px) {
+  .section {
+    margin: 64px 0;
+  }
+
+  .inner,
+  .content {
+    gap: 24px;
+  }
+}

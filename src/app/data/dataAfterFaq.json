@@ -1,0 +1,56 @@
+{
+  "title": "Responsible gambling",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "Our casino Birmingham review addresses both entertainment and the risks associated with gambling. Monitor how gambling affects your finances, daily routine and personal wellbeing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Personal limits and available tools",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Apply these principles when gambling in person or online:"
+        },
+        {
+          "type": "list-dotted",
+          "items": [
+            "**Budget:** Only gamble with money you can afford to lose.",
+            "**Time management:** Set a time limit and take regular breaks.",
+            "**Loss control:** Avoid chasing losses or increasing stakes.",
+            "**Account controls:** Set deposit limits and session reminders.",
+            "**Self-exclusion:** Use SENSE for physical casinos and GAMSTOP for licensed online gambling sites in Great Britain."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Where to seek professional support",
+      "content": [
+        {
+          "type": "table",
+          "headers": ["Organisation", "Contact", "Available support"],
+          "rows": [
+            [
+              "GamCare",
+              "0808 8020 133",
+              "Free, confidential support available 24 hours a day"
+            ],
+            [
+              "Gamblers Anonymous",
+              "0330 094 0322",
+              "Peer support and local recovery meetings"
+            ],
+            [
+              "NHS",
+              "nhs.uk",
+              "Specialist gambling treatment services and professional advice"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

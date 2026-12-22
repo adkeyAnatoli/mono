@@ -1,0 +1,45 @@
+{
+  "title": "Who will benefit?",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "A Casino Birmingham hotel stay puts you within walking distance of bp pulse LIVE after a concert. The online cashier supports eight payment methods in pounds sterling, including debit cards, digital wallets and bank transfers."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Who the casino suits",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "The following features suit visitors with particular gaming and entertainment preferences:"
+        },
+        {
+          "type": "list-dotted",
+          "items": [
+            "**Sports enthusiasts:** Sports Bar has 18 screens, including a display measuring more than 7.5 metres across, with private booths available for groups watching matches.",
+            "**Cash poker players:** Casino Birmingham Resorts World runs daily cash games until 4am, starting at 7pm on weekdays and 6pm at weekends.",
+            "**Players interested in loyalty rewards:** The online loyalty programme comprises 15 levels across five membership tiers, with points exchangeable for bonus funds and free spins."
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Who may prefer an alternative",
+      "content": [
+        {
+          "type": "paragraph",
+          "text": "Transport arrangements, age restrictions and withdrawal processing times can affect your choice:"
+        },
+        {
+          "type": "list-dotted",
+          "items": [
+            "**Visitors staying in the city centre:** Casino Birmingham Resorts World sits outside the city centre, so guests staying near New Street Station need to arrange additional transport to the NEC area.",
+            "**Families planning to visit the casino together:** Guests under 18 cannot enter the gaming floor, High Line or Sports Bar. Families need to arrange shared activities elsewhere in the resort.",
+            "**Online customers requiring immediate withdrawals:** Withdrawal requests normally involve a review of up to 24 hours, followed by additional payment processing time. Apple Pay, Google Pay and Paysafecard support deposits only."
+          ]
+        }
+      ]
+    }
+  ]
+}

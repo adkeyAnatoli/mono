@@ -1,0 +1,4 @@
+User-agent: * 
+Allow: / 
+Disallow: /casino/
+Sitemap: https://casino-birmingham.com/sitemap.xml

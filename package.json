@@ -1,0 +1,36 @@
+{
+  "name": "birm",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint .",
+    "format": "prettier . --check",
+    "format:fix": "prettier . --write",
+    "sync:content": "node --env-file=.env scripts/sync-content.mjs",
+    "sync:tokens": "node --env-file=.env scripts/sync-tokens.mjs",
+    "sync": "yarn sync:tokens && yarn sync:content",
+    "git": "git init && git add . && git commit -m  \"init: init project\" && git remote add origin git@github.com:adkeyAnatoli/mono.git"
+  },
+  "dependencies": {
+    "@radix-ui/react-tabs": "^1.1.13",
+    "next": "16.2.2",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "sharp": "0.35.3",
+    "swiper": "^12.1.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "9.31.0",
+    "eslint-config-next": "16.2.2",
+    "eslint-config-prettier": "^9.1.0",
+    "prettier": "3.4.2",
+    "typescript": "^5"
+  }
+}

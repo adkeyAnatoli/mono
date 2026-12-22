@@ -1,0 +1,30 @@
+{
+  "title": "What makes this casino different?",
+  "content": [
+    {
+      "type": "paragraph",
+      "text": "The land-based casino opens daily from 11am to 5am and occupies part of a lakeside entertainment complex. The online offering covers more than 5,800 games from 72 software providers."
+    },
+    {
+      "type": "table",
+      "headers": ["Main feature", "Format", "What distinguishes it"],
+      "rows": [
+        [
+          "Integrated leisure complex",
+          "Land-based",
+          "Combine casino gaming, dining, shopping, spa treatments and an overnight stay within one building"
+        ],
+        [
+          "Extensive gaming floor",
+          "Land-based",
+          "More than 100 slot machines, over 40 electronic terminals and a dedicated high-stakes area"
+        ],
+        [
+          "Three-part welcome package",
+          "Online",
+          "Up to £250 in deposit bonuses and 100 free spins, with wagering requirements of 5x or 10x"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+.section {
+  margin: 140px 0;
+}
+
+.inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.section ol,
+.section ul {
+  margin-left: 20px;
+}
+
+.block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.tabsCard {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section ul li {
+  list-style-type: disc;
+}
+
+.section ol li {
+  list-style-type: decimal;
+}
+
+.section :global(.text) {
+  color: var(--color-black);
+}
+
+.section :global(.list-label) {
+  color: var(--color-black);
+  font-weight: 700;
+}
+
+.section ul li::marker {
+  color: var(--color-black);
+}
+
+@media (max-width: 768px) {
+  .section {
+    margin: 64px 0;
+  }
+
+  .inner,
+  .block {
+    gap: 24px;
+  }
+}
