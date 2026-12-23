@@ -26,6 +26,7 @@ const CasinoIntroSection = () => {
             className={styles.imageDesktop}
             src="/sectionImg/slot3.webp"
             alt={dataNew.image.alt}
+            title={dataNew.image.alt}
             width={694}
             height={520}
             sizes="(max-width: 768px) 0px, 420px"
@@ -34,6 +35,7 @@ const CasinoIntroSection = () => {
             className={styles.imageMobile}
             src="/sectionImg/slot3-mobile.webp"
             alt={dataNew.image.alt}
+            title={dataNew.image.alt}
             width={404}
             height={303}
             sizes="(max-width: 768px) 280px, 0px"

@@ -89,7 +89,7 @@ const Footer = () => {
         </div>
         <div className={style.bottomBar}>
           <div className={style.logoLink}>
-            <LinkToElement targetId="main">
+            <LinkToElement>
               <span className={style.logoWrap}>
                 <Image
                   src={logo}

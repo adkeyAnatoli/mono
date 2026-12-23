@@ -33,7 +33,7 @@ const Header: React.FC<Props> = ({ isHomePage = false }) => {
         <div className={style.logoBlock}>
           <ClientHamburger />
           {isHomePage ? (
-            <LinkToElement targetId="main">{logo}</LinkToElement>
+            <LinkToElement>{logo}</LinkToElement>
           ) : (
             <Link href="/" style={{ height: `${HEIGHT_LOGO}px` }}>
               {logo}

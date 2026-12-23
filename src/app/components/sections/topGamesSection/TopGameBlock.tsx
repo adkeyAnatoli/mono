@@ -39,7 +39,7 @@ const TopGameBlock: React.FC<Props> = ({ game, link, id }) => {
   }
 
   return (
-    <BlockLink classes={style.gameBlock} link={link} id={id}>
+    <BlockLink classes={style.gameBlock} id={id}>
       {card}
     </BlockLink>
   );

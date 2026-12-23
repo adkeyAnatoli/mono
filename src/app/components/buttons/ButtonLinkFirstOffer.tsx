@@ -19,7 +19,7 @@ const ButtonLinkFirstOffer: React.FC<Props> = ({ text, classes }) => {
   }
 
   return (
-    <OfferLink id={offer.id} link={offer.link} className={classes}>
+    <OfferLink id={offer.id} className={classes}>
       {text}
     </OfferLink>
   );

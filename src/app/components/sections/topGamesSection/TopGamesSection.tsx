@@ -98,7 +98,6 @@ const TopGamesSection: React.FC = () => {
           <Button
             text="All Games"
             id={offer.id}
-            link={offer.link}
             classes={`${style.button} button-primary`}
           />
         ) : null}
