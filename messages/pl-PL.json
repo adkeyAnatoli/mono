@@ -1,0 +1,1766 @@
+{
+  "metaData": {
+    "title": "Brionis Casino – recenzja 2027, bonusy i czas wypłaty",
+    "description": "Ponad 4 200 automatów, pakiet do 2 000 € i 225 darmowych spinów. Sprawdź, ile trwa wypłata w Brionis Casino i kiedy za przelew może zostać naliczona opłata.",
+    "h1": "Brionis Casino – recenzja na 2027 rok"
+  },
+  "welcome_section": {
+    "welcome_offer": "Ekskluzywna oferta powitalna",
+    "button": "Odbierz bonus"
+  },
+  "header_section": {
+    "playNow": "Graj teraz",
+    "main": "Główna",
+    "bonuses": "Bonusy",
+    "games": "Gry",
+    "app": "Aplikacja i mobile",
+    "signup": "Rejestracja",
+    "menu": "Menu",
+    "navLabel": "Główna nawigacja"
+  },
+  "topCasino_section": {
+    "top_casinos": "Najlepsze kasyna",
+    "welcome_bonus": "Bonus powitalny",
+    "claim_bonus": "Odbierz bonus"
+  },
+  "topGames_section": {
+    "top_games": "Najlepsze gry",
+    "play_now": "Graj teraz",
+    "all_games": "Wszystkie gry"
+  },
+  "casinoInfo": {
+    "title": "Kto prowadzi Brionis Casino?",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Brionis Casino oferuje ponad 4 200 automatów, ponad 200 stołów z krupierem na żywo i przeszło 20 gier typu crash. W katalogu można wybrać konkretne studio i bez wpłaty porównać automaty w wersji demo, na przykład Joker Stoker i Book of Ra Deluxe. Dla kont w euro pakiet powitalny zaczyna się od wpłaty 10 €. Łącznie na trzech pierwszych wpłatach można otrzymać do 2 000 € bonusu i 225 darmowych spinów. Stali gracze mają do dyspozycji siedem poziomów lojalnościowych. Słabszym punktem są wypłaty. Nawet przy kwocie poniżej 300 € kasyno przewiduje do trzech dni roboczych na obsługę zlecenia."
+      },
+      {
+        "type": "table",
+        "headers": ["Dane", "Informacje podane przez kasyno"],
+        "rows": [
+          ["Operator", "Limitex LTD, numer rejestracyjny 000047450"],
+          [
+            "Siedziba operatora",
+            "Sea Urchin Street, San Pedro Town, Ambergris Caye, Belize"
+          ],
+          [
+            "Licencja hazardowa",
+            "Tobique Gaming Commission, nr 0000089, podany termin ważności do 24 lipca 2027 r."
+          ],
+          [
+            "Agent płatniczy",
+            "Leemio LTD, Cypr, numer rejestracyjny HE 472251"
+          ],
+          [
+            "Siedziba agenta płatniczego",
+            "Archiepiskopou Makariou III 84, Office 1, 6017 Larnaka, Cypr"
+          ],
+          [
+            "Minimalny wiek",
+            "18 lat, z uwzględnieniem zasad obowiązujących w miejscu pobytu"
+          ]
+        ]
+      }
+    ]
+  },
+  "gamesDemo": {
+    "title": "Gry na pieniądze i wersje demonstracyjne",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Katalog dzieli się na cztery kategorie. Przy wyborze ruletki czy blackjacka znaczenie ma przede wszystkim rodzaj stołu. Przy stole na żywo tempo narzuca krupier. W wersji komputerowej gracz sam rozpoczyna kolejne rozdanie lub obrót koła."
+      },
+      {
+        "type": "table",
+        "headers": ["Kategoria", "Przykładowe gry"],
+        "rows": [
+          ["Automaty", "Book of Ra Deluxe, Joker Stoker, Wild West Gold"],
+          [
+            "Kasyno na żywo",
+            "Blackjack z krupierem, Mega Roulette, Sweet Bonanza CandyLand"
+          ],
+          ["Gry stołowe", "European Roulette, Sic Bo, Oasis Poker"],
+          ["Gry błyskawiczne", "Spaceman, Plinko Blast, Penalty Shoot-out"]
+        ]
+      }
+    ],
+    "tables": []
+  },
+  "welcomeBonus": {
+    "title": "Bonus powitalny i program lojalnościowy",
+    "content": [
+      {
+        "type": "table",
+        "headers": ["Wpłata w euro", "Bonus od wpłaty", "Darmowe spiny"],
+        "rows": [
+          ["Pierwsza", "Do 100%, maks. 500 €", "Do 100"],
+          ["Druga", "75% lub 125%, maks. 500 €", "25 lub 50"],
+          ["Trzecia", "Do 120%, maks. 1 000 €", "Do 75"]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Liczba spinów zależy od progu wpłaty. Przy drugiej wpłacie 15 € daje 25 spinów, a 30 € – 50 spinów. Każdy z trzech etapów ma własny termin 120 godzin i wymóg obrotu 30× na warunkach danej oferty."
+      },
+      {
+        "type": "paragraph",
+        "text": "Po wykorzystaniu pakietu powitalnego dostępne są również inne nagrody."
+      },
+      {
+        "type": "list-dotted",
+        "items": [
+          "Program lojalnościowy obejmuje siedem poziomów, od Beginner do Sovereign. Na najwyższym poziomie cashback sięga 10% strat netto uwzględnianych w promocji.",
+          "W ramach Savings kasyno dwa razy w tygodniu nalicza bonus na podstawie wcześniejszej gry. Jego wysokość sięga 5% kwalifikujących się strat netto.",
+          "Turnieje z rankingiem, loterie biletowe i koło nagród Wheel of Fortune mają odrębne zasady udziału i własne pule nagród."
+        ]
+      }
+    ],
+    "sections": []
+  },
+  "deposits": {
+    "title": "Wpłaty, metody płatności i prowizje",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Minimalna wpłata wynosi 10 €. Dostępne metody zależą od kraju i waluty konta. Brionis wymienia m.in. euro i złote. Jeśli transakcja wymaga przewalutowania, przed jej zatwierdzeniem sprawdź kwotę widoczną w kasie."
+      },
+      {
+        "type": "list-dotted",
+        "items": [
+          "Karty płatnicze. Wśród dostępnych marek są Visa i Mastercard. Wpłatę kartą Mastercard kasyno opisuje jako natychmiastową. Ewentualna prowizja zależy od wystawcy karty.",
+          "Portfele elektroniczne. Brionis wymienia Skrill, Neteller, MiFinity i Papara.",
+          "Bony i płatności lokalne. W wykazie znajdują się Neosurf, Paysafecash i Multibanco.",
+          "Kryptowaluty i przelewy. Kasyno wymienia Tether (USDT). Przy wypłacie przelewem opłatę może pobrać bank odbiorcy."
+        ]
+      }
+    ],
+    "sections": []
+  },
+  "withdrawals": {
+    "title": "Ile trwa wypłata i jakie obowiązują limity?",
+    "content": [
+      {
+        "type": "table",
+        "headers": ["Kwota wypłaty", "Deklarowany czas obsługi"],
+        "rows": [
+          ["Do 299 €", "Do 3 dni roboczych"],
+          ["300–1 499 €", "Do 5 dni roboczych"],
+          ["1 500–6 499 €", "Do 14 dni roboczych"],
+          ["6 500–15 000 €", "Do 21 dni roboczych"]
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Terminy zależą od zakończenia weryfikacji. Kasyno nie wlicza weekendów ani świąt. Zlecenie może mieć status oczekującego do 48 godzin, a przy kwocie od 5 000 € dodatkowa kontrola może potrwać do siedmiu dni roboczych. Wypłata 500 € mieści się w przedziale do pięciu dni roboczych, nawet jeśli wcześniej zniknie status oczekiwania."
+      },
+      {
+        "type": "list-dotted",
+        "items": [
+          "Standardowe limity wynoszą 5 000 € tygodniowo i 15 000 € miesięcznie. Okresy liczy się od ostatniej wypłaty. Większą kwotę kasyno może przekazać w częściach.",
+          "Do wypłaty potrzebne jest otwarte, zweryfikowane konto. Środki zwykle wracają tą samą zweryfikowaną metodą, którą dokonano wpłaty, o ile umożliwia ona odbiór pieniędzy.",
+          "Minimalny obrót każdą wpłatą wynosi 2×. Po wpłacie 50 € oznacza to 100 € w zakładach zaliczanych do obrotu. Poniżej obrotu 5× regulamin przewiduje możliwość naliczenia opłaty, a przy wypłacie przed spełnieniem wymogu podaje prowizję 10%. Na poziomach Beginner i Rising wypłata jest dostępna dopiero po wykonaniu wymaganego obrotu.",
+          "Przy kilku wypłatach w ciągu 30 dni kasyno może pobrać co najmniej 3% kwoty wypłaty. Przed wysłaniem kolejnego zlecenia sprawdź, jaka opłata ma do niego zastosowanie."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Polityka płatności określa też dwa limity wygranych. Z darmowych spinów można wypłacić maksymalnie 200 €. Limit wygranej z kuponu, obejmujący również powtarzane kupony, wynosi 25 000 €."
+      }
+    ],
+    "sections": []
+  },
+  "mobile": {
+    "title": "Gra na telefonie, obsługa i ustawienia konta",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Na komputerze, w przeglądarce telefonu i w aplikacji na iOS lub Androida korzystasz z tego samego salda i aktywnych bonusów. Brionis deklaruje, że gry przechodzą niezależne testy, a dane konta i transakcji są szyfrowane."
+      },
+      {
+        "type": "list-dotted",
+        "items": [
+          "Pomoc w sprawach konta jest dostępna przez całą dobę na wielojęzycznym czacie oraz pod adresem support@brionis.casino.",
+          "Formalną reklamację można wysłać na complaints@brionis.casino. W zgłoszeniu warto wskazać konkretną transakcję lub rundę gry.",
+          "Ustawienia wydatków pozwalają ograniczyć tygodniowe wpłaty, wysokość stawek przy stołach i wpisowe do turniejów.",
+          "Krótka przerwa może trwać 12 godzin, 24 godziny, trzy lub siedem dni. Samowykluczenie obejmuje okres od 15 dni do trzech lat."
+        ]
+      }
+    ]
+  },
+  "verdict": {
+    "title": "Ocena Brionis Casino",
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Najlepiej wypada katalog automatów. Wersje demo ułatwiają porównanie kilku odmian tej samej gry, a w ofercie powitalnej od razu widać, na który tytuł przyznawane są spiny. Przy ocenie Brionis Casino opinie o szybkości wypłat warto zestawić z kwotą zlecenia. Dla 2 000 € kasyno podaje do 14 dni roboczych. Wymóg obrotu obejmuje również wpłaty dokonane bez bonusu."
+      }
+    ],
+    "sections": [],
+    "reviews": []
+  },
+  "faqSection": {
+    "title": "Pytania o Brionis Casino",
+    "expand": "Rozwiń",
+    "collapse": "Zwiń",
+    "faqList": [
+      {
+        "title": "Czy oprócz kasyna Brionis oferuje zakłady sportowe?",
+        "text": "Tak. W sekcji Sport dostępne są zakłady pojedyncze, akumulowane i systemowe. Zakład pojedynczy obejmuje jeden typ. Kupon akumulowany łączy kilka zdarzeń i do wypłaty wymaga trafienia ich wszystkich. System dzieli typy na mniejsze kombinacje, więc część z nich może wygrać mimo nietrafionego wyniku."
+      },
+      {
+        "title": "Gdzie można sprawdzić ostatnie wygrane?",
+        "text": "W sekcji Hall of Fame przy wygranej widać tytuł gry i częściowo ukryty pseudonim gracza. Można więc ustalić, w której grze padła wygrana, np. w Book of Ra albo Joker Stoker. Zestawienie pokazuje wybrane wygrane i nie uwzględnia sumy stawek gracza."
+      },
+      {
+        "title": "Które zakłady wchodzą do obrotu 5× przy ustalaniu opłaty za wypłatę?",
+        "text": "Brionis wyłącza zakłady sportowe po kursie dziesiętnym poniżej 1,50 oraz zakłady kasynowe uznane za pozbawione ryzyka lub obarczone minimalnym ryzykiem. Zakład sportowy za 20 € po kursie 1,40 zwiększy ten obrót o 0 €."
+      },
+      {
+        "title": "Czy z salda nieużywanego konta może zostać pobrana opłata?",
+        "text": "Tak. Po sześciu kolejnych miesiącach bez transakcji zainicjowanej przez gracza Brionis może uznać konto za nieaktywne. Regulamin wymaga pisemnego uprzedzenia z co najmniej 14-dniowym wyprzedzeniem. Maksymalna opłata wynosi 5 € miesięcznie lub równowartość w walucie konta."
+      },
+      {
+        "title": "Co stanie się z moim miejscem w turnieju, jeśli włączę przerwę w grze?",
+        "text": "Brionis automatycznie wycofa zgłoszenie do turnieju rozpoczynającego się w czasie przerwy. Na ten okres blokuje też wpłaty i wstrzymuje wysyłkę newsletterów oraz wiadomości marketingowych. Jeśli masz otwarty stół, zamknij go, aby przerwa mogła się rozpocząć."
+      },
+      {
+        "title": "Ile trwa rozpatrzenie reklamacji i czy można odwołać się od decyzji?",
+        "text": "Brionis deklaruje pierwszą odpowiedź w ciągu 48 godzin i decyzję w ciągu 10 dni roboczych. W wyjątkowej sprawie może wydłużyć postępowanie o kolejne 10 dni roboczych, informując o tym przed upływem pierwotnego terminu. Jeśli nie zgadzasz się z decyzją, procedura reklamacyjna przewiduje bezpłatne niezależne rozpatrzenie sporu pod adresem disputes@egis-adr.com."
+      }
+    ]
+  },
+  "footer": {
+    "title": "Brionis Casino",
+    "bonus": "Bonusy",
+    "games": "Gry",
+    "app": "Aplikacja",
+    "login": "Rejestracja",
+    "faq": "FAQ",
+    "responsible": "Odpowiedzialna gra",
+    "terms": "Regulamin",
+    "privacy": "Prywatność"
+  },
+  "LanguageSelect": {
+    "polish": "PL",
+    "english": "EN",
+    "german": "DE"
+  },
+  "notFoundPage": {
+    "textOne": "Strona, której szukasz, nie istnieje.",
+    "textTwo": "Adres mógł zostać wpisany błędnie albo strona została przeniesiona.",
+    "back": "Strona główna"
+  },
+  "bonusPage": {
+    "title": "Bonusy i kody promocyjne w Brionis Casino",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Ile wynosi bonus od każdej wpłaty?",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Pakiet powitalny w euro obejmuje trzy pierwsze wpłaty. Łącznie można otrzymać do 2 000 € środków bonusowych i 225 darmowych spinów. Największą różnicę przy wyborze wariantu widać przy drugiej wpłacie. Wpłata 15 € daje 25 spinów w Fruit Million, a 30 € – 50 spinów w tej samej grze. W obu przypadkach kwotowy limit bonusu wynosi 500 €."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Etap",
+              "Wymagana wpłata",
+              "Bonus od wpłaty",
+              "Darmowe spiny"
+            ],
+            "rows": [
+              [
+                "Pierwsza wpłata",
+                "Od 10 €",
+                "Do 100%, maks. 500 €",
+                "Do 100 na automat wskazany w ofercie"
+              ],
+              [
+                "Druga wpłata, niższy próg",
+                "15 €",
+                "75%, maks. 500 €",
+                "25 w Fruit Million"
+              ],
+              [
+                "Druga wpłata, wyższy próg",
+                "30 €",
+                "125%, maks. 500 €",
+                "50 w Fruit Million"
+              ],
+              [
+                "Trzecia wpłata",
+                "Od 20 €",
+                "Do 120%, maks. 1 000 €",
+                "Do 75 w Elvis Frog TRUEWAYS"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Progi pierwszej wpłaty zaczynają się od 10 i 15 €, a trzeciej od 20 i 40 €. Przy pierwszej wpłacie pojawiały się m.in. Joker Stoker i Hot Chilli Bells. Wiążący jest tytuł wskazany na karcie oferty. W wersji z Joker Stoker spiny trafiają na konto po 50 dziennie. Przy drugiej wpłacie wybierasz jeden wariant. Wpłata 15 € z bonusem 75% daje 11,25 € bonusu, a 30 € z bonusem 125% – 37,50 €."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Pakiet włącza się przy rejestracji. Jeśli go wyłączysz, aktywuj go ponownie w sekcji promocji przed wpłatą, do której ma zostać naliczony bonus.",
+              "Na odebranie pierwszego bonusu masz 10 dni od rejestracji. Wpłata poniżej progu danego etapu może pozbawić Cię także pozostałej części pakietu.",
+              "Każdy etap ma wymóg obrotu 30× i termin 120 godzin na jego spełnienie. Warunki pakietu obejmują obrotem wygrane z bonusów od wpłat i darmowych spinów.",
+              "Limit wypłaty w pakiecie powitalnym to pięciokrotność bonusu. Niezależnie od tego polityka płatności podaje górną granicę 200 € dla wypłat z darmowych spinów."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Czy w Brionis Casino kod promocyjny bez depozytu jest potrzebny do odbioru Savings?",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Savings to jedna z ofert określanych po angielsku jako „Brionis Casino no deposit bonus”. Do jej odbioru nie trzeba dokonywać kolejnej wpłaty. O tym, ile środków zostanie naliczonych, decyduje wcześniejsza gra. Jeśli na karcie oferty nie podano kodu, nie trzeba go szukać. Brionis nalicza go dwa razy w tygodniu, do 5% strat netto uznanych w promocji. Jeśli do rozliczenia wejdzie 80 € strat, przy stawce 5% bonus wyniesie 4 €. Rzeczywistą kwotę wyznaczają warunki oferty i stawka przypisana do konta."
+          },
+          {
+            "type": "paragraph",
+            "text": "W aplikacji działa również Stash, w którym bonus nalicza się od kwalifikujących się zakładów z salda gotówkowego. Osobna oferta za instalację aplikacji jest przeznaczona dla osób, które przynajmniej raz zasiliły konto."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeśli konkretna oferta nie podaje innej wartości, ogólne zasady dla bonusów bez depozytu przewidują obrót 50×. Dla bonusu 4 € oznacza to 200 € w kwalifikujących się zakładach. Liczą się rozliczone zakłady. Użycie funkcji podwajania wygranej w automacie nie zwiększa obrotu."
+          }
+        ]
+      },
+      {
+        "heading": "Poziomy lojalnościowe, bonusy od kolejnych wpłat i limity stawek",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Awans zmienia wysokość bonusu od kolejnej wpłaty oraz maksymalną stawkę podczas realizacji wymogu obrotu. Poniższe wartości dotyczą odrębnej oferty lojalnościowej, z której korzysta się poza trzema etapami pakietu powitalnego."
+          },
+          {
+            "type": "table",
+            "headers": [
+              "Poziom",
+              "Wymagane punkty",
+              "Bonus od wpłaty",
+              "Maks. stawka podczas obrotu"
+            ],
+            "rows": [
+              ["Beginner", "0", "30%", "3 €"],
+              ["Rising", "100", "40%", "3 €"],
+              ["Insider", "500", "50%", "4 €"],
+              ["Opulent", "2 500", "60%", "6 €"],
+              ["Noble", "12 500", "70%", "8 €"],
+              ["Iconic", "25 000", "80%", "30 €"],
+              ["Sovereign", "50 000", "90%", "30 €"]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Na poziomie Sovereign cashback sięga 10% kwalifikujących się strat netto. Na wszystkich siedmiu poziomach domyślny mnożnik transferu dla darmowych spinów i środków bonusowych wynosi 5×. Określa on maksymalną kwotę przenoszoną na saldo. Wymóg obrotu wskazuje z kolei, za ile trzeba postawić zakłady uznawane przez daną promocję."
+          },
+          {
+            "type": "paragraph",
+            "text": "Poza programem lojalnościowym Brionis oferuje także inne nagrody."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Wheel of Fortune. Na kole można zdobyć punkty, nagrody pieniężne i mnożniki.",
+              "Loot Boxes. Skrzynki zawierają losowe nagrody. Zasady każdej z nich opisują, jak działa mechanizm ochrony przed długą serią niekorzystnych wyników.",
+              "Turnieje i loterie. W turniejach decyduje miejsce w rankingu, a w loteriach – wynik losowania biletów.",
+              "Highroller. Przy odpowiednio wysokiej wpłacie oferta przewiduje bonus 100% i 50 spinów. Minimalną kwotę dla swojej waluty znajdziesz na karcie promocji."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Co oznacza „Brionis Casino promo code” i gdzie wpisać kod?",
+        "content": [
+          {
+            "type": "list-number",
+            "items": [
+              "Otwórz sekcję promocji i wybierz ofertę widoczną na swoim koncie. Standardowy pakiet powitalny włącza się automatycznie.",
+              "W Brionis Casino kody wpisuje się zgodnie z instrukcją konkretnej promocji. Służy do tego opcja „Enter Promo Code” w sekcji promocji albo pole w kasie.",
+              "Przed wpłatą sprawdź, czy promocja jest aktywna, od jakiej kwoty obowiązuje, które gry obejmuje i kiedy wygasa.",
+              "Jeśli bonus się nie pojawi, podaj obsłudze nazwę promocji, kwotę i godzinę wpłaty. Te dane pozwolą odnaleźć transakcję."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pytania o bonusy i kody promocyjne",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Co stanie się z niewykorzystanym bonusem, gdy wypłacę własne środki?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wypłacić można środki z salda gotówkowego. Zgodnie z ogólnymi warunkami po wypłacie przepadają środki pozostałe na saldzie bonusowym. Wcześniej trzeba również anulować otwarte zakłady. Przed zleceniem wypłaty sprawdź oba salda."
+          },
+          {
+            "type": "heading",
+            "text": "Czy blackjack na żywo i gry crash zaliczają się do obrotu bonusem?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Według ogólnych zasad ich udział w obrocie wynosi 0%. Zakład za 10 € w blackjacku na żywo nie zmniejszy więc kwoty pozostałej do rozegrania. Wykaz uwzględnianych gier znajdziesz w warunkach swojej promocji."
+          },
+          {
+            "type": "heading",
+            "text": "Jak policzyć obrót przy bonusie od wpłaty na standardowych warunkach?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przy wpłacie 20 € i bonusie 20 € standardowy przelicznik 35× dla bonusu daje 700 € obrotu. Do tego dochodzi 40 € obrotu wpłatą przy mnożniku 2×. Razem to 740 € w kwalifikujących się zakładach. Obliczenie dotyczy ofert z tymi konkretnymi mnożnikami."
+          },
+          {
+            "type": "heading",
+            "text": "Kiedy włączyć cotygodniowy bonus lojalnościowy od wpłaty?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przed wpłatą, od której ma zostać naliczony. Bonus można odebrać raz w tygodniu. Automat objęty promocją może się zmieniać, a wartość pojedynczego darmowego spinu określają warunki danej edycji."
+          },
+          {
+            "type": "heading",
+            "text": "Czy punkty lojalnościowe mają tę samą wartość na każdym poziomie?"
+          },
+          {
+            "type": "paragraph",
+            "text": "W tabeli dla euro 1 € odpowiada 600 punktom na poziomie Beginner i 150 punktom na poziomie Sovereign. Za 1 200 punktów otrzymasz więc odpowiednio 2 € lub 8 €. Dla innej waluty obowiązuje przelicznik przypisany do konta."
+          },
+          {
+            "type": "heading",
+            "text": "Jak długo działa podwojenie lub potrojenie punktów?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Na poziomie Rising podwójne punkty naliczają się przez 30 minut, na Insider przez dwie godziny, a na Iconic potrójne punkty przez godzinę. Mnożnik obejmuje punkty zdobyte w tym czasie."
+          },
+          {
+            "type": "heading",
+            "text": "Czy nagroda z turnieju lub loterii wymaga dodatkowego obrotu?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Brionis zalicza te wygrane do nagród bez dodatkowego wymogu obrotu. Przy wypłacie nadal obowiązują zasady weryfikacji i limity kwotowe konta."
+          },
+          {
+            "type": "heading",
+            "text": "Na co oprócz wymiany na pieniądze można przeznaczyć punkty?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Za punkty można otworzyć skrzynkę Loot Box. Przed otwarciem widać listę możliwych nagród, m.in. darmowe spiny i mnożniki punktów. Wartość wylosowanej nagrody może przewyższyć kwotę, którą dałaby bezpośrednia wymiana punktów."
+          },
+          {
+            "type": "heading",
+            "text": "Jaką nagrodę przewidziano za osiągnięcie Star Seeker?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Za ukończenie zestawu pięciu wskazanych osiągnięć Brionis przyznaje 100 punktów i dwa obroty kołem Wheel of Fortune. W zestawie są m.in. Mobile Lobby i First Credit. Pełną listę zadań widać w sekcji Achievements."
+          }
+        ]
+      }
+    ]
+  },
+  "bonusPageMeta": {
+    "title": "Brionis Casino – kod promocyjny, bonus do 2 000 € i 225 spinów",
+    "description": "W Brionis Casino kod promocyjny jest potrzebny tylko przy wybranych ofertach. Porównaj bonusy od trzech wpłat, zasady Savings i limity stawek."
+  },
+  "gamesPage": {
+    "title": "Gry w Brionis Casino – od automatów demo po stoły na żywo",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Automaty według producenta",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Jeśli szukasz konkretnej wersji automatu, najłatwiej zacząć od nazwy producenta. W katalogu Novomatic gry Book of Ra, Book of Ra Deluxe i Book of Ra Deluxe 6 mają osobne pozycje. Jeśli ważniejszy jest dla Ciebie przebieg rundy, wybierz jedną z czterech kategorii: automaty, kasyno na żywo, komputerowe gry stołowe lub gry błyskawiczne."
+          },
+          {
+            "type": "table",
+            "headers": ["Studio", "Przykładowe automaty w katalogu Brionis"],
+            "rows": [
+              [
+                "3 Oaks",
+                "Supreme Diamond XXL, Space Coins, Lucky Penny 3 Pots Super Wheel"
+              ],
+              ["Endorphina", "Joker Stoker, Crown Coins, Hell Hot 100"],
+              [
+                "Evoplay",
+                "Crimson Crown, Fruit Fusion: Three Pots, Piggyfest Bonanza"
+              ],
+              [
+                "Novomatic",
+                "Book of Ra Deluxe, Sizzling Hot Deluxe, Dolphin’s Pearl Deluxe"
+              ],
+              [
+                "Playson",
+                "Coin Strike Hold and Win, Royal Joker: Hold and Win, Thunder Coins XXL: Hold and Win"
+              ],
+              [
+                "Amigo Gaming",
+                "Blazing Crown Deluxe, 3 Tiki Kingdom, Black Flag Fortune"
+              ],
+              [
+                "Amusnet",
+                "20 Burning Hot Buy Bonus, 5 Burning Heart, Egypt Sky EQ"
+              ],
+              [
+                "Fugaso",
+                "3 Thunder Bolts, Inferno 777 Re-spins, Striking Diamond Link"
+              ],
+              ["GameBeat", "3 Piggy Robbers, Buffalo Gold Canyon, Totem de Oro"]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Wśród pozostałych studiów są NetEnt, Hacksaw, Yggdrasil, BGaming, Quickspin, RedTiger, Big Time Gaming, AvatarUX i Spinomenal. Dostępność producentów oraz poszczególnych tytułów zależy od kraju."
+          },
+          {
+            "type": "paragraph",
+            "text": "Przy przeglądaniu automatów warto rozpoznać trzy oznaczenia."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "View Provider otwiera katalog jednego studia. W kolekcji Endorphina można w ten sposób znaleźć obok siebie Hell Hot 20, Hell Hot 40, Hell Hot 100 i Hell Hot 1000.",
+              "Bonus Buy oznacza grę, w której można zapłacić za bezpośrednie przejście do rundy bonusowej. Cena jest widoczna przed zakupem. Przykładem jest 20 Burning Hot Buy Bonus studia Amusnet.",
+              "Demo uruchamia obsługiwaną grę z wirtualnym saldem. W tabeli wypłat możesz sprawdzić stawkę, wygrywające układy i zasady rund dodatkowych przed podjęciem decyzji o grze na pieniądze."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Kasyno na żywo a komputerowe gry stołowe",
+        "content": [
+          {
+            "type": "table",
+            "headers": ["Gra", "Kategoria", "Przebieg rundy"],
+            "rows": [
+              [
+                "Blackjack lub bakarat z krupierem",
+                "Kasyno na żywo",
+                "Krupier rozdaje karty podczas transmisji. Czas na zakłady upływa przed rozdaniem."
+              ],
+              [
+                "Mega Roulette",
+                "Kasyno na żywo",
+                "Typujesz wynik rzeczywistego obrotu koła w wyznaczonym czasie."
+              ],
+              [
+                "Sweet Bonanza CandyLand",
+                "Kasyno na żywo",
+                "Prowadzący obsługuje koło z nagrodami i rundami bonusowymi."
+              ],
+              [
+                "European Roulette lub Sic Bo",
+                "Gry stołowe",
+                "Program losuje wynik obrotu koła lub rzutu kośćmi. Samodzielnie rozpoczynasz kolejną rundę."
+              ],
+              [
+                "Oasis Poker lub Red Dog",
+                "Gry stołowe",
+                "O wygranej decyduje układ lub wartość kart zgodnie z tabelą wypłat danej gry."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Przy stole na żywo wszyscy uczestnicy śledzą to samo rozdanie lub obrót koła. W wersji komputerowej można zatrzymać się między rundami albo poćwiczyć na wirtualnych środkach. Minimalną stawkę sprawdzaj przy wybranym stole. Dwie odmiany ruletki mogą mieć różne limity."
+          }
+        ]
+      },
+      {
+        "heading": "Gry typu crash, Plinko i zdrapki",
+        "content": [
+          {
+            "type": "list-dotted",
+            "items": [
+              "W Spaceman i Adrenaline Rush mnożnik zmienia się w trakcie rundy. Jeśli runda zakończy się przed odebraniem wygranej, postawiona kwota przepada.",
+              "W Plinko Blast wynik zależy od pola, na którym wyląduje wypuszczona kulka. Wartości poszczególnych pól podaje tabela wypłat.",
+              "Scratch Match polega na odsłanianiu zakrytych pól. W tej samej kategorii krótkich gier znajdują się też Penalty Shoot-out i Book of Keno."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Jak uruchomić grę w trybie demo?",
+        "content": [
+          {
+            "type": "list-number",
+            "items": [
+              "Wyszukaj dokładny tytuł lub przejdź do katalogu jego producenta.",
+              "Wybierz „Demo” na kafelku gry, która obsługuje ten tryb. Po uruchomieniu otwórz jej zasady.",
+              "Korzystając z wirtualnego salda, sprawdź stawkę za rundę, ewentualny koszt funkcji dodatkowych i tabelę wypłat."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Wygranych z wersji demo nie można wypłacić. Gra na pieniądze wymaga konta spełniającego warunki dostępu. Jeśli masz aktywny bonus, sprawdź dokładną nazwę gry. Spiny przyznane w Joker Stoker nie przechodzą na inne automaty Endorphiny z tego samego katalogu."
+          }
+        ]
+      },
+      {
+        "heading": "Pytania o zasady gier",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Co uruchamia rozszerzający się symbol w Book of Ra Deluxe?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Co najmniej trzy symbole księgi przyznają 10 darmowych gier. Na początku tej rundy automat losuje specjalny symbol, który może zająć wszystkie trzy pozycje na bębnie. W trakcie rundy można też zdobyć kolejne darmowe gry."
+          },
+          {
+            "type": "heading",
+            "text": "Skąd w Elvis Frog TRUEWAYS bierze się 262 144 sposobów na wygraną?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Na każdym z sześciu bębnów może pojawić się od dwóch do ośmiu symboli. Gdy na wszystkich widać po osiem, iloczyn 8 × 8 × 8 × 8 × 8 × 8 daje 262 144 możliwe układy. Przy niższych bębnach liczba układów w danym spinie maleje."
+          },
+          {
+            "type": "heading",
+            "text": "Czy mnożnik w Mega Roulette zwiększa wygraną za obstawienie koloru?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nie. Mnożniki od 50× do 500× dotyczą zakładów na pojedynczy numer. W każdym obrocie gra wybiera od jednego do pięciu takich numerów. Zakład na czerwone rozlicza się według zwykłej stawki za kolor, nawet gdy na wygrywającym czerwonym numerze pojawi się mnożnik."
+          },
+          {
+            "type": "heading",
+            "text": "Czym różnią się Candy Drop i Sweet Spins w grze CandyLand?"
+          },
+          {
+            "type": "paragraph",
+            "text": "W Candy Drop wybierasz jedną z trzech kulek i obserwujesz jej drogę po wirtualnej planszy Plinko. Sweet Spins przenosi grę na bębny Sweet Bonanza, gdzie otrzymujesz 10 darmowych spinów. Trzecia funkcja, Bubble Surprise, może przyznać mnożnik albo uruchomić jedną z tych dwóch rund."
+          },
+          {
+            "type": "heading",
+            "text": "Jak działa przycisk odbioru 50% w Spaceman?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przycisk rozlicza połowę stawki po aktualnym mnożniku. Druga połowa pozostaje w grze. Przy stawce 2 € i odbiorze połowy przy mnożniku 2× otrzymasz 2 € za pierwszy postawiony 1 €. Pozostałe 1 € możesz stracić, jeśli runda się zakończy."
+          },
+          {
+            "type": "heading",
+            "text": "Dlaczego suma dziewięciu oczek w Sic Bo może oznaczać przegraną zakładu Small?"
+          },
+          {
+            "type": "paragraph",
+            "text": "W standardowym Sic Bo zakład Small obejmuje sumy od 4 do 10, z wyłączeniem trzech jednakowych wyników. Rzut 2, 3 i 4 daje wygraną. Przy 3, 3 i 3 suma również wynosi dziewięć, ale trzy jednakowe kości oznaczają przegraną tego zakładu."
+          },
+          {
+            "type": "heading",
+            "text": "Czy RTP 96% oznacza zwrot 96 € po rozegraniu 100 €?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nie. RTP to teoretyczny odsetek sumy stawek wracający do graczy w bardzo dużej liczbie rozgrywek. Wynik jednej sesji może być znacznie wyższy lub niższy. Na podstawie RTP nie można też ustalić, kiedy wypadnie kolejny wygrywający spin."
+          }
+        ]
+      }
+    ]
+  },
+  "gamesPageMeta": {
+    "title": "Gry w Brionis Casino – automaty demo, stoły na żywo i crash",
+    "description": "Znajdź gry Brionis Casino według studia lub rodzaju rozgrywki. Porównaj wersje Book of Ra, poznaj zasady Mega Roulette i sprawdź, jak działa demo."
+  },
+  "appPage": {
+    "title": "Aplikacja Brionis Casino na Androida i iPhone’a",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Aplikacja czy przeglądarka mobilna?",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "W aplikacji korzystasz z tego samego konta, salda i aktywnych bonusów co na komputerze. Powodem, by wybrać ją zamiast przeglądarki, są przede wszystkim promocje mobilne. Stash nalicza nagrody za grę własnymi środkami, a oferta za instalację jest dostępna dla kont z co najmniej jedną wcześniejszą wpłatą. Do otwarcia kasy lub wypróbowania automatu w trybie demo wystarczy przeglądarka telefonu."
+          },
+          {
+            "type": "table",
+            "headers": ["Wersja", "Jak ją otworzyć", "Sposób dostępu"],
+            "rows": [
+              [
+                "Android",
+                "Wybierz „Android App” na stronie mobilnej Brionis",
+                "Kasyno udostępnia plik do pobrania i instrukcję instalacji."
+              ],
+              [
+                "iPhone",
+                "Na tej samej stronie wybierz „iOS App”",
+                "Opcja dla iPhone’a prowadzi do sposobu instalacji dostępnego w Twoim regionie."
+              ],
+              [
+                "Przeglądarka",
+                "Otwórz brionis.casino w przeglądarce telefonu",
+                "Możesz korzystać z katalogu gier, kasy i konta bez instalacji."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Jak zalogować się w aplikacji na dotychczasowe konto?",
+        "content": [
+          {
+            "type": "list-number",
+            "items": [
+              "Otwórz na telefonie oficjalną stronę mobilną Brionis i wybierz swój system operacyjny.",
+              "Na Androidzie otwórz pobrany plik i wykonaj kroki instalacji. Na iPhonie skorzystaj z opcji wyświetlonej po wybraniu wersji iOS.",
+              "Uruchom aplikację, wybierz „Log In” i wpisz adres e-mail oraz hasło do dotychczasowego konta.",
+              "Sprawdź saldo, a następnie otwórz sekcję promocji. Na zgodnych urządzeniach Brionis oferuje również logowanie odciskiem palca lub przez rozpoznawanie twarzy."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Bonusy mobilne i darmowe spiny",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Czy w Brionis Casino kod bez depozytu wystarczy, by otrzymać spiny za instalację? W tej promocji liczy się wcześniejsza wpłata na konto. Inne zasady obowiązują w Stash, gdzie podstawą są rozegrane zakłady, i w ofertach dziennych, które wymagają nowej wpłaty."
+          },
+          {
+            "type": "table",
+            "headers": ["Nagroda", "Warunek", "Co otrzymujesz"],
+            "rows": [
+              [
+                "Spiny za instalację",
+                "Zainstalowanie aplikacji na koncie z co najmniej jedną wcześniejszą wpłatą",
+                "Darmowe spiny zgodnie z warunkami promocji"
+              ],
+              [
+                "Stash",
+                "Kwalifikujące się zakłady z salda gotówkowego",
+                "Bonus naliczony od gry, bez konieczności dokonywania kolejnej wpłaty"
+              ],
+              [
+                "Codzienna oferta mobilna",
+                "Wpłata spełniająca warunki oferty na dany dzień",
+                "Procent od wpłaty, a w wybrane dni także spiny"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Harmonogram podaje maksymalny bonus na każdy dzień. Kwota nagrody zależy od wysokości wpłaty. Dostępność oferty sprawdzisz po zalogowaniu."
+          },
+          {
+            "type": "table",
+            "headers": ["Dzień", "Maks. bonus od wpłaty", "Darmowe spiny"],
+            "rows": [
+              ["Poniedziałek", "70%", "70"],
+              ["Wtorek", "90%", "—"],
+              ["Środa", "75%", "80"],
+              ["Czwartek", "95%", "—"],
+              ["Piątek", "86%", "60"],
+              ["Sobota", "99%", "—"],
+              ["Niedziela", "90%", "44"]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "W środę oferta łączy bonus od wpłaty ze spinami, a w czwartek daje wyższy procent bez spinów. Każda stawka dotyczy wyłącznie wpłaty spełniającej warunki danego dnia."
+          }
+        ]
+      },
+      {
+        "heading": "Gry, płatności i pomoc na telefonie",
+        "content": [
+          {
+            "type": "list-dotted",
+            "items": [
+              "Mobilny katalog obejmuje automaty, kasyno na żywo, komputerowe gry stołowe i gry błyskawiczne. Jeśli na kafelku widzisz „Demo”, możesz wypróbować sterowanie na wirtualne środki.",
+              "Kasa pokazuje metody płatności dostępne dla Twojego konta i kraju. Przy wypłacie z aplikacji obowiązują te same zasady weryfikacji i terminy zależne od kwoty co na komputerze.",
+              "Bonus aktywowany na komputerze pozostaje na koncie po przejściu na telefon. Zmiana urządzenia nie przedłuża terminu jego wykorzystania.",
+              "Tygodniowy limit wpłat i ustawiona przerwa działają na wszystkich urządzeniach. Zamknięcie aplikacji kończy wizytę, ale samo nie uruchamia blokady gry.",
+              "W sprawach technicznych skorzystaj z całodobowego czatu lub napisz na support@brionis.casino. Przy problemie z instalacją podaj model telefonu, wersję systemu i treść komunikatu błędu."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Aplikacja przyda się głównie osobom korzystającym z ofert mobilnych lub logowania biometrycznego. Jeśli chcesz jedynie sprawdzić saldo, przeczytać zasady gry albo sprawdzić status wypłaty, możesz zrobić to w przeglądarce."
+          }
+        ]
+      },
+      {
+        "heading": "Pytania o grę na telefonie",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Co zrobić, gdy połączenie zostanie przerwane w połowie rundy?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zaloguj się ponownie i otwórz niedokończoną rundę. Brionis prosi o jej wznowienie przy następnym logowaniu. Jeśli nie da się jej dokończyć, podaj obsłudze tytuł gry, godzinę i identyfikator rundy, o ile jest dostępny. Ewentualny zwrot zależy od wyniku analizy operatora."
+          },
+          {
+            "type": "heading",
+            "text": "Jak dodać stronę Brionis do ekranu początkowego iPhone’a?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Otwórz stronę w Safari, wybierz „Udostępnij”, a następnie „Do ekranu początkowego” i „Dodaj”. Nowa ikona otworzy mobilną wersję strony."
+          },
+          {
+            "type": "heading",
+            "text": "Jak zapobiec zużywaniu danych komórkowych podczas transmisji ze stołu na iPhonie?"
+          },
+          {
+            "type": "paragraph",
+            "text": "W ustawieniach iPhone’a otwórz „Sieć komórkowa” lub „Dane komórkowe” i wyłącz dostęp dla aplikacji używanej do gry. Będzie mogła łączyć się przez Wi-Fi. Jeśli zmienisz to ustawienie dla Safari, obejmie ono wszystkie strony otwierane w tej przeglądarce."
+          },
+          {
+            "type": "heading",
+            "text": "Czy można wyciszyć powiadomienia na Androidzie bez odinstalowania aplikacji?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tak. Na większości telefonów otwórz ustawienia, wybierz „Powiadomienia”, a następnie „Powiadomienia aplikacji”. Odszukaj Brionis i wyłącz powiadomienia. Do ustawień można też zwykle przejść po przytrzymaniu otrzymanego powiadomienia."
+          },
+          {
+            "type": "heading",
+            "text": "Dlaczego po wyczyszczeniu danych przeglądarki trzeba zalogować się ponownie?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Brionis używa plików cookie do rozpoznawania aktywnej sesji oraz zapamiętywania ustawień. Usunięcie danych strony może wylogować Cię z konta i usunąć zapisane preferencje."
+          }
+        ]
+      }
+    ]
+  },
+  "appPageMeta": {
+    "title": "Aplikacja Brionis Casino na Androida i iPhone’a | Bonusy mobilne",
+    "description": "Sprawdź, jak korzystać z Brionis Casino na telefonie, komu przysługują spiny za instalację i czym Stash różni się od codziennych bonusów od wpłaty."
+  },
+  "loginPage": {
+    "title": "Rejestracja i logowanie w Brionis Casino",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Jakie dane są potrzebne do rejestracji?",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Aby utworzyć konto, wybierz „Register”. Jeśli masz już profil, skorzystaj z „Log In”. Rejestracja zaczyna się od podania adresu e-mail i hasła. Do gry na pieniądze potrzebne są także poprawne dane osobowe, możliwość korzystania z usługi w miejscu pobytu i metoda płatności na własne nazwisko. Jedno konto działa na komputerze, w przeglądarce mobilnej i w aplikacji."
+          },
+          {
+            "type": "table",
+            "headers": ["Wymóg", "Co podać lub sprawdzić"],
+            "rows": [
+              [
+                "Wiek i miejsce pobytu",
+                "Musisz mieć co najmniej 18 lat i spełniać warunki dostępu w miejscu zamieszkania oraz gry."
+              ],
+              [
+                "Tożsamość",
+                "Wpisz imię, nazwisko i datę urodzenia zgodnie z dokumentem tożsamości."
+              ],
+              [
+                "Adres",
+                "Podaj aktualny adres zamieszkania. Adres skrytki pocztowej nie wystarczy."
+              ],
+              [
+                "Dane kontaktowe",
+                "Użyj adresu e-mail, do którego masz dostęp. Jeśli formularz tego wymaga, podaj też swój numer telefonu."
+              ],
+              [
+                "Własność konta",
+                "Możesz mieć jedno konto osobiste. Używaj własnych środków i metod płatności zarejestrowanych na siebie."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Jak założyć konto krok po kroku?",
+        "content": [
+          {
+            "type": "list-number",
+            "items": [
+              "Otwórz Brionis Casino i wybierz „Register”.",
+              "Wpisz adres e-mail, utwórz hasło i uzupełnij wymagane pola z danymi osobowymi, adresowymi i kontaktowymi.",
+              "Przeczytaj regulamin, potwierdź wiek i wyślij formularz. Po zmianie adresu lub numeru telefonu zaktualizuj profil.",
+              "Jeśli chcesz skorzystać z pakietu powitalnego, sprawdź sekcję promocji jeszcze przed pierwszą wpłatą. Pakiet włącza się przy rejestracji, a na odbiór pierwszego bonusu masz 10 dni. Wersja w euro zaczyna się od wpłaty 10 €."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Brionis dopuszcza jedno konto na gracza. Przy sprawdzaniu duplikatów operator może porównać adresy e-mail, numery telefonu, adresy zamieszkania i dane urządzeń. Jeśli nie pamiętasz adresu użytego przy pierwszej rejestracji, poproś obsługę o odzyskanie dostępu do istniejącego konta."
+          }
+        ]
+      },
+      {
+        "heading": "Logowanie i odzyskiwanie dostępu",
+        "content": [
+          {
+            "type": "table",
+            "headers": ["Sytuacja", "Co zrobić"],
+            "rows": [
+              [
+                "Logowanie na nowym urządzeniu",
+                "Wybierz „Log In” i wpisz dotychczasowy adres e-mail oraz hasło."
+              ],
+              [
+                "Nie pamiętasz hasła",
+                "Pod formularzem wybierz „Forgot your Password” i wykonaj kroki odzyskiwania dostępu."
+              ],
+              [
+                "Utrata dostępu do skrzynki e-mail",
+                "Poproś obsługę o potwierdzenie własności konta i wskazanie dostępnej metody odzyskania dostępu."
+              ],
+              [
+                "Możesz się zalogować, ale nie możesz wypłacić środków",
+                "Sprawdź komunikaty o weryfikacji danych lub płatności, wymaganym obrocie i limitach wypłat."
+              ],
+              [
+                "Trwa samowykluczenie",
+                "Blokada obowiązuje przez wybrany okres niezależnie od urządzenia."
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "W sprawie logowania możesz skorzystać z całodobowego czatu lub napisać na support@brionis.casino. Podaj adres e-mail konta, godzinę nieudanej próby i dokładny komunikat błędu. Zachowaj dla siebie hasło i kod zabezpieczający karty."
+          }
+        ]
+      },
+      {
+        "heading": "Kiedy Brionis sprawdza tożsamość?",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Wypłaty są realizowane na otwartych, zweryfikowanych kontach. Polityka płatności przewiduje weryfikację po osiągnięciu łącznie 2 000 € wpłat w dowolnych kolejnych 180 dniach i dopuszcza wcześniejsze kontrole. Zasady przeciwdziałania praniu pieniędzy przewidują również weryfikację w ciągu 30 dni od pierwszej wpłaty lub przed pierwszą wypłatą, zależnie od tego, co nastąpi wcześniej. Dlatego kasyno może poprosić o dokumenty nawet przy pierwszej wypłacie 100 €."
+          },
+          {
+            "type": "table",
+            "headers": ["Co sprawdza kasyno", "Przykładowe dokumenty"],
+            "rows": [
+              ["Tożsamość i wiek", "Paszport, dowód osobisty lub prawo jazdy"],
+              [
+                "Adres zamieszkania",
+                "Rachunek za media lub wyciąg bankowy z imieniem, nazwiskiem i adresem"
+              ],
+              [
+                "Własność karty płatniczej",
+                "Zdjęcia obu stron karty z widocznym nazwiskiem posiadacza. Zasłoń kod zabezpieczający i środkowe cyfry numeru zgodnie z instrukcją."
+              ],
+              [
+                "Źródło środków",
+                "Na żądanie dodatkowe dokumenty, np. potwierdzenia wynagrodzenia"
+              ]
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Od otrzymania prośby o dokumenty gracz ma zgodnie z warunkami rejestracji 14 dni na odpowiedź. Przekroczenie terminu może opóźnić wypłatę albo skutkować zawieszeniem lub zamknięciem konta. Te 14 dni dotyczy dostarczenia dokumentów przez gracza. Termin wypłaty zależy także od zakończenia kontroli przez kasyno."
+          }
+        ]
+      },
+      {
+        "heading": "Co można sprawdzić lub zmienić po zalogowaniu?",
+        "content": [
+          {
+            "type": "list-dotted",
+            "items": [
+              "Historia konta pokazuje wpłaty, bonusy, zakłady rozliczone i oczekujące, wygrane oraz wypłaty. Błąd trzeba zgłosić w ciągu 90 dni od pierwszego pojawienia się go w zestawieniu.",
+              "Wypłaty zwykle wracają tą samą zweryfikowaną metodą, którą dokonano wpłaty. Jeśli nie obsługuje ona odbioru środków, zapytaj obsługę kasy o dostępną alternatywę.",
+              "W ustawieniach odpowiedzialnej gry możesz ustawić tygodniowy limit wpłat, włączyć przerwę lub złożyć wniosek o samowykluczenie. Najkrótsza przerwa trwa 12 godzin."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "Pytania o konto i weryfikację",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Jak aktualne musi być potwierdzenie adresu do wypłaty?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Warunki wypłaty wymagają dokumentu wystawionego w ciągu ostatnich dwóch miesięcy. Ogólne zasady przeciwdziałania praniu pieniędzy dopuszczają przy niektórych kontrolach dokumenty sprzed trzech miesięcy. Do wypłaty wybierz rachunek lub wyciąg mieszczący się w krótszym, dwumiesięcznym terminie."
+          },
+          {
+            "type": "heading",
+            "text": "Dlaczego Brionis prosi o zdjęcie z dokumentem tożsamości w ręku?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Takie zdjęcie pomaga potwierdzić, że dokument należy do osoby przechodzącej weryfikację. Możesz też otrzymać prośbę o odręczną kartkę z adresem e-mail konta, datą wezwania i kodem potwierdzającym. Użyj dokładnie tych informacji, które wskazano w Twojej wiadomości."
+          },
+          {
+            "type": "heading",
+            "text": "Ile trwa sprawdzenie przesłanych dokumentów?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Warunki wypłat przewidują do pięciu dni roboczych na ocenę kompletu czytelnych dokumentów. Żądanie dodatkowego dokumentu lub odrębna kontrola transakcji mogą wydłużyć czas oczekiwania na wypłatę."
+          },
+          {
+            "type": "heading",
+            "text": "Jakie dane techniczne kasyno zapisuje przy logowaniu?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Polityka prywatności Brionis wymienia adres IP, informacje o urządzeniu, aktywność w serwisie i preferencje użytkownika. Do historii aktywności konta zalicza również logowania i przebieg gry."
+          },
+          {
+            "type": "heading",
+            "text": "Jak uzyskać kopię danych osobowych przypisanych do konta?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wyślij pisemny wniosek na privacy@brionis.casino. Wskaż, czy chcesz otrzymać kopię danych, czy poprawić konkretny wpis, np. literówkę w nazwisku. Polityka prywatności kasyna przewiduje obie możliwości."
+          },
+          {
+            "type": "heading",
+            "text": "Czy mogę zamknąć konto z nierozliczonym zakładem?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Brionis wymaga wcześniejszego anulowania otwartych zakładów. Obsługa może sprawdzić, czy na koncie pozostały takie kupony. Po zamknięciu konta saldo gotówkowe podlega zwrotowi po potrąceniu należnych opłat. Saldo bonusowe i wygrane związane z aktywnym bonusem przepadają."
+          },
+          {
+            "type": "heading",
+            "text": "Czy zamknięcie konta od razu usuwa dokumenty weryfikacyjne?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Niektóre dokumenty mogą być nadal przechowywane ze względu na obowiązek prawny lub roszczenie. Możesz zapytać zespół ds. prywatności o okres przechowywania konkretnego dokumentu, np. kopii dowodu tożsamości."
+          },
+          {
+            "type": "heading",
+            "text": "Czy dostęp do konta wróci automatycznie po samowykluczeniu?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Po upływie okresu samowykluczenia Brionis wymaga pisemnego wniosku o ponowne otwarcie konta. Od złożenia wniosku musi minąć jeszcze siedem dni, zanim kasyno będzie mogło przywrócić dostęp."
+          }
+        ]
+      }
+    ]
+  },
+  "loginPageMeta": {
+    "title": "Brionis Casino – rejestracja, logowanie i weryfikacja konta",
+    "description": "Jak założyć konto w Brionis Casino, odzyskać dostęp i przygotować dokumenty do wypłaty? Sprawdź wymagane dane, terminy i zasady weryfikacji."
+  },
+  "faqPage": {
+    "title": "Brionis Casino – najczęściej zadawane pytania",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Licencja i kontakt z obsługą",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Jak rozpoznać autentyczne potwierdzenie licencji Brionis?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Kliknij znak Tobique Gaming Commission w stopce kasyna i sprawdź adres otwartej strony. Serwis weryfikacyjny komisji działa pod adresem validate.thetgc.ca. Certyfikat powinien dotyczyć domeny brionis.casino. Zielone oznaczenie wskazuje ważny certyfikat, żółte sygnalizuje ostrzeżenie, a czerwony krzyż oznacza nieważność."
+          },
+          {
+            "type": "heading",
+            "text": "Jak opisać sporną rundę, żeby obsługa mogła ją odnaleźć?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Podaj tytuł gry, studio, datę, godzinę ze strefą czasową, stawkę i zaksięgowaną kwotę. Jeśli historia pokazuje identyfikator rundy, skopiuj go w całości. Wskaż konkretną rozbieżność, np. „Gra pokazała wypłatę 12 €, a na saldo trafiły 2 €”. Formalną reklamację można wysłać na complaints@brionis.casino."
+          }
+        ]
+      },
+      {
+        "heading": "Rejestracja i weryfikacja",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Czy dwie osoby mieszkające pod jednym adresem mogą korzystać ze wspólnego konta?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nie. Konto należy do jednej osoby, która samodzielnie zawiera zakłady i korzysta z metod płatności na swoje nazwisko. Wspólny adres nie upoważnia do używania danych logowania partnera ani do przenoszenia pieniędzy między kontami graczy."
+          },
+          {
+            "type": "heading",
+            "text": "Po zmianie nazwiska mam jeszcze kartę na poprzednie nazwisko. Co zrobić?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przed ponownym użyciem karty napisz do obsługi z adresu przypisanego do konta. Wskaż nazwisko widoczne w dokumencie tożsamości, profilu Brionis i na karcie. Zapytaj, czym potwierdzić zmianę danych i własność karty. Rozbieżność może skutkować dodatkową weryfikacją."
+          },
+          {
+            "type": "heading",
+            "text": "Skoro kasyno zaakceptowało mój dowód, dlaczego pyta o pochodzenie wpłaty?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dowód potwierdza tożsamość posiadacza konta. Kontrola źródła środków dotyczy pochodzenia pieniędzy użytych do konkretnej wpłaty. W przypadku pensji pomocne mogą być potwierdzenie wynagrodzenia i wyciąg z widocznym wpływem. Prześlij dokumenty wskazane w otrzymanym żądaniu."
+          }
+        ]
+      },
+      {
+        "heading": "Wpłaty i wypłaty",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Bank pokazuje dwa obciążenia karty, a Brionis jedną wpłatę. Co sprawdzić?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Sprawdź, czy obie operacje zostały zaksięgowane. Jedna może być wciąż blokadą oczekującą na rozliczenie. Porównaj kwoty, godziny i numery referencyjne z historią konta w kasynie. Jeśli bank rozliczył obie płatności, przed kolejną wpłatą poproś wystawcę karty i Brionis o ich prześledzenie. Wystarczą dane transakcji, bez kodu zabezpieczającego karty."
+          },
+          {
+            "type": "heading",
+            "text": "Czy obsługa może zlecić wypłatę za mnie na podstawie e-maila?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wypłatę zlecasz w kasie po zalogowaniu. Regulamin wyklucza dyspozycje składane e-mailem lub telefonicznie. Jeśli w kasie pojawia się błąd, zapisz jego treść i godzinę wystąpienia. Na tej podstawie obsługa może sprawdzić problem."
+          },
+          {
+            "type": "heading",
+            "text": "Czy 5 500 € można otrzymać w jednej wypłacie?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przy standardowym limicie 5 000 € tygodniowo cała kwota nie zmieści się w jednym tygodniu. Operator może podzielić wypłatę na części. Dla kwoty 5 500 € przewidziano do 14 dni roboczych na obsługę zlecenia, ale ten przedział czasowy nie podwyższa limitu tygodniowego."
+          },
+          {
+            "type": "heading",
+            "text": "Skąd ujemne saldo po cofnięciu płatności kartą?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Obciążenie zwrotne, czyli chargeback, cofa kwotę wcześniej dopisaną do konta. Jeśli część środków została już wydana, cofnięta kwota może przekroczyć pozostałe saldo. Brionis może też zablokować konto na czas sprawdzania sprawy. Jeśli nie rozpoznajesz pierwotnej płatności kartą, zgłoś ją wystawcy i wskaż kasynu sporną transakcję."
+          }
+        ]
+      },
+      {
+        "heading": "Bonusy i program lojalnościowy",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Czym różni się 10 dni na bonus powitalny od 120 godzin na obrót?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Dziesięć dni liczy się od rejestracji. Tyle masz na odebranie pierwszego bonusu. Natomiast 120 godzin, czyli pięć dni, dotyczy realizacji obrotu na danym etapie pakietu. Po jego aktywacji sprawdź datę i godzinę wygaśnięcia widoczną na koncie."
+          },
+          {
+            "type": "heading",
+            "text": "Dlaczego dwie osoby na tym samym poziomie mają różne limity stawki bonusowej?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Limit zależy również od waluty konta. Dla poziomu Iconic tabela podaje 30 EUR, 7 USD, 30 CHF i 130 PLN. Sprawdź kwotę bezpośrednio dla swojej waluty. Przeliczenie limitu innego gracza po kursie wymiany może dać błędny wynik."
+          },
+          {
+            "type": "heading",
+            "text": "Czy postawienie 100 € daje 10 € przy cashbacku 10%?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Podstawą są kwalifikujące się straty netto w okresie rozliczenia. Jeżeli z tej gry Brionis uzna 20 € strat, cashback 10% wyniesie 2 €. Znaczenie mają zarówno sposób ustalania straty w promocji, jak i stawka zwrotu na Twoim poziomie."
+          }
+        ]
+      },
+      {
+        "heading": "Gry, turnieje i zakłady",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Dlaczego niektóre symbole Wild w Wild West Gold pozostają na bębnach?"
+          },
+          {
+            "type": "paragraph",
+            "text": "W oryginalnym Wild West Gold studia Pragmatic Play symbole Wild z mnożnikiem, które wypadną podczas darmowych spinów, pozostają na swoich pozycjach do końca rundy bonusowej. W grze podstawowej również pojawiają się symbole Wild z mnożnikami 2×, 3× lub 5×."
+          },
+          {
+            "type": "heading",
+            "text": "Jak przeliczyć wypłatę 3 do 2 w blackjacku na euro?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Przy stawce 10 € naturalny blackjack wygrywający przy stole 3 do 2 przynosi 15 € wygranej oraz zwrot 10 € stawki. Przy stole 6 do 5 ta sama ręka daje 12 € wygranej i zwrot stawki. Proporcję wypłaty znajdziesz w zasadach wybranego stołu."
+          },
+          {
+            "type": "heading",
+            "text": "Jak sprawdzić, czy automat zalicza się do turnieju?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Otwórz dany turniej i odszukaj dokładny tytuł na liście „Games”. Kolejna część serii lub inna gra tego samego producenta może mieć osobny wpis. W sekcji „Prizes” widać podział puli nagród, a w „Leaderboard” – aktualną klasyfikację."
+          },
+          {
+            "type": "heading",
+            "text": "Czy „Cash Out” na kuponie sportowym oznacza przelew do banku?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Nie. Przy wybranych zakładach pojedynczych możesz w ten sposób rozliczyć kupon przed końcem wydarzenia. Po zaakceptowaniu dyspozycji wyświetlona kwota trafia na saldo Brionis. W trakcie wydarzenia oferta może się zmienić lub zniknąć. Przelew do banku zleca się osobno w kasie."
+          }
+        ]
+      },
+      {
+        "heading": "Aplikacja mobilna",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Czy mobilny bonus 605% przysługuje od jednej wpłaty?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wartość 605% to suma maksymalnych stawek z siedmiu odrębnych ofert dziennych. Tak samo 254 spiny stanowią sumę za tydzień. Na przykład w środę maksimum wynosi 75% i 80 spinów. Wysokość wymaganej wpłaty oraz nagrodę wskazuje oferta widoczna w aplikacji danego dnia."
+          },
+          {
+            "type": "heading",
+            "text": "Czy po instalacji aplikacji mogę cofnąć uprawnienie instalacyjne na Androidzie?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Tak. Na telefonie Google Pixel otwórz „Ustawienia”, następnie „Aplikacje”, „Specjalny dostęp aplikacji” i „Instalowanie nieznanych aplikacji”. Wybierz użytą przeglądarkę lub menedżer plików i wyłącz „Zezwalaj z tego źródła”. Uniemożliwi to uruchamianie kolejnych instalacji przez wybraną aplikację. Nazwy opcji mogą się różnić na innych telefonach."
+          },
+          {
+            "type": "heading",
+            "text": "Telefon z dostępem do Brionis zaginął. Jak zabezpieczyć konto?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeśli zdalna blokada telefonu była włączona, użyj jej. Na zaufanym urządzeniu zmień hasło do Brionis i napisz na support@brionis.casino. Podaj przybliżony czas utraty telefonu, poproś o zabezpieczenie otwartych sesji i wskaż transakcje, których nie rozpoznajesz."
+          }
+        ]
+      },
+      {
+        "heading": "Odpowiedzialna gra",
+        "content": [
+          {
+            "type": "heading",
+            "text": "Czy tygodniowy limit wpłat 50 € blokuje udział w turnieju z wpisowym 30 €?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Wpisowe nadal można opłacić z pieniędzy, które są już na koncie. Tygodniowy limit dotyczy nowych wpłat. Aby zablokować udział w takim turnieju, ustaw osobny limit wpisowego poniżej 30 €."
+          },
+          {
+            "type": "heading",
+            "text": "Jak ograniczyć reklamy hazardu w YouTube na czas przerwy od gry?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Po zalogowaniu na konto Google otwórz „Moje centrum reklam”. W ustawieniach dostosowywania reklam przejdź do tematów wrażliwych i ogranicz kategorię „Hazard”. Ustawienie obejmuje obsługiwane reklamy w YouTube, wyszukiwarce Google i Discover po zalogowaniu. Nie usuwa wszystkich treści związanych z hazardem."
+          },
+          {
+            "type": "heading",
+            "text": "Przed wypłatą pensji mam rachunek do opłacenia. Co przygotować przed rozmową o pomocy?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Zapisz kwotę i termin rachunku, środki dostępne na podstawowe potrzeby oraz datę najbliższego dochodu. Skontaktuj się z wystawcą przed terminem i zapytaj o możliwość rozłożenia płatności. Niezależny doradca ds. zadłużenia może pomóc nawet wtedy, gdy masz tylko część dokumentów. W obliczeniach uwzględniaj wyłącznie środki, którymi rzeczywiście dysponujesz."
+          }
+        ]
+      }
+    ],
+    "faqList": [
+      {
+        "title": "Jak rozpoznać autentyczne potwierdzenie licencji Brionis?",
+        "text": "Kliknij znak Tobique Gaming Commission w stopce kasyna i sprawdź adres otwartej strony. Serwis weryfikacyjny komisji działa pod adresem validate.thetgc.ca. Certyfikat powinien dotyczyć domeny brionis.casino. Zielone oznaczenie wskazuje ważny certyfikat, żółte sygnalizuje ostrzeżenie, a czerwony krzyż oznacza nieważność."
+      },
+      {
+        "title": "Jak opisać sporną rundę, żeby obsługa mogła ją odnaleźć?",
+        "text": "Podaj tytuł gry, studio, datę, godzinę ze strefą czasową, stawkę i zaksięgowaną kwotę. Jeśli historia pokazuje identyfikator rundy, skopiuj go w całości. Wskaż konkretną rozbieżność, np. „Gra pokazała wypłatę 12 €, a na saldo trafiły 2 €”. Formalną reklamację można wysłać na complaints@brionis.casino."
+      },
+      {
+        "title": "Czy dwie osoby mieszkające pod jednym adresem mogą korzystać ze wspólnego konta?",
+        "text": "Nie. Konto należy do jednej osoby, która samodzielnie zawiera zakłady i korzysta z metod płatności na swoje nazwisko. Wspólny adres nie upoważnia do używania danych logowania partnera ani do przenoszenia pieniędzy między kontami graczy."
+      },
+      {
+        "title": "Po zmianie nazwiska mam jeszcze kartę na poprzednie nazwisko. Co zrobić?",
+        "text": "Przed ponownym użyciem karty napisz do obsługi z adresu przypisanego do konta. Wskaż nazwisko widoczne w dokumencie tożsamości, profilu Brionis i na karcie. Zapytaj, czym potwierdzić zmianę danych i własność karty. Rozbieżność może skutkować dodatkową weryfikacją."
+      },
+      {
+        "title": "Skoro kasyno zaakceptowało mój dowód, dlaczego pyta o pochodzenie wpłaty?",
+        "text": "Dowód potwierdza tożsamość posiadacza konta. Kontrola źródła środków dotyczy pochodzenia pieniędzy użytych do konkretnej wpłaty. W przypadku pensji pomocne mogą być potwierdzenie wynagrodzenia i wyciąg z widocznym wpływem. Prześlij dokumenty wskazane w otrzymanym żądaniu."
+      },
+      {
+        "title": "Bank pokazuje dwa obciążenia karty, a Brionis jedną wpłatę. Co sprawdzić?",
+        "text": "Sprawdź, czy obie operacje zostały zaksięgowane. Jedna może być wciąż blokadą oczekującą na rozliczenie. Porównaj kwoty, godziny i numery referencyjne z historią konta w kasynie. Jeśli bank rozliczył obie płatności, przed kolejną wpłatą poproś wystawcę karty i Brionis o ich prześledzenie. Wystarczą dane transakcji, bez kodu zabezpieczającego karty."
+      },
+      {
+        "title": "Czy obsługa może zlecić wypłatę za mnie na podstawie e-maila?",
+        "text": "Wypłatę zlecasz w kasie po zalogowaniu. Regulamin wyklucza dyspozycje składane e-mailem lub telefonicznie. Jeśli w kasie pojawia się błąd, zapisz jego treść i godzinę wystąpienia. Na tej podstawie obsługa może sprawdzić problem."
+      },
+      {
+        "title": "Czy 5 500 € można otrzymać w jednej wypłacie?",
+        "text": "Przy standardowym limicie 5 000 € tygodniowo cała kwota nie zmieści się w jednym tygodniu. Operator może podzielić wypłatę na części. Dla kwoty 5 500 € przewidziano do 14 dni roboczych na obsługę zlecenia, ale ten przedział czasowy nie podwyższa limitu tygodniowego."
+      },
+      {
+        "title": "Skąd ujemne saldo po cofnięciu płatności kartą?",
+        "text": "Obciążenie zwrotne, czyli chargeback, cofa kwotę wcześniej dopisaną do konta. Jeśli część środków została już wydana, cofnięta kwota może przekroczyć pozostałe saldo. Brionis może też zablokować konto na czas sprawdzania sprawy. Jeśli nie rozpoznajesz pierwotnej płatności kartą, zgłoś ją wystawcy i wskaż kasynu sporną transakcję."
+      },
+      {
+        "title": "Czym różni się 10 dni na bonus powitalny od 120 godzin na obrót?",
+        "text": "Dziesięć dni liczy się od rejestracji. Tyle masz na odebranie pierwszego bonusu. Natomiast 120 godzin, czyli pięć dni, dotyczy realizacji obrotu na danym etapie pakietu. Po jego aktywacji sprawdź datę i godzinę wygaśnięcia widoczną na koncie."
+      },
+      {
+        "title": "Dlaczego dwie osoby na tym samym poziomie mają różne limity stawki bonusowej?",
+        "text": "Limit zależy również od waluty konta. Dla poziomu Iconic tabela podaje 30 EUR, 7 USD, 30 CHF i 130 PLN. Sprawdź kwotę bezpośrednio dla swojej waluty. Przeliczenie limitu innego gracza po kursie wymiany może dać błędny wynik."
+      },
+      {
+        "title": "Czy postawienie 100 € daje 10 € przy cashbacku 10%?",
+        "text": "Podstawą są kwalifikujące się straty netto w okresie rozliczenia. Jeżeli z tej gry Brionis uzna 20 € strat, cashback 10% wyniesie 2 €. Znaczenie mają zarówno sposób ustalania straty w promocji, jak i stawka zwrotu na Twoim poziomie."
+      },
+      {
+        "title": "Dlaczego niektóre symbole Wild w Wild West Gold pozostają na bębnach?",
+        "text": "W oryginalnym Wild West Gold studia Pragmatic Play symbole Wild z mnożnikiem, które wypadną podczas darmowych spinów, pozostają na swoich pozycjach do końca rundy bonusowej. W grze podstawowej również pojawiają się symbole Wild z mnożnikami 2×, 3× lub 5×."
+      },
+      {
+        "title": "Jak przeliczyć wypłatę 3 do 2 w blackjacku na euro?",
+        "text": "Przy stawce 10 € naturalny blackjack wygrywający przy stole 3 do 2 przynosi 15 € wygranej oraz zwrot 10 € stawki. Przy stole 6 do 5 ta sama ręka daje 12 € wygranej i zwrot stawki. Proporcję wypłaty znajdziesz w zasadach wybranego stołu."
+      },
+      {
+        "title": "Jak sprawdzić, czy automat zalicza się do turnieju?",
+        "text": "Otwórz dany turniej i odszukaj dokładny tytuł na liście „Games”. Kolejna część serii lub inna gra tego samego producenta może mieć osobny wpis. W sekcji „Prizes” widać podział puli nagród, a w „Leaderboard” – aktualną klasyfikację."
+      },
+      {
+        "title": "Czy „Cash Out” na kuponie sportowym oznacza przelew do banku?",
+        "text": "Nie. Przy wybranych zakładach pojedynczych możesz w ten sposób rozliczyć kupon przed końcem wydarzenia. Po zaakceptowaniu dyspozycji wyświetlona kwota trafia na saldo Brionis. W trakcie wydarzenia oferta może się zmienić lub zniknąć. Przelew do banku zleca się osobno w kasie."
+      },
+      {
+        "title": "Czy mobilny bonus 605% przysługuje od jednej wpłaty?",
+        "text": "Wartość 605% to suma maksymalnych stawek z siedmiu odrębnych ofert dziennych. Tak samo 254 spiny stanowią sumę za tydzień. Na przykład w środę maksimum wynosi 75% i 80 spinów. Wysokość wymaganej wpłaty oraz nagrodę wskazuje oferta widoczna w aplikacji danego dnia."
+      },
+      {
+        "title": "Czy po instalacji aplikacji mogę cofnąć uprawnienie instalacyjne na Androidzie?",
+        "text": "Tak. Na telefonie Google Pixel otwórz „Ustawienia”, następnie „Aplikacje”, „Specjalny dostęp aplikacji” i „Instalowanie nieznanych aplikacji”. Wybierz użytą przeglądarkę lub menedżer plików i wyłącz „Zezwalaj z tego źródła”. Uniemożliwi to uruchamianie kolejnych instalacji przez wybraną aplikację. Nazwy opcji mogą się różnić na innych telefonach."
+      },
+      {
+        "title": "Telefon z dostępem do Brionis zaginął. Jak zabezpieczyć konto?",
+        "text": "Jeśli zdalna blokada telefonu była włączona, użyj jej. Na zaufanym urządzeniu zmień hasło do Brionis i napisz na support@brionis.casino. Podaj przybliżony czas utraty telefonu, poproś o zabezpieczenie otwartych sesji i wskaż transakcje, których nie rozpoznajesz."
+      },
+      {
+        "title": "Czy tygodniowy limit wpłat 50 € blokuje udział w turnieju z wpisowym 30 €?",
+        "text": "Wpisowe nadal można opłacić z pieniędzy, które są już na koncie. Tygodniowy limit dotyczy nowych wpłat. Aby zablokować udział w takim turnieju, ustaw osobny limit wpisowego poniżej 30 €."
+      },
+      {
+        "title": "Jak ograniczyć reklamy hazardu w YouTube na czas przerwy od gry?",
+        "text": "Po zalogowaniu na konto Google otwórz „Moje centrum reklam”. W ustawieniach dostosowywania reklam przejdź do tematów wrażliwych i ogranicz kategorię „Hazard”. Ustawienie obejmuje obsługiwane reklamy w YouTube, wyszukiwarce Google i Discover po zalogowaniu. Nie usuwa wszystkich treści związanych z hazardem."
+      },
+      {
+        "title": "Przed wypłatą pensji mam rachunek do opłacenia. Co przygotować przed rozmową o pomocy?",
+        "text": "Zapisz kwotę i termin rachunku, środki dostępne na podstawowe potrzeby oraz datę najbliższego dochodu. Skontaktuj się z wystawcą przed terminem i zapytaj o możliwość rozłożenia płatności. Niezależny doradca ds. zadłużenia może pomóc nawet wtedy, gdy masz tylko część dokumentów. W obliczeniach uwzględniaj wyłącznie środki, którymi rzeczywiście dysponujesz."
+      }
+    ]
+  },
+  "faqPageMeta": {
+    "title": "Brionis Casino – pytania o bonusy, wypłaty, konto i gry",
+    "description": "Czy wypłata 5 500 € przyjdzie w całości? Kiedy upływa termin bonusu? Znajdź odpowiedzi na pytania o kasę, promocje, turnieje i ustawienia konta w Brionis."
+  },
+  "responsiblePage": {
+    "title": "Odpowiedzialna gra w Brionis Casino",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Które ustawienie odpowiada Twojej sytuacji?",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Po stracie łatwo pomyśleć, że jeszcze jeden zakład pozwoli odzyskać pieniądze. Możesz zakończyć grę już teraz i zachować środki, które pozostały. W Brionis najkrótsza przerwa trwa 12 godzin. Jeśli mimo podejmowanych prób trudno Ci utrzymać przerwę, samowykluczenie pozwala zablokować konto na okres od 15 dni do trzech lat."
+          },
+          {
+            "type": "paragraph",
+            "text": "Chcesz przerwać grę teraz? Wybierz przerwę lub samowykluczenie i zamknij otwarte stoły, gdy pojawi się taki komunikat. Według Brionis blokada zaczyna działać po ich zamknięciu. Jeśli trudno Ci wejść na konto albo znaleźć tę opcję, napisz na support@brionis.casino i poproś o pisemne potwierdzenie włączenia blokady."
+          },
+          {
+            "type": "table",
+            "headers": ["Co zauważasz", "Dostępne ustawienie", "Jak działa"],
+            "rows": [
+              [
+                "„Wpłacam małe kwoty, ale pod koniec tygodnia suma mnie zaskakuje.”",
+                "Tygodniowy limit wpłat",
+                "Ogranicza sumę nowych wpłat. Pieniądze już obecne na koncie nadal można wydać."
+              ],
+              [
+                "„Wybieram droższe stoły lub turnieje, niż zakładał mój plan.”",
+                "Limit stawki lub wpisowego",
+                "Ogranicza stawki przy stołach albo wysokość wpisowego do turnieju."
+              ],
+              [
+                "„Chcę dziś wieczorem albo przez weekend nie grać.”",
+                "Przerwa w grze",
+                "Wstrzymuje grę na 12 godzin, 24 godziny, 3 dni lub 7 dni."
+              ],
+              [
+                "„Postanawiam przestać i mimo to wciąż wracam.”",
+                "Samowykluczenie",
+                "Blokuje konto na 15, 30, 60 lub 180 dni, rok albo trzy lata."
+              ]
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Gotowa wiadomość z prośbą o samowykluczenie"
+          },
+          {
+            "type": "paragraph",
+            "text": "Proszę o objęcie mojego konta w Brionis samowykluczeniem na 180 dni. Proszę o pisemne potwierdzenie rozpoczęcia blokady, daty jej zakończenia oraz sposobu zwrotu niewykorzystanych środków z moich wpłat."
+          },
+          {
+            "type": "paragraph",
+            "text": "W miejsce 180 dni wpisz wybrany okres. Wyślij wiadomość z adresu przypisanego do konta i zachowaj odpowiedź. Jeśli wolisz najpierw porozmawiać z kimś spoza kasyna, bezpłatnego wsparcia online udziela Gambling Therapy."
+          }
+        ]
+      },
+      {
+        "heading": "Osiem pytań o Twoją grę",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Pomyśl o ostatnich czterech tygodniach. Na każde pytanie odpowiedz sobie „tak” lub „nie”. Odpowiedzi są dla Ciebie. Aby zwrócić się o pomoc, nie potrzebujesz określonej liczby punktów ani diagnozy."
+          },
+          {
+            "type": "list-number",
+            "items": [
+              "Czy zdarzyło mi się przeznaczyć na grę pieniądze odłożone na czynsz, jedzenie, dojazdy lub rachunki?",
+              "Czy po przegranej kolejna wpłata wydawała mi się konieczna, żeby odzyskać pieniądze?",
+              "Czy po grze trzeba było pożyczyć pieniądze, skorzystać z kredytu lub poprosić kogoś o opłacenie mojego wydatku?",
+              "Czy gra trwała dłużej, niż wynikało z obietnicy złożonej sobie lub komuś bliskiemu?",
+              "Czy zdarzyło mi się ukryć transakcję albo zaniżyć w rozmowie kwotę wydaną na grę?",
+              "Czy zdarzyło mi się uciekać w grę przed stresem, złością albo samotnością?",
+              "Czy przez grę zabrakło mi snu, trudniej było mi pracować albo przepadł czas umówiony z bliską osobą?",
+              "Czy podczas zaplanowanej przerwy zdarzyło mi się szukać innego miejsca do gry?"
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Zacznij od odpowiedzi, która najbardziej Cię niepokoi. Jeśli chodzi o rachunki lub pożyczanie, wstrzymaj wpłaty, sprawdź termin najbliższej płatności i porozmawiaj z niezależnym doradcą ds. zadłużenia. Jeśli regularnie przekraczasz ustaloną godzinę lub podczas przerwy szukasz innego kasyna, rozważ samowykluczenie i powiedz dziś o tym komuś zaufanemu. Z konsultantem możesz porozmawiać również o zmianie, która dopiero zaczyna Cię martwić."
+          }
+        ]
+      },
+      {
+        "heading": "Jak chronić swój czas i pieniądze",
+        "content": [
+          {
+            "type": "list-dotted",
+            "items": [
+              "Najpierw zabezpiecz podstawowe wydatki. W dniu wypłaty odłóż pieniądze na rachunki, żywność i raty. Jeśli potem nic nie zostaje, nie przeznaczaj pieniędzy na grę.",
+              "Zsumuj wydatki ze wszystkich kont. Przejrzyj płatności na wyciągach bankowych i w portfelach elektronicznych. Limit w Brionis obejmuje wyłącznie wpłaty u tego operatora.",
+              "Traktuj limit jako górną granicę. Jeśli wydasz mniej, zostaw resztę na koncie bankowym. Początek nowego tygodnia nie oznacza, że trzeba ponownie wpłacać.",
+              "Ustal godzinę zakończenia, zanim otworzysz grę. Nastaw alarm i zaplanuj, co zrobisz, gdy zadzwoni. Umówiona rozmowa, spacer czy przygotowanie kolacji ułatwią zamknięcie gry o ustalonej porze.",
+              "Pozwól bonusowi wygasnąć. Jeśli ukończenie obrotu wymagałoby dodatkowych wydatków albo gry kosztem snu, możesz po prostu przerwać.",
+              "Zwróć uwagę na chwile, w których najłatwiej działasz pod wpływem impulsu. Jeśli dzieje się to po alkoholu, kłótni lub trudnej zmianie w pracy, zaplanuj coś na ten konkretny moment. Wycisz powiadomienia o grze albo umów się na rozmowę w drodze do domu.",
+              "Po stracie zamknij kasę. Zapisz raz kwotę, zamknij grę i porozmawiaj z kimś, zanim podejmiesz kolejną decyzję o pieniądzach."
+            ]
+          },
+          {
+            "type": "heading",
+            "text": "Jak obliczyć rzeczywisty koszt sesji?"
+          },
+          {
+            "type": "paragraph",
+            "text": "Suma wpłat mówi, ile pieniędzy trafiło na konto. Aby obliczyć koszt zakończonej sesji, zsumuj stawki rozliczonych zakładów na prawdziwe pieniądze i odejmij łączną kwotę zwróconą przez gry, w tym zwrócone stawki. Jeśli postawisz 80 €, a gry zwrócą 55 €, strata netto wyniesie 25 €. Pomiń środki bonusowe, zakłady anulowane i nierozliczone. Zapisz też czas gry. Nawet sesja zakończona na zero może kosztować Cię noc snu."
+          }
+        ]
+      },
+      {
+        "heading": "Gdy niepokoi Cię gra bliskiej osoby",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Wybierz spokojny moment i nazwij jedną rzecz, którą widzisz. Na przykład: „Rachunek za prąd nadal czeka na opłacenie. Martwię się o wydatki w przyszłym miesiącu”. Możesz zaproponować, że będziesz obok podczas rozmowy z konsultantem, i określić, czy chcesz pożyczać pieniądze. Jeśli dzielicie wydatki, ustalcie, z czego opłacicie najbliższy rachunek. Możesz poszukać wsparcia dla siebie, nawet jeśli druga osoba nie jest gotowa na rozmowę."
+          }
+        ]
+      },
+      {
+        "heading": "Gdzie szukać niezależnej pomocy?",
+        "content": [
+          {
+            "type": "table",
+            "headers": ["Organizacja lub usługa", "Dla kogo", "Jak skorzystać"],
+            "rows": [
+              [
+                "Telefon Zaufania Uzależnienia Behawioralne, Polska",
+                "Osoby w Polsce, które niepokoi hazard lub inne uzależnienie behawioralne",
+                "801 889 880, codziennie od 17.00 do 22.00 czasu polskiego. Opłata za połączenie według taryfy operatora."
+              ],
+              [
+                "Gambling Therapy",
+                "Osoby na całym świecie, których dotyka własna gra lub gra kogoś bliskiego",
+                "Bezpłatne wsparcie przez internet, w tym tekstowe grupy wsparcia z możliwością tłumaczenia."
+              ],
+              [
+                "Gam-Anon",
+                "Partnerzy, krewni i przyjaciele osób mających problem z hazardem",
+                "W wykazie spotkań Gam-Anon można znaleźć grupę internetową lub spotkanie lokalne."
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "faqTitle": "Pytania o przerwę, samowykluczenie i wsparcie",
+    "faqList": [
+      {
+        "title": "Czy podczas przerwy mogę korzystać z gier demo?",
+        "text": "Przerwa w Brionis obejmuje zarówno gry na pieniądze, jak i gry na środki wirtualne. Na wybrany okres blokowane są również nowe wpłaty."
+      },
+      {
+        "title": "Co z turniejem, do którego mam już zgłoszenie?",
+        "text": "Brionis anuluje udział, jeśli turniej zaczyna się w czasie przerwy lub samowykluczenia. Zgodnie z zasadami kasyna na czas przerwy wstrzymywane są także e-maile marketingowe i newslettery."
+      },
+      {
+        "title": "Czy przed samowykluczeniem trzeba rozegrać pieniądze pozostałe z wpłaty?",
+        "text": "O samowykluczenie możesz poprosić od razu. Brionis deklaruje zwrot niewykorzystanych środków z wpłat po zablokowaniu konta. Poproś o potwierdzenie sposobu rozliczenia Twojego salda i operacji w toku."
+      },
+      {
+        "title": "Czy Brionis samo otworzy konto po zakończeniu samowykluczenia?",
+        "text": "Konto pozostaje zamknięte. Jeśli po upływie blokady złożysz pisemny wniosek o ponowne otwarcie, Brionis odczeka jeszcze siedem dni od daty wniosku. Możesz też pozostawić konto zamknięte."
+      },
+      {
+        "title": "Czy odinstalowanie aplikacji zablokuje dostęp do strony?",
+        "text": "Odinstalowanie usuwa aplikację z jednego urządzenia. Konto nadal będzie dostępne przez przeglądarkę. Aby zablokować dostęp do Brionis na wszystkich urządzeniach, wybierz samowykluczenie na poziomie konta."
+      },
+      {
+        "title": "Czy samowykluczenie w Brionis obejmuje inne kasyna?",
+        "text": "Przyjmij, że obejmuje konto w Brionis. W sprawie innych kont skontaktuj się z poszczególnymi operatorami lub sprawdź, które firmy uczestniczą we wspólnym systemie samowykluczenia dostępnym w Twoim kraju."
+      },
+      {
+        "title": "O co zapytać bank w sprawie blokady płatności hazardowych?",
+        "text": "Zapytaj, jak ją włączyć, jakie karty i rodzaje płatności obejmuje oraz ile czasu trzeba odczekać przed wyłączeniem blokady. Wymień metody, których używasz. Zakres ochrony może być dla nich różny."
+      },
+      {
+        "title": "Jak chronić osobę niepełnoletnią korzystającą z tego samego urządzenia?",
+        "text": "Z Brionis mogą korzystać wyłącznie osoby, które ukończyły 18 lat. Wyloguj się po sesji, usuń zapisane hasła z udostępnianej przeglądarki i utwórz osobny profil urządzenia z kontrolą rodzicielską. Jeśli podejrzewasz, że osoba niepełnoletnia założyła konto, zgłoś to obsłudze kasyna."
+      },
+      {
+        "title": "Co zrobić, jeśli mimo decyzji o przerwie znów zacznę grać?",
+        "text": "Możesz przerwać jeszcze podczas tej samej sesji. Zamknij grę, zanotuj, co wydarzyło się tuż przed powrotem, i powiedz o tym komuś, kto pomoże Ci w kolejnym kroku. Jeśli impulsem była reklama lub łatwy dostęp późną nocą, zacznij od zmiany właśnie tej sytuacji."
+      },
+      {
+        "title": "Jak zacząć pierwszą rozmowę z konsultantem?",
+        "text": "Wystarczy jedno zdanie. Możesz powiedzieć: „W piątek miało się skończyć na jednej wpłacie, ale była kolejna. Teraz martwię się, jak opłacić rachunek. Co mogę dziś zrobić?”. Jeśli łatwiej Ci pisać niż mówić, możesz zacząć od tekstowej grupy wsparcia."
+      }
+    ]
+  },
+  "responsiblePageMeta": {
+    "title": "Odpowiedzialna gra w Brionis Casino – limity i samowykluczenie",
+    "description": "Dowiedz się, jak włączyć przerwę w grze, ograniczyć wpłaty lub złożyć wniosek o samowykluczenie. Skorzystaj z ośmiu pytań do samooceny i niezależnej pomocy."
+  },
+  "termsPage": {
+    "title": "Regulamin serwisu",
+    "content": [],
+    "sections": [
+      {
+        "heading": "1. Zakres serwisu",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Regulamin określa zasady korzystania z tego serwisu i zamieszczonych w nim treści o Brionis Casino. Określenie „wydawca” oznacza podmiot publikujący serwis. „Użytkownik” to osoba, która z niego korzysta."
+          },
+          {
+            "type": "paragraph",
+            "text": "Publikujemy recenzje i poradniki dotyczące gier, promocji, płatności, dostępu mobilnego, rejestracji i odpowiedzialnej gry. Lektura poradnika lub udzielenie sobie odpowiedzi na pytania do samooceny nie powoduje otwarcia konta w kasynie, aktywacji promocji ani zawarcia zakładu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Użytkownik, który decyduje się na grę w Brionis Casino, nawiązuje odrębną relację z operatorem kasyna. To operator odpowiada za weryfikację konta, przyjmowanie wpłat i zakładów, rozliczanie gier, wypłaty oraz realizację wniosków o ograniczenie dostępu do gry."
+          }
+        ]
+      },
+      {
+        "heading": "2. Wiek użytkownika i dostępność oferty",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Recenzje gier na pieniądze i promocji są przeznaczone dla osób, które ukończyły 18 lat. Przed rozpoczęciem gry użytkownik musi spełnić wymagania dotyczące wieku i pozostałe warunki obowiązujące w miejscu, w którym gra. Sama możliwość wyświetlenia opisu gry lub promocji nie przesądza o prawie do skorzystania z niej. Materiały dotyczące odpowiedzialnej gry są dostępne dla każdej osoby szukającej pomocy dla siebie lub kogoś bliskiego."
+          }
+        ]
+      },
+      {
+        "heading": "3. Korzystanie z recenzji i poradników",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Przygotowujemy treści z należytą starannością. Od publikacji artykułu mogą zmienić się warunki promocji, oferta gier, metody płatności i funkcje konta. Ich dostępność może również zależeć od kraju, waluty, urządzenia i statusu konta."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Bonusy. Podana kwota maksymalna to górna granica nagrody. Przed przystąpieniem do promocji sprawdź na swoim koncie wymagany depozyt, zasady obrotu, termin wygaśnięcia i limit wypłaty.",
+              "Płatności. Podany czas realizacji może dotyczyć określonego etapu wypłaty. Na termin otrzymania pieniędzy wpływają również weryfikacja tożsamości, czas rozliczenia po stronie dostawcy płatności i dni wolne.",
+              "Gry. Przykłady wypłat pokazują działanie danej zasady przy wskazanej stawce. Wynik demonstracyjny lub wcześniej odnotowana wygrana nie pozwalają przewidzieć wyniku kolejnej rundy na pieniądze."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Publikacja recenzji nie przyznaje użytkownikowi prawa do bonusu, danej gry, określonej metody płatności ani wypłaty w konkretnym terminie."
+          }
+        ]
+      },
+      {
+        "heading": "4. Dozwolone korzystanie z serwisu",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Możesz przeglądać, zapisywać i drukować artykuły na własny użytek. Zabronione jest podszywanie się pod inne osoby, rozpowszechnianie szkodliwego oprogramowania, uzyskiwanie nieuprawnionego dostępu oraz utrudnianie innym osobom korzystania z serwisu. Możemy ograniczyć dostęp w zakresie uzasadnionym potrzebą powstrzymania nadużycia, usunięcia problemu z bezpieczeństwem lub przeprowadzenia prac technicznych."
+          }
+        ]
+      },
+      {
+        "heading": "5. Prawa do treści i zasady ich wykorzystania",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Prawa autorskie do oryginalnych artykułów, ilustracji i innych chronionych materiałów przysługują wydawcy lub innemu uprawnionemu podmiotowi. Ponowna publikacja całego artykułu, przygotowanie tłumaczenia do rozpowszechniania komercyjnego i kopiowanie oryginalnych ilustracji wymagają zezwolenia, chyba że przepisy dopuszczają takie użycie bez zgody. Możesz korzystać z informacji o faktach i cytować materiały w granicach dozwolonych prawem. Prawa do chronionych nazw kasyn, tytułów gier i znaków graficznych przysługują ich właścicielom."
+          }
+        ]
+      },
+      {
+        "heading": "6. Decyzje dotyczące gry i prawa użytkownika",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Gra na pieniądze wiąże się z ryzykiem utraty stawki. Decyzję o założeniu konta, przyjęciu bonusu lub zawarciu zakładu podejmuje użytkownik. Pytania do samooceny służą osobistej refleksji. Odpowiedzi nie stanowią diagnozy ani wniosku o samowykluczenie."
+          },
+          {
+            "type": "paragraph",
+            "text": "Odpowiadamy za własne działania i zaniechania w zakresie wynikającym z właściwych przepisów. Regulamin nie wyłącza ani nie ogranicza praw konsumenta, środków ochrony prawnej ani odpowiedzialności w zakresie, w jakim prawo na takie wyłączenie lub ograniczenie nie pozwala."
+          }
+        ]
+      },
+      {
+        "heading": "7. Zmiany regulaminu",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Możemy zmienić regulamin w związku ze zmianami funkcji serwisu, zasad publikacji lub wymogów prawnych. Nową treść wraz z datą aktualizacji opublikujemy na tej stronie. Zmiany dotyczą korzystania z serwisu po ich wprowadzeniu. Do praw i roszczeń powstałych wcześniej stosuje się regulamin i przepisy obowiązujące w chwili ich powstania."
+          }
+        ]
+      }
+    ]
+  },
+  "termsPageMeta": {
+    "title": "Regulamin serwisu z recenzjami Brionis Casino",
+    "description": "Poznaj zasady korzystania z recenzji Brionis Casino. Sprawdź, jak czytać informacje o bonusach i wypłatach oraz na jakich warunkach można wykorzystać nasze treści."
+  },
+  "privacyPage": {
+    "title": "Polityka prywatności serwisu",
+    "content": [],
+    "sections": [
+      {
+        "heading": "Dane przetwarzane podczas wizyty",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Jako wydawca wyjaśniamy, jak przetwarzamy dane osobowe osób czytających nasze recenzje Brionis Casino, poradniki i odpowiedzi na pytania. Możesz korzystać z tych materiałów bez podawania imienia, nazwiska, danych logowania do kasyna, danych płatniczych czy dokumentu tożsamości."
+          },
+          {
+            "type": "paragraph",
+            "text": "Kiedy otwierasz stronę, przeglądarka wysyła żądanie do serwera. Zawiera ono adres IP i informację o żądanej stronie lub pliku. W zapisach technicznych mogą się znaleźć także godzina, rodzaj przeglądarki i informacja, czy udało się wczytać zasób. Dane te służą do wyświetlania treści, ustalania przyczyn błędów i ochrony serwisu przed nadużyciami."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeśli składasz wniosek dotyczący prywatności, wykorzystujemy przekazane przez Ciebie informacje, aby odszukać odpowiednie dane i udzielić odpowiedzi. Może w tym pomóc przybliżona data wizyty i tytuł odwiedzonej strony. W pierwszym zgłoszeniu pomiń hasło do kasyna, numery kart płatniczych i kopie dokumentów tożsamości."
+          }
+        ]
+      },
+      {
+        "heading": "Konta graczy i operacje finansowe",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Czytanie poradników o rejestracji i płatnościach nie powoduje utworzenia konta gracza. Dane podawane przy rejestracji w Brionis Casino, weryfikacji tożsamości, zawieraniu zakładu czy zlecaniu wypłaty trafiają do operatora kasyna. Za pośrednictwem tego serwisu nie mamy wglądu w Twoje hasło, saldo ani historię zakładów i nie możemy ich zmieniać."
+          }
+        ]
+      },
+      {
+        "heading": "Prywatność odpowiedzi na pytania o grę",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Osiem pytań na stronie o odpowiedzialnej grze ma formę zwykłego tekstu. Nie ma tam formularza odpowiedzi ani wyniku do przesłania. Możesz odpowiedzieć sobie na każde pytanie bez ujawniania nam swoich odpowiedzi. Sama wizyta na stronie może jednak pozostać widoczna w zapisach technicznych lub w historii przeglądarki na współdzielonym urządzeniu."
+          }
+        ]
+      },
+      {
+        "heading": "Pliki cookie, statystyki odwiedzin i przekierowania",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Pliki cookie to niewielkie dane zapisywane w przeglądarce. Niezbędne pliki cookie, jeśli są używane, mogą służyć zabezpieczeniu serwisu lub zapamiętaniu wyborów dotyczących prywatności. Możesz usunąć je w ustawieniach przeglądarki. Usunięcie plików może również skasować zapisane wcześniej preferencje."
+          },
+          {
+            "type": "paragraph",
+            "text": "Jeśli korzystamy z opcjonalnych narzędzi do pomiaru liczby czytelników lub przypisania wizyty czy rejestracji do przejścia z naszego serwisu, prosimy o zgodę przed ich uruchomieniem wszędzie tam, gdzie jest ona wymagana. Możesz odmówić opcjonalnego śledzenia lub wycofać wcześniej udzieloną zgodę. Wycofanie zgody ma skutek na przyszłość."
+          }
+        ]
+      },
+      {
+        "heading": "Podstawy przetwarzania i odbiorcy danych",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Przy udostępnianiu i zabezpieczaniu serwisu opieramy się na naszym prawnie uzasadnionym interesie, z uwzględnieniem praw odwiedzających. Podstawą opcjonalnych działań, które wymagają zgody, jest Twoja zgoda. Dane przetwarzamy również w celu wykonania obowiązków prawnych, np. rozpatrzenia wniosku o realizację Twoich praw lub zachowania wymaganego zapisu."
+          },
+          {
+            "type": "paragraph",
+            "text": "Dostawcy usług hostingu, udostępniania treści i zabezpieczenia serwisu mogą przetwarzać dane techniczne potrzebne do wykonania swoich zadań. Określone zapisy możemy również ujawnić, gdy wymaga tego prawo. Przy międzynarodowym przekazywaniu danych stosujemy wymagany mechanizm prawny, np. decyzję stwierdzającą odpowiedni stopień ochrony lub zatwierdzone zabezpieczenia umowne."
+          }
+        ]
+      },
+      {
+        "heading": "Okres przechowywania danych",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Czas przechowywania zależy od celu. Zwykłe zapisy techniczne zachowujemy przez okres potrzebny do wykrywania usterek lub nadużyć. Jeśli część zapisów dotyczy konkretnego zdarzenia, możemy zachować ją do zakończenia postępowania wyjaśniającego i wypełnienia związanych z nim obowiązków prawnych. Dokumentację wniosków dotyczących prywatności przechowujemy tak długo, jak jest to potrzebne do ich obsługi i wykazania, jakiej odpowiedzi udzieliliśmy."
+          }
+        ]
+      },
+      {
+        "heading": "Twoje prawa i dostępne wybory",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "Zakres przysługujących Ci praw zależy od właściwych przepisów. Możesz skorzystać z następujących uprawnień w zakresie, w jakim mają zastosowanie."
+          },
+          {
+            "type": "list-dotted",
+            "items": [
+              "Dostęp do danych. Możesz zapytać, czy przetwarzamy Twoje dane, i wystąpić o ich kopię.",
+              "Sprostowanie lub usunięcie. Możesz poprosić o poprawienie błędnych informacji lub o usunięcie danych, jeśli zachodzą ku temu przesłanki.",
+              "Ograniczenie przetwarzania lub sprzeciw. Możesz żądać ograniczenia określonego wykorzystania danych lub wnieść sprzeciw wobec przetwarzania na podstawie prawnie uzasadnionego interesu.",
+              "Przenoszenie danych. W przypadkach przewidzianych prawem możesz otrzymać dostarczone przez siebie dane w formacie umożliwiającym ich przeniesienie.",
+              "Wycofanie zgody. Możesz wycofać zgodę na przetwarzanie w celu, na który została wcześniej udzielona."
+            ]
+          },
+          {
+            "type": "paragraph",
+            "text": "Do rozpatrzenia wniosku możemy potrzebować informacji pozwalających przypisać go do właściwej osoby i właściwych danych. Jeśli przepisy wymagają przechowywania określonych zapisów, obowiązek ten może nadal mieć zastosowanie po złożeniu wniosku o usunięcie. Przysługuje Ci również prawo złożenia skargi do właściwego organu ochrony danych osobowych."
+          }
+        ]
+      },
+      {
+        "heading": "Zmiany polityki prywatności",
+        "content": [
+          {
+            "type": "paragraph",
+            "text": "W razie zmiany sposobu przetwarzania danych zaktualizujemy treść tej strony oraz datę aktualizacji. Jeśli nowe wykorzystanie danych wymaga Twojej zgody, poprosimy o nią przed rozpoczęciem przetwarzania w tym celu."
+          }
+        ]
+      }
+    ]
+  },
+  "privacyPageMeta": {
+    "title": "Polityka prywatności serwisu o Brionis Casino",
+    "description": "Sprawdź, jakie dane są przetwarzane podczas czytania recenzji Brionis Casino, czy zapisujemy odpowiedzi na pytania o grę i jakie masz prawa do swoich danych."
+  }
+}

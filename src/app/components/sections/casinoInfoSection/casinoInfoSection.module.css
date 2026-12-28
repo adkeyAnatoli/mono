@@ -1,0 +1,152 @@
+.section {
+  padding-top: 140px;
+  background: var(--main-bg);
+}
+
+.sectionHeading {
+  text-align: center;
+  width: 100%;
+}
+
+.surface {
+  background: var(--bg-section-second);
+  border-radius: var(--border-radius-second);
+  padding: 64px;
+  width: 100%;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.accent {
+  background: var(--bg-accent);
+}
+
+.surface :global(.text),
+.surface :global(li) {
+  color: var(--color-black);
+}
+
+.wrapper {
+  justify-content: center;
+  align-items: flex-start;
+  display: flex;
+  gap: 48px;
+  flex-direction: column;
+}
+
+.firstBlock {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 48px;
+  width: 100%;
+}
+
+.firstBlock_text {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+  width: 100%;
+}
+
+.firstBlock_text li {
+  list-style: disc;
+}
+
+.section ol,
+.section ul {
+  margin-left: 20px;
+}
+
+.section ul li {
+  list-style-type: disc;
+}
+
+.section ol li {
+  list-style-type: decimal;
+}
+
+.middleBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.firstBlock_image {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.desktopImg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.mobileImg {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding-top: 64px;
+  }
+  .firstBlock {
+    gap: 24px;
+  }
+  .desktopImg {
+    display: none;
+  }
+  .firstBlock_text {
+    gap: 24px;
+  }
+  .mobileImg {
+    display: block;
+    height: 221px;
+    width: auto;
+    max-width: 100%;
+  }
+
+  .surface {
+    padding: 20px;
+    gap: 24px;
+  }
+
+  .wrapper {
+    gap: 24px;
+  }
+
+  .middleBlock {
+    gap: 24px;
+  }
+
+  .firstBlock_text span[class*='mobileWideLabel'] {
+    display: none;
+  }
+
+  .firstBlock_text [class*='mobileWideItem'] {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+    background-color: var(--color-gray);
+    border-radius: var(--border-radius);
+  }
+
+  .firstBlock_text [class*='mobileWideValue'] {
+    justify-self: stretch;
+    text-align: left;
+    width: 100%;
+  }
+}
+
+@media (max-width: 425px) {
+  .mobileImg {
+    height: 150px;
+    width: 225px;
+  }
+}

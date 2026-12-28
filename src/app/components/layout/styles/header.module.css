@@ -1,0 +1,147 @@
+.header {
+  background: var(--bg-header);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 3;
+}
+
+.wrapper {
+  height: 96px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logoBlock {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.logoBlock .navBlock {
+  display: none;
+}
+
+.logoBlock a img,
+.logoBlock img {
+  display: block;
+}
+
+.signUp,
+.register {
+  height: var(--header-buttons-desktop-height);
+  font-family: var(--font-family-main);
+  font-weight: var(--font-weight-main);
+  font-size: var(--button-font-size-desktop-header);
+  border-radius: var(--button-radius-desktop);
+  cursor: pointer;
+  border: none;
+  text-transform: capitalize;
+}
+
+.signUp {
+  width: var(--header-first-desktop-button-width);
+  background: var(--button-secondary-bg);
+  color: var(--header-buttons-color-text);
+}
+
+.register {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--header-second-desktop-button-width);
+  background: var(--button-secondary-bg);
+  color: var(--button-primary-color);
+  text-decoration: none;
+}
+
+.headerButtonBlock {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+@media (max-width: 1200px) {
+  .logoBlock .navBlock {
+    display: flex;
+  }
+  .logoBlock {
+    margin-left: -16px;
+  }
+  .headerButtonBlock > .navBlock {
+    display: none;
+  }
+
+  .headerButtonBlock {
+    gap: 8px;
+  }
+}
+
+@media (max-width: 768px) {
+  .wrapper {
+    height: 80px;
+  }
+    .logoBlock {
+    margin-left: -9px;
+  }
+  .headerButtonBlock {
+    gap: 8px;
+  }
+  .logoBlock a img,
+  .logoBlock img {
+    scale: 1;
+    margin-left: 10px;
+  }
+  .signUp,
+  .register {
+    height: var(--header-buttons-mobile-height);
+    font-size: var(--button-font-size-mobile-header);
+    border-radius: var(--button-radius-mobile);
+  }
+  .signUp {
+    width: var(--header-first-mobile-button-width);
+  }
+  .register {
+    width: var(--header-second-mobile-button-width);
+  }
+
+  .header {
+    padding: 0px;
+  }
+}
+@media (max-width: 475px) {
+  .logoBlock a img,
+  .logoBlock img {
+    scale: 0.7;
+    margin-left: -20px;
+  }
+  .logoBlock a {
+    width: 100px;
+  }
+}
+@media (max-width: 375px) {
+  .logoBlock {
+    gap: 5px;
+  }
+  .headerButtonBlock{
+    gap: 0;
+  }
+  .logoBlock a {
+    width: 80px;
+  }
+  .logoBlock a img,
+  .logoBlock img {
+    scale: 0.6;
+    margin-left: -26px;
+  }
+}
+@media (max-width: 345px) {
+  .logoBlock a img,
+  .logoBlock img {
+    scale: 0.5;
+    margin-left: -30px;
+  }
+}

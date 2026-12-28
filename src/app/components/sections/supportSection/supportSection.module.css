@@ -1,0 +1,64 @@
+.section li {
+  list-style: disc inside;
+}
+.section ul {
+  margin-left: 10px;
+}
+.section {
+  padding-top: 140px;
+}
+
+.sectionHeading {
+  text-align: center;
+  width: 100%;
+}
+
+.textBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.textBlock p,
+.textBlock li {
+  color: var(--support-text-color);
+}
+
+@media (max-width: 768px) {
+
+  .wrapper {
+    gap: 24px;
+  }
+
+  .section div[class*='mobileWideMethod'] {
+    padding: 18px;
+  }
+
+  .tableCard :global([class*='mobileWideBody']) {
+    background: var(--main-bg);
+    border-radius: var(--border-radius);
+    overflow: hidden;
+    padding: 18px;
+    gap: 8px;
+  }
+
+  .tableCard :global([class*='mobileWideItem']) {
+    background-color: transparent;
+    padding: 10px 0;
+    border-radius: 0;
+  }
+
+  .tableCard :global([class*='mobileWideItem']:not(:last-child)) {
+    border-bottom: 1px solid #ffffff80;
+  }
+
+  .section {
+    padding-top: 64px;
+  }
+}

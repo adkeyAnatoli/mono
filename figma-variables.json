@@ -1,0 +1,20 @@
+{
+  "Monobrand/Button/Black 20%": "#00000033",
+  "Monobrand/Button/Large": "#F7003B",
+  "Monobrand/Button/Small": "#1627A5",
+  "Monobrand/White/100%": "#FFFFFF",
+  "Monobrand/accent/accent": "#1627A5",
+  "Monobrand/accent/gamу color": "#FFFFFF",
+  "Monobrand/main color/BG": "#0B1F35",
+  "Monobrand/main color/blocks": "#000000",
+  "Monobrand/main color/footer second color": "#202020",
+  "Monobrand/main color/text": "#FFFFFF",
+  "Stroke/White 20%": "#FFFFFF33",
+  "Desktop/B1-20": "Font(family: \"Roboto\", style: Medium, size: 20, weight: 500, lineHeight: 40px, letterSpacing: 0%, paragraphSpacing: 16)",
+  "Desktop/B2-24": "Font(family: \"Roboto\", style: Medium, size: 24, weight: 500, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Card Block": "Font(family: \"Roboto\", style: Medium, size: 24, weight: 500, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/H1": "Font(family: \"Onest\", style: Bold, size: 48, weight: 700, lineHeight: auto, letterSpacing: 0%, textCase: TITLE)",
+  "Desktop/H3": "Font(family: \"Onest\", style: Bold, size: 24, weight: 700, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Slogan": "Font(family: \"Onest\", style: Bold, size: 16, weight: 700, lineHeight: auto, letterSpacing: 0%)",
+  "Desktop/Welcome": "Font(family: \"Onest\", style: Bold, size: 32, weight: 700, lineHeight: auto, letterSpacing: 0%)"
+}
