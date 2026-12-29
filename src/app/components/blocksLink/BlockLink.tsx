@@ -5,13 +5,12 @@ import OfferLink from '../buttons/OfferLink';
 
 type Props = {
   children: ReactNode;
-  link: string;
   id: number;
   classes: string;
 };
 
-const BlockLink: React.FC<Props> = ({ children, link, id, classes }) => (
-  <OfferLink id={id} link={link} className={classes}>
+const BlockLink: React.FC<Props> = ({ children, id, classes }) => (
+  <OfferLink id={id} className={classes}>
     {children}
   </OfferLink>
 );

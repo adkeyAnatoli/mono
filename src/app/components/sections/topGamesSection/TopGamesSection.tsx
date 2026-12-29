@@ -42,7 +42,6 @@ const TopGamesSection: React.FC = () => {
             <TopGameBlock
               key={game.id}
               game={game}
-              link={firstOffer?.link ?? ''}
               id={firstOffer?.id ?? 0}
               className={index >= 10 ? style.hideOnDesktop : undefined}
               playLabel={t('play_now')}
@@ -53,7 +52,6 @@ const TopGamesSection: React.FC = () => {
           <Button
             text={t('all_games')}
             id={firstOffer.id}
-            link={firstOffer.link}
             classes={`${style.button} button-primary`}
           />
         ) : null}

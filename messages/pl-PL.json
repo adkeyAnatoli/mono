@@ -8,6 +8,10 @@
     "welcome_offer": "Ekskluzywna oferta powitalna",
     "button": "Odbierz bonus"
   },
+  "casinoRedirect": {
+    "unavailable": "Ta oferta jest obecnie niedostępna.",
+    "back": "Strona główna"
+  },
   "header_section": {
     "playNow": "Graj teraz",
     "main": "Główna",

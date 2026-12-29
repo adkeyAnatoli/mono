@@ -6,7 +6,6 @@ export interface ITopGamesSectionProps {
 
 export interface ITopGameProps {
   game: IGame;
-  link: string;
   id: number;
   className?: string;
   playLabel?: string;

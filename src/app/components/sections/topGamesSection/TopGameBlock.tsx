@@ -7,7 +7,6 @@ import { apiGameImageUrl } from '@/src/app/utils/apiUrl';
 
 const TopGameBlock: React.FC<ITopGameProps> = ({
   game,
-  link,
   id,
   className,
   playLabel = 'Play Now',
@@ -33,12 +32,12 @@ const TopGameBlock: React.FC<ITopGameProps> = ({
     </>
   );
 
-  if (!id || !link) {
+  if (!id) {
     return <div className={rootClass}>{card}</div>;
   }
 
   return (
-    <BlockLink classes={rootClass} link={link} id={id}>
+    <BlockLink classes={rootClass} id={id}>
       {card}
     </BlockLink>
   );

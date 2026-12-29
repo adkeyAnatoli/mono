@@ -18,7 +18,6 @@ const BonusSection: React.FC<Props> = ({ h1 }) => {
   const offer = useFirstOffer();
   const bonus = offer?.bonuses.welcome_bonus ?? '';
   const offerId = offer?.id ?? 0;
-  const offerLink = offer?.link ?? '';
 
   const bonusText = (
     <>
@@ -40,18 +39,21 @@ const BonusSection: React.FC<Props> = ({ h1 }) => {
           <div className={style.bonusSection_left}>
             <h1 className={style.h1Block}>{h1Text}</h1>
             {offer ? (
-              <BlockLink link={offerLink} id={offerId} classes="">
+              <BlockLink id={offerId} classes="">
                 {bonusText}
               </BlockLink>
             ) : (
               bonusText
             )}
-            <Button
-              id={offerId}
-              link={offerLink}
-              text={t('button')}
-              classes="button-primary"
-            />
+            {offer ? (
+              <Button
+                id={offerId}
+                text={t('button')}
+                classes="button-primary"
+              />
+            ) : (
+              <span className="button-primary">{t('button')}</span>
+            )}
           </div>
           <div className={style.bonusSection_right}></div>
         </div>

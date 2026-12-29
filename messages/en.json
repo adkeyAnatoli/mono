@@ -8,6 +8,10 @@
     "welcome_offer": "Exclusive welcome offer of",
     "button": "Claim Bonus"
   },
+  "casinoRedirect": {
+    "unavailable": "This offer is currently unavailable.",
+    "back": "Home Page"
+  },
   "header_section": {
     "playNow": "Play Now",
     "main": "Main",

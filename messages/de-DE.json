@@ -8,6 +8,10 @@
     "welcome_offer": "Exklusives Willkommensangebot von",
     "button": "Bonus sichern"
   },
+  "casinoRedirect": {
+    "unavailable": "Dieses Angebot ist derzeit nicht verfügbar.",
+    "back": "Startseite"
+  },
   "header_section": {
     "playNow": "Jetzt spielen",
     "main": "Start",

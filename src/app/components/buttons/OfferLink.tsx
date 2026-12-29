@@ -1,25 +1,28 @@
 'use client';
 
-import Link from 'next/link';
+import { Link } from '@/src/i18n/navigation';
 import React, { ReactNode } from 'react';
-import { useCasinoRedirect } from '@/src/app/hooks/useCasinoRedirect';
 
 type Props = {
   id: number;
-  link: string;
   className?: string;
   children: ReactNode;
 };
 
-export default function OfferLink({ id, link, className, children }: Props) {
-  const handleRedirect = useCasinoRedirect();
+export default function OfferLink({ id, className, children }: Props) {
+  if (!id) {
+    return <span className={className}>{children}</span>;
+  }
 
   return (
     <Link
-      href={`/casino/${id}`}
-      onClick={handleRedirect(id, link)}
+      href={{
+        pathname: '/casino/[...id]',
+        params: { id: [String(id)] },
+      }}
       target="_blank"
       rel="noopener noreferrer"
+      prefetch={false}
       className={className}
     >
       {children}

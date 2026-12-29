@@ -16,7 +16,7 @@ interface ILinkProps {
 const LinkToElement: React.FC<ILinkProps> = ({ data, children }) => {
   const handleClick = (e: MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
-    goToBLock(data.href);
+    goToBLock();
   };
 
   return (

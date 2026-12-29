@@ -64,6 +64,7 @@ export default async function LocaleLayout({ children, params }: Props) {
     <html
       lang={locale}
       className={`${fontOnest.variable} ${fontRoboto.variable}`}
+      data-scroll-behavior="smooth"
     >
       <head>
         <meta name="language" content={locale} />

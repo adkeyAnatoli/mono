@@ -4,24 +4,17 @@ import React from 'react';
 import Image from 'next/image';
 import style from './styles/cardCasino.module.css';
 import { IBonusSection } from '@/src/app/interfaces/bonusSectionInterface';
-import ButtonLink from '../../buttons/ButtonLink';
-import { useCasinoRedirect } from '@/src/app/hooks/useCasinoRedirect';
+import OfferLink from '../../buttons/OfferLink';
 import { apiOfferLogoUrl } from '@/src/app/utils/apiUrl';
 import { useTranslations } from 'next-intl';
 
 const CardCasino: React.FC<IBonusSection> = ({ data, priority = false }) => {
   const siteName = process.env.NEXT_PUBLIC_SITE_NAME;
-  const handleRedirect = useCasinoRedirect();
   const t = useTranslations('topCasino_section');
-
-  const onCardClick = (e: React.MouseEvent<HTMLDivElement>) => {
-    if ((e.target as HTMLElement).closest('a')) return;
-    handleRedirect(data.id, data.link)(e);
-  };
 
   return (
     <div className={style.gradientContainer}>
-      <div className={style.casinoCard} onClick={onCardClick}>
+      <OfferLink id={data.id} className={style.casinoCard}>
         <h3 className={style.visuallyHidden}>{data.name}</h3>
         <Image
           className={style.cardImage}
@@ -42,14 +35,9 @@ const CardCasino: React.FC<IBonusSection> = ({ data, priority = false }) => {
           <span className={style.cardBonus}>{data.bonuses.welcome_bonus}</span>
         </span>
         <span className={style.cardButton}>
-          <ButtonLink
-            id={data.id}
-            text={t('claim_bonus')}
-            link={data.link}
-            classes={'button-secondary'}
-          />
+          <span className="button-secondary">{t('claim_bonus')}</span>
         </span>
-      </div>
+      </OfferLink>
     </div>
   );
 };

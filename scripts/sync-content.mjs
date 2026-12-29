@@ -67,6 +67,7 @@ const UI = {
     not_found_one: 'Strona, której szukasz, nie istnieje.',
     not_found_two: 'Adres mógł zostać wpisany błędnie albo strona została przeniesiona.',
     not_found_back: 'Strona główna',
+    offer_unavailable: 'Ta oferta jest obecnie niedostępna.',
     faq_expand: 'Rozwiń',
     faq_collapse: 'Zwiń',
   },
@@ -100,6 +101,7 @@ const UI = {
     not_found_one: 'The page you were looking for does not exist.',
     not_found_two: 'You may have mistyped the address or the page may have moved.',
     not_found_back: 'Home Page',
+    offer_unavailable: 'This offer is currently unavailable.',
     faq_expand: 'Expand',
     faq_collapse: 'Collapse',
   },
@@ -134,6 +136,7 @@ const UI = {
     not_found_two:
       'Die Adresse ist möglicherweise falsch, oder die Seite wurde verschoben.',
     not_found_back: 'Startseite',
+    offer_unavailable: 'Dieses Angebot ist derzeit nicht verfügbar.',
     faq_expand: 'Ausklappen',
     faq_collapse: 'Einklappen',
   },
@@ -663,6 +666,10 @@ function buildMessages(locale, pages) {
     notFoundPage: {
       textOne: ui.not_found_one,
       textTwo: ui.not_found_two,
+      back: ui.not_found_back,
+    },
+    casinoRedirect: {
+      unavailable: ui.offer_unavailable,
       back: ui.not_found_back,
     },
     bonusPage: innerPage(pages.bonus),
